@@ -1,34 +1,30 @@
 ==> SDK: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk
 ==> 目标: arm64-apple-ios15.0
 ==> 收集 Swift 源文件
-    源文件: 18
+    源文件: 19
 ==> 编译 Lua 5.3.6 运行时
     Lua 对象:       34 个
 ==> 编译 SwiftUI 源码
-Sources/Network/CloudApiSigner.swift:174:17: warning: 'CC_MD5' was deprecated in iOS 13.0: This function is cryptographically broken and should not be used in security contexts. Clients should migrate to SHA256 (or stronger).
-172 |         var digest = [UInt8](repeating: 0, count: Int(CC_MD5_DIGEST_LENGTH))
-173 |         data.withUnsafeBytes { buffer in
-174 |             _ = CC_MD5(buffer.baseAddress, CC_LONG(data.count), &digest)
-    |                 `- warning: 'CC_MD5' was deprecated in iOS 13.0: This function is cryptographically broken and should not be used in security contexts. Clients should migrate to SHA256 (or stronger).
-175 |         }
-176 |         return Data(digest).base64EncodedString()
-    编译成功
-==> 组装 .app
-    资源: de.lproj
-    资源: es.lproj
-    资源: fr.lproj
-    资源: ja.lproj
-    资源: ko.lproj
-    资源: pt-BR.lproj
-    资源: ru.lproj
-    资源: vi.lproj
-    资源: zh-Hans.lproj
-    资源: zh-Hant.lproj
-==> ldid ad-hoc 重签（保留 entitlement）
-==> 校验
-Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/xxtswiftui.y4pMts/XXTouchReplica.app/XXTouchReplica
-Identifier=XXTouchReplica
-CodeDirectory v=20400 size=9287 flags=0x0(none) hashes=280+7 location=embedded
-Hash type=sha256 size=32
-CandidateCDHash sha256=c0dbe8c68bc5ea591bb5d76054cae76ed3c15ec0
-==> 打包 /Users/runner/work/xxtest/xxtest/out/XXTouchReplica-troll.tipa
+Sources/Settings/SettingsView.swift:21:25: error: the compiler is unable to type-check this expression in reasonable time; try breaking up the expression into distinct sub-expressions
+ 19 |     @EnvironmentObject private var localization: Localization
+ 20 | 
+ 21 |     var body: some View {
+    |                         `- error: the compiler is unable to type-check this expression in reasonable time; try breaking up the expression into distinct sub-expressions
+ 22 |         NavigationView {
+ 23 |             List {
+
+Sources/Settings/SettingsView.swift:63:20: error: missing argument for parameter #1 in call
+ 61 |         let options = Localization.languages
+ 62 |         return VStack(alignment: .leading, spacing: 4) {
+ 63 |             Picker(selection: Binding(
+    |                    `- error: missing argument for parameter #1 in call
+ 64 |                 get: { localization.selected },
+ 65 |                 set: { localization.setLanguage($0) }
+
+SwiftUI.Picker.init:2:20: note: 'init(_:selection:content:)' declared here
+1 | generic struct Picker {
+2 | nonisolated public init(_ titleKey: LocalizedStringKey, selection: Binding<SelectionValue>, @ViewBuilder content: () -> Content)}
+  |                    `- note: 'init(_:selection:content:)' declared here
+3 | 
+
+构建失败: swiftc 编译失败 (exit 1)
