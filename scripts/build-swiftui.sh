@@ -44,7 +44,7 @@ echo "==> 编译 SwiftUI 源码"
 # shellcheck disable=SC2086
 LOGDIR="$(dirname "$OUT")"
 mkdir -p "$LOGDIR"
-xcrun -sdk iphoneos swiftc \
+if xcrun -sdk iphoneos swiftc \
   -target "$TARGET" \
   -sdk "$SDK" \
   -parse-as-library \
@@ -54,8 +54,14 @@ xcrun -sdk iphoneos swiftc \
   -framework Foundation \
   $SOURCES \
   -o "$WORK/$APPNAME" > "$WORK/swiftc.log" 2>&1
-rc=$?
-cp "$WORK/swiftc.log" "$LOGDIR/swiftc.log" || true
+then
+  rc=0
+else
+  rc=$?
+fi
+if [ -s "$WORK/swiftc.log" ]; then
+  cp "$WORK/swiftc.log" "$LOGDIR/swiftc.log" || true
+fi
 if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
   {
     echo "### swiftc 编译日志"
@@ -85,8 +91,7 @@ APPDIR="$WORK/$APPNAME.app"
 mkdir -p "$APPDIR"
 cp "$WORK/$APPNAME" "$APPDIR/$APPNAME"
 cp Info.plist "$APPDIR/Info.plist"
-mkdir -p "$APPDIR/Resources"
-if [ -d Resources ]; then cp -a Resources/. "$APPDIR/Resources/"; fi
+if [ -d Resources ]; then cp -a Resources/. "$APPDIR/"; fi
 
 echo "==> ldid ad-hoc 重签（保留 entitlement）"
 cd "$APPDIR"
