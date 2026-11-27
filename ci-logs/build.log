@@ -1,16 +1,1 @@
-==> SDK: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk
-==> 目标: arm64-apple-ios15.0
-==> 收集 Swift 源文件
-    源文件: 18
-==> 编译 Lua 5.3.6 运行时
-    Lua 对象:       34 个
-==> 编译 SwiftUI 源码
-Sources/Scripts/ScriptRunner.swift:118:34: error: contextual type for closure argument list expects 1 argument, which cannot be implicitly ignored
-116 |         let semaphore = DispatchSemaphore(value: 0)
-117 |         daemon.launchScript(path: url.path) { outcome in
-118 |             result = outcome.map { (output: [], error: nil) }
-    |                                  `- error: contextual type for closure argument list expects 1 argument, which cannot be implicitly ignored
-119 |             semaphore.signal()
-120 |         }
-
-构建失败: swiftc 编译失败 (exit 1)
+no build log
