@@ -1,0 +1,14 @@
+==> SDK: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk
+==> 目标: arm64-apple-ios15.0
+==> 收集 Swift 源文件
+    源文件: 18
+==> 编译 Lua 5.3.6 运行时
+/Users/runner/work/xxtest/xxtest/app/Sources/CLua/loslib.c:143:14: error: 'system' is unavailable: not available on iOS
+  143 |   int stat = system(cmd);
+      |              ^
+/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/usr/include/_stdlib.h:203:6: note: 'system' has been explicitly marked unavailable here
+  203 | int      system(const char *) __DARWIN_ALIAS_C(system);
+      |          ^
+1 error generated.
+
+构建失败: Lua 编译失败: loslib.c
