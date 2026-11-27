@@ -6,7 +6,7 @@ import SwiftUI
 /// Solarized Dark/Light、Oceanic、Twilight ...）、字体（`SKFont.plist`，
 /// 内置 SourceCodePro 四款 .otf）和语法定义（`SKLanguage.plist` +
 /// json/lua/txt/xml.tmLanguage）。原版用的是 Sublime Text 风格语法定义，
-/// 这里用简单高亮代替。
+/// 这里用等宽字体代替。
 struct TextViewer: View {
     let entry: FileEntry
     @State private var text: String = ""

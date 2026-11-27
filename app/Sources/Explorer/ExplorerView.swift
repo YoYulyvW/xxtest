@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// 文件浏览器。
 ///
@@ -8,12 +9,11 @@ import SwiftUI
 struct ExplorerView: View {
     @EnvironmentObject private var fs: FileSystemModel
     @EnvironmentObject private var settings: SettingsModel
-    @State private var showingHome = false
     @State private var pathStack: [URL] = []
     @State private var selection: FileEntry?
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $pathStack) {
             List {
                 if settings.showHomeEntry {
                     Section {
@@ -52,7 +52,7 @@ struct ExplorerView: View {
                     }
                 }
             }
-            .navigationTitle(fs.currentDirectory.lastPathComponent.isEmpty ? "Root" : fs.currentDirectory.lastPathComponent)
+            .navigationTitle(title)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
                     Menu {
@@ -74,7 +74,15 @@ struct ExplorerView: View {
                 }
             }
             .onAppear { fs.load() }
+            .navigationDestination(for: URL.self) { url in
+                Text(url.lastPathComponent)
+            }
         }
+    }
+
+    private var title: String {
+        let last = fs.currentDirectory.lastPathComponent
+        return last.isEmpty ? "Root" : last
     }
 
     @ViewBuilder
@@ -115,6 +123,11 @@ struct ExplorerView: View {
                 UIPasteboard.general.url = entry.url
             } label: { Label("Copy Path", systemImage: "doc.on.doc") }
             .tint(.gray)
+        }
+        .sheet(item: $selection) { entry in
+            NavigationStack {
+                TextViewer(entry: entry)
+            }
         }
     }
 }

@@ -7,6 +7,10 @@ import SwiftUI
 /// About.plist / Documents.plist / TermsOfService.plist。这里改成按
 /// `XXTEBuiltInDefaults.plist` 的 SECTION_META 分组，更贴近原版实际显示的
 /// "Global Config / Explorer Config / Daemon Config" 三个组。
+///
+/// 授权相关的一组（原版的 License Activation / License & Device /
+/// Buy License / Unbind License / Trial）**已整组去掉**，不做激活、不做绑定、
+/// 不做试用倒计时，功能全开。
 struct SettingsView: View {
     @EnvironmentObject private var settings: SettingsModel
 
@@ -20,10 +24,10 @@ struct SettingsView: View {
                         }
                     }
                 }
-                Section {
-                    Text("XXTouch 1.3.8 — 文件浏览器 / 脚本运行器复刻版")
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
+                Section("About") {
+                    LabeledContent("Version", value: "1.3.8 (build 206)")
+                    LabeledContent("Bundle ID", value: "com.xxtouch.XXTExplorer")
+                    LabeledContent("License", value: "Unlocked")
                 }
             }
             .navigationTitle("Settings")

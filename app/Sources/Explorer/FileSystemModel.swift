@@ -1,4 +1,5 @@
 import Foundation
+import Combine
 
 /// 读文件系统。原版跑在越狱机上，有完整 root 权限；这里做同样的事但失败要安静。
 @MainActor
@@ -34,7 +35,7 @@ final class FileSystemModel: ObservableObject {
     @Published var hideCommonExtensions = true
 
     /// 原版默认隐藏的常见扩展名（观察到的选项文案："Hide common file extensions
-    /// like ".txt", ".lua", etc."）。
+    /// like \".txt\", \".lua\", etc."）。
     nonisolated static let commonExtensions: Set<String> = [
         "txt", "log", "md", "lua", "json", "xml", "plist", "yml", "yaml", "csv",
     ]
@@ -57,8 +58,12 @@ final class FileSystemModel: ObservableObject {
             var result: [FileEntry] = []
             var message: String?
             do {
-                let keys: [URLResourceKey] = [.isDirectoryKey, .fileSizeKey, .contentModificationDateKey, .creationDateKey]
-                let urls = try FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: keys, options: [])
+                let keys: [URLResourceKey] = [
+                    .isDirectoryKey, .fileSizeKey,
+                    .contentModificationDateKey, .creationDateKey,
+                ]
+                let urls = try FileManager.default.contentsOfDirectory(
+                    at: dir, includingPropertiesForKeys: keys, options: [])
                 for url in urls {
                     let name = url.lastPathComponent
                     if hideDots && name.hasPrefix(".") { continue }
@@ -79,9 +84,10 @@ final class FileSystemModel: ObservableObject {
                 message = error.localizedDescription
             }
             let sorted = FileSystemModel.sort(result, by: field, order: order)
+            let finalMessage = message
             await MainActor.run {
                 self.entries = sorted
-                self.errorMessage = message
+                self.errorMessage = finalMessage
                 self.isLoading = false
             }
         }

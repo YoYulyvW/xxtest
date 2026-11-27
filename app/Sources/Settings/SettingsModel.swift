@@ -10,7 +10,7 @@ final class SettingsModel: ObservableObject {
     @Published private(set) var sections: [SettingSection] = []
     @Published private(set) var values: [String: Any] = [:]
 
-    /// 原版主题色：主蓝 `#3FA9E2`（从 Assets.car 与设置页观测），
+    /// 原版主题色：主蓝 `#3FA9E2`（观察自 Assets.car 与设置页），
     /// 设置栏另有一个蓝 `#3498db`。
     let accentColor = Color(red: 0x3F / 255, green: 0xA9 / 255, blue: 0xE2 / 255)
 
@@ -23,16 +23,15 @@ final class SettingsModel: ObservableObject {
 
     /// 设置项的默认值也来自那份 plist，这里读回来做初始值。
     private func loadValues() {
-        guard let url = Bundle.main.url(forResource: "XXTEBuiltInDefaults", withExtension: "plist"),
-              let data = try? Data(contentsOf: url),
-              let top = (try? PropertyListSerialization.propertyList(from: data, format: nil)) as? [String: Any] else { return }
-        for (_, rows) in top where rows is [[String: Any]] {
-            for row in rows as! [[String: Any]] {
-                guard let key = row["key"] as? String else { continue }
-                if defaults.object(forKey: key) == nil, let fallback = row["default"] {
-                    defaults.set(fallback, forKey: key)
+        for section in sections {
+            for row in section.rows {
+                if defaults.object(forKey: row.key) == nil,
+                   let fallback = ObservedSettings.defaultValue(for: row.key) {
+                    defaults.set(fallback, forKey: row.key)
                 }
-                values[key] = defaults.object(forKey: key) ?? row["default"]
+                values[row.key] = defaults.object(forKey: row.key)
+                    ?? ObservedSettings.defaultValue(for: row.key)
+                    ?? false
             }
         }
     }
@@ -42,6 +41,7 @@ final class SettingsModel: ObservableObject {
     func bool(for key: String) -> Bool {
         if let b = values[key] as? Bool { return b }
         if let i = values[key] as? Int { return i != 0 }
+        if let d = values[key] as? Double { return d != 0 }
         return false
     }
 
@@ -56,34 +56,23 @@ final class SettingsModel: ObservableObject {
     /// 同一行里的 `values` 才是实际存储值；两者按下标对应。
     func setPicker(_ displayIndex: Int, for key: String) {
         let row = sections.flatMap(\.rows).first { $0.key == key }
-        guard case .picker(let options) = row?.control, options.indices.contains(displayIndex) else { return }
-        let stored = rawValues(for: key)[displayIndex]
-        defaults.set(stored, forKey: key)
-        values[key] = stored
+        guard let row, row.storedValues.indices.contains(displayIndex) else { return }
+        let stored = row.storedValues[displayIndex]
+        defaults.set(stored.raw, forKey: key)
+        values[key] = stored.raw
         objectWillChange.send()
     }
 
     /// 当前 picker 选项的下标。
     func pickerIndex(for key: String) -> Int {
         let row = sections.flatMap(\.rows).first { $0.key == key }
-        guard case .picker(let options) = row?.control else { return 0 }
-        let raw = rawValues(for: key)
-        let current = values[key]
-        if let idx = raw.firstIndex(where: { ($0 as? NSObject) == (current as? NSObject) }) { return idx }
-        return 0
-    }
-
-    /// 行内 `values` 数组（存储值），没有就用 options。
-    private func rawValues(for key: String) -> [Any] {
-        guard let url = Bundle.main.url(forResource: "XXTEBuiltInDefaults", withExtension: "plist"),
-              let data = try? Data(contentsOf: url),
-              let top = (try? PropertyListSerialization.propertyList(from: data, format: nil)) as? [String: Any] else { return [] }
-        for (_, rows) in top where rows is [[String: Any]] {
-            for row in rows as! [[String: Any]] where (row["key"] as? String) == key {
-                if let v = row["values"] as? [Any] { return v }
-            }
+        guard let row else { return 0 }
+        guard let current = values[key] else { return 0 }
+        let currentValue = StoredValue(current)
+        if let idx = row.storedValues.firstIndex(where: { $0.sameAs(currentValue) }) {
+            return idx
         }
-        return []
+        return 0
     }
 
     // MARK: 常用的具名开关（对应原版 key）

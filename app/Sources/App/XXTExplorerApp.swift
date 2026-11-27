@@ -15,8 +15,7 @@ struct XXTExplorerApp: App {
 }
 
 /// 根界面：文件浏览器 + 脚本列表 + 设置，三个 tab。
-/// 原版是 UITabBarController，tab 项在 `en.lproj/XXTEBuiltInDefaults.plist` 的
-/// `EXPLORER_HOME_SERIES` 之外，图标名形如 `XXTExplorerViewSectionHomeSeriesRootIcon`。
+/// 原版是 UITabBarController，图标名形如 `XXTExplorerViewSectionHomeSeriesRootIcon`。
 struct RootView: View {
     @EnvironmentObject private var settings: SettingsModel
 
