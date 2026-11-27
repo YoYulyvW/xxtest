@@ -9,28 +9,39 @@
 #   最后 ldid 补 ad-hoc 签名、zip 成 Payload/ 结构的 .tipa。
 #
 # 依赖: macOS + Xcode（GitHub Actions macos-14 runner 自带）。不需要开发者证书。
+#
+# 注意: macOS 默认 bash 是 3.2，不能用 mapfile/readarray，这里用 for + 数组。
 set -euo pipefail
 
 SRC="${1:?usage: build-swiftui.sh <app-source-dir> <out.tipa>}"
 OUT="${2:?usage: build-swiftui.sh <app-source-dir> <out.tipa>}"
 LDID="${LDID:-/workspace/tools/ldid}"
-ENTITLEMENTS="${ENTITLEMENTS:-$(dirname "$0")/../entitlements/minimal.entitlements.plist}"
+ENTITLEMENTS="${ENTITLEMENTS:-$(cd "$(dirname "$0")/.." && pwd)/entitlements/minimal.entitlements.plist}"
 WORK="$(mktemp -d "${TMPDIR:-/tmp}/xxtswiftui.XXXXXX")"
 cleanup() { rm -rf "$WORK"; }
 trap cleanup EXIT
 
 command -v xcrun >/dev/null 2>&1 || { echo "需要 macOS + Xcode" >&2; exit 1; }
+[ -f "$ENTITLEMENTS" ] || { echo "找不到 entitlements: $ENTITLEMENTS" >&2; exit 1; }
 
 SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
 TARGET=arm64-apple-ios16.0
-BUNDLE_ID=com.xxtouch.XXTExplorer
 APPNAME=XXTExplorer
 
 echo "==> SDK: $SDK"
-echo "==> 编译 SwiftUI 源码"
+echo "==> 收集 Swift 源文件"
 cd "$SRC"
-mapfile -t SOURCES < <(find Sources -name '*.swift' | sort)
-echo "    源文件: ${#SOURCES[@]}"
+SOURCES=""
+COUNT=0
+for f in $(find Sources -name '*.swift' | sort); do
+  SOURCES="$SOURCES $f"
+  COUNT=$((COUNT+1))
+done
+echo "    源文件: $COUNT"
+[ "$COUNT" -gt 0 ] || { echo "没有源文件" >&2; exit 1; }
+
+echo "==> 编译 SwiftUI 源码"
+# shellcheck disable=SC2086
 xcrun -sdk iphoneos swiftc \
   -target "$TARGET" \
   -sdk "$SDK" \
@@ -39,7 +50,7 @@ xcrun -sdk iphoneos swiftc \
   -framework SwiftUI \
   -framework UIKit \
   -framework Foundation \
-  "${SOURCES[@]}" \
+  $SOURCES \
   -o "$WORK/$APPNAME"
 
 echo "==> 组装 .app"

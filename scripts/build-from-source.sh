@@ -8,6 +8,8 @@
 #   1) IPHONEOS_DEPLOYMENT_TARGET 7.0 -> 13.0   (Xcode 15 最低支持 12.0)
 #   2) VALID_ARCHS "armv7 arm64 ..." -> arm64   (armv7 已废弃)
 #   3) CODE_SIGN_IDENTITY="" / CODE_SIGNING_REQUIRED=NO（不签名，后面用 ldid 补）
+#
+# 注意: macOS 默认 bash 是 3.2，不能用 mapfile/readarray。
 set -euo pipefail
 
 SRC="${1:?usage: build-from-source.sh <src-dir> <out.tipa>}"
@@ -16,6 +18,8 @@ LDID="${LDID:-/workspace/tools/ldid}"
 WORK="$(mktemp -d "${TMPDIR:-/tmp}/xxtbuild.XXXXXX")"
 cleanup() { rm -rf "$WORK"; }
 trap cleanup EXIT
+
+command -v xcodebuild >/dev/null 2>&1 || { echo "需要 macOS + Xcode" >&2; exit 1; }
 
 cd "$SRC"
 echo "==> 调整工程设置以适配现代 Xcode"
@@ -65,6 +69,8 @@ find . -type d -name '_CodeSignature' -prune -exec rm -rf {} +
 echo "==> 打包 $OUT"
 mkdir -p "$(dirname "$OUT")"
 rm -f "$OUT"
-(cd "$WORK" && mkdir -p pkg/Payload && cp -a "$APP" pkg/Payload/ && cd pkg && zip -q -r -y -X "$OUT" Payload)
+mkdir -p "$WORK/pkg/Payload"
+cp -a "$APP" "$WORK/pkg/Payload/"
+(cd "$WORK/pkg" && zip -q -r -y -X "$OUT" Payload)
 ls -la "$OUT"
 echo "==> 完成"

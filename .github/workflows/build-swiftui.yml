@@ -32,10 +32,11 @@ jobs:
           chmod +x "$HOME/tools/ldid"
           echo "LDID=$HOME/tools/ldid" >> "$GITHUB_ENV"
 
-      - name: Select Xcode
+      - name: Show toolchain
         run: |
-          sudo xcode-select -s /Applications/Xcode_15.4.app
+          xcode-select -p
           xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-path
 
       - name: Build .tipa
         env:
@@ -45,10 +46,12 @@ jobs:
           ./scripts/build-swiftui.sh app "out/$OUTNAME"
 
       - name: Verify
+        env:
+          OUTNAME: ${{ inputs.output_name || 'XXTExplorer-replica-troll.tipa' }}
         run: |
           cd out
           rm -rf v && mkdir v && cd v
-          unzip -q ../*.tipa
+          unzip -q "../$OUTNAME"
           "$LDID" -h Payload/XXTExplorer.app/XXTExplorer | head -5
           file Payload/XXTExplorer.app/XXTExplorer
           plutil -p Payload/XXTExplorer.app/Info.plist | head -20

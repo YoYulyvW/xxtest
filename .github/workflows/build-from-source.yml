@@ -31,6 +31,11 @@ jobs:
           chmod +x "$HOME/tools/ldid"
           echo "LDID=$HOME/tools/ldid" >> "$GITHUB_ENV"
 
+      - name: Show toolchain
+        run: |
+          xcode-select -p
+          xcodebuild -version
+
       - name: Build
         env:
           OUTNAME: ${{ inputs.output_name || 'XXTExplorer-fromsrc-troll.tipa' }}

@@ -50,10 +50,12 @@ jobs:
           ./scripts/troll-repack.sh work/input.tipa "work/$OUTNAME"
 
       - name: Verify
+        env:
+          OUTNAME: ${{ inputs.output_name || 'XXTExplorer-troll.tipa' }}
         run: |
           cd work
           rm -rf verify && mkdir verify && cd verify
-          unzip -q ../XXTExplorer-troll.tipa
+          unzip -q "../$OUTNAME"
           find Payload -type f | while read -r f; do
             if file -b "$f" | grep -q Mach-O; then
               "$LDID" -h "$f" > /tmp/c.txt 2>&1 || true
