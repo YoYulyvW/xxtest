@@ -271,7 +271,7 @@ struct FileEntryLabel: View {
             if showViewer {
                 Text(entry.kind.viewer.displayName)
                     .font(.caption2)
-                    .foregroundColor(.tertiaryLabel)
+                    .foregroundColor(Color.secondary.opacity(0.7))
             }
         }
         .contentShape(Rectangle())
