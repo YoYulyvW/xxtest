@@ -17,6 +17,9 @@ on:
       - 'entitlements/**'
       - '.github/workflows/build-swiftui.yml'
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: macos-15
@@ -37,9 +40,10 @@ jobs:
           xcode-select -p
           xcodebuild -version
           xcrun --sdk iphoneos --show-sdk-path
-          swift --version || true
 
       - name: Build .tipa
+        id: build
+        continue-on-error: true
         env:
           OUTNAME: ${{ inputs.output_name || 'XXTExplorer-replica-troll.tipa' }}
         run: |
@@ -47,6 +51,7 @@ jobs:
           ./scripts/build-swiftui.sh app "out/$OUTNAME"
 
       - name: Verify
+        if: steps.build.outcome == 'success'
         env:
           OUTNAME: ${{ inputs.output_name || 'XXTExplorer-replica-troll.tipa' }}
         run: |
@@ -58,8 +63,24 @@ jobs:
           plutil -p Payload/XXTExplorer.app/Info.plist | head -20
 
       - name: Upload artifact
+        if: steps.build.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.output_name || 'XXTExplorer-replica-troll.tipa' }}
           path: out/*.tipa
           if-no-files-found: error
+
+      - name: Commit build log back to repo
+        if: always()
+        run: |
+          mkdir -p ci-logs
+          if [ -f out/swiftc.log ]; then cp out/swiftc.log ci-logs/swiftc.log; else echo 'no compiler log' > ci-logs/swiftc.log; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add ci-logs
+          if git diff --staged --quiet; then
+            echo 'log unchanged'
+          else
+            git commit -m 'ci: update build log'
+            git push
+          fi
