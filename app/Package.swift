@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "XXTExplorer",
-    platforms: [.iOS(.v16)],
+    platforms: [.iOS(.v17)],
     products: [
         .library(name: "XXTExplorerCore", targets: ["XXTExplorerCore"])
     ],

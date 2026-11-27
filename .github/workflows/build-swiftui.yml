@@ -37,6 +37,7 @@ jobs:
           xcode-select -p
           xcodebuild -version
           xcrun --sdk iphoneos --show-sdk-path
+          swift --version || true
 
       - name: Build .tipa
         env:

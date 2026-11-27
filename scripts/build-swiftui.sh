@@ -25,7 +25,7 @@ command -v xcrun >/dev/null 2>&1 || { echo "需要 macOS + Xcode" >&2; exit 1; }
 [ -f "$ENTITLEMENTS" ] || { echo "找不到 entitlements: $ENTITLEMENTS" >&2; exit 1; }
 
 SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
-TARGET=arm64-apple-ios16.0
+TARGET=arm64-apple-ios17.0
 APPNAME=XXTExplorer
 
 echo "==> SDK: $SDK"
@@ -51,7 +51,14 @@ xcrun -sdk iphoneos swiftc \
   -framework UIKit \
   -framework Foundation \
   $SOURCES \
-  -o "$WORK/$APPNAME"
+  -o "$WORK/$APPNAME" > "$WORK/swiftc.log" 2>&1
+rc=$?
+if [ "$rc" -ne 0 ]; then
+  echo "编译失败，错误输出：" >&2
+  cat "$WORK/swiftc.log" >&2
+  exit "$rc"
+fi
+cat "$WORK/swiftc.log"
 
 echo "==> 组装 .app"
 APPDIR="$WORK/$APPNAME.app"
