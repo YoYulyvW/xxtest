@@ -27,7 +27,7 @@ Sources/Network/CloudApiSigner.swift:174:17: warning: 'CC_MD5' was deprecated in
     资源: zh-Hant.lproj
 ==> ldid ad-hoc 重签（保留 entitlement）
 ==> 校验
-Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/xxtswiftui.q4N26s/XXTouchReplica.app/XXTouchReplica
+Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/xxtswiftui.y4fZBq/XXTouchReplica.app/XXTouchReplica
 Identifier=XXTouchReplica
 CodeDirectory v=20400 size=9543 flags=0x0(none) hashes=288+7 location=embedded
 Hash type=sha256 size=32
