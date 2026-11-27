@@ -42,6 +42,8 @@ echo "    源文件: $COUNT"
 
 echo "==> 编译 SwiftUI 源码"
 # shellcheck disable=SC2086
+LOGDIR="$(dirname "$OUT")"
+mkdir -p "$LOGDIR"
 xcrun -sdk iphoneos swiftc \
   -target "$TARGET" \
   -sdk "$SDK" \
@@ -53,9 +55,27 @@ xcrun -sdk iphoneos swiftc \
   $SOURCES \
   -o "$WORK/$APPNAME" > "$WORK/swiftc.log" 2>&1
 rc=$?
+cp "$WORK/swiftc.log" "$LOGDIR/swiftc.log" || true
+if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+  {
+    echo "### swiftc 编译日志"
+    echo
+    echo '\`\`\`'
+    cat "$WORK/swiftc.log"
+    echo '\`\`\`'
+  } >> "$GITHUB_STEP_SUMMARY" || true
+fi
 if [ "$rc" -ne 0 ]; then
   echo "编译失败，错误输出：" >&2
   cat "$WORK/swiftc.log" >&2
+  # 把首条错误变成 annotation，公开页面上直接能看见
+  if [ -n "${GITHUB_OUTPUT:-}" ]; then
+    while IFS= read -r line; do
+      case "$line" in
+        *": error:"*) echo "::error::${line#*: }" ;;
+      esac
+    done < "$WORK/swiftc.log"
+  fi
   exit "$rc"
 fi
 cat "$WORK/swiftc.log"
