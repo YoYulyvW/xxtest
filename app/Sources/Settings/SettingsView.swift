@@ -25,8 +25,8 @@ struct SettingsView: View {
                     }
                 }
                 Section("About") {
-                    LabeledContent("Version", value: "1.3.8 (build 206)")
-                    LabeledContent("Bundle ID", value: "com.xxtouch.XXTExplorer")
+                    LabeledContent("Version", value: "0.1.0 (build 1)")
+                    LabeledContent("Bundle ID", value: FeatureGate.bundleIdentifier)
                     LabeledContent("License", value: "Unlocked")
                 }
             }

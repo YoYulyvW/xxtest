@@ -32,7 +32,7 @@ esac
 
 SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
 TARGET=arm64-apple-ios17.0
-APPNAME=XXTExplorer
+APPNAME=XXTouchReplica
 
 echo "==> SDK: $SDK"
 echo "==> 收集 Swift 源文件"

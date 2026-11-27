@@ -10,6 +10,10 @@ import Foundation
 /// 方便对照原版确认没有漏，也没有多加。
 enum FeatureGate {
 
+    /// 本复刻版的 Bundle ID。与原版 `com.xxtouch.XXTExplorer` 不同，
+    /// 这样两个 app 能在同一台设备上共存。
+    static let bundleIdentifier = "com.yoyulyvw.xxtouchreplica"
+
     /// 永远为真。没有授权码，没有设备绑定，没有解绑次数，没有试用倒计时。
     static let isUnlocked: Bool = true
 

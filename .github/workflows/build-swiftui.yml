@@ -8,7 +8,7 @@ on:
       output_name:
         description: '输出文件名'
         required: false
-        default: 'XXTExplorer-replica-troll.tipa'
+        default: 'XXTouchReplica-troll.tipa'
   push:
     branches: [main]
     paths:
@@ -45,7 +45,7 @@ jobs:
         id: build
         continue-on-error: true
         env:
-          OUTNAME: ${{ inputs.output_name || 'XXTExplorer-replica-troll.tipa' }}
+          OUTNAME: ${{ inputs.output_name || 'XXTouchReplica-troll.tipa' }}
         run: |
           chmod +x scripts/build-swiftui.sh
           ./scripts/build-swiftui.sh app "out/$OUTNAME"
@@ -53,21 +53,23 @@ jobs:
       - name: Verify
         if: steps.build.outcome == 'success'
         env:
-          OUTNAME: ${{ inputs.output_name || 'XXTExplorer-replica-troll.tipa' }}
+          OUTNAME: ${{ inputs.output_name || 'XXTouchReplica-troll.tipa' }}
         run: |
           cd out
           rm -rf v && mkdir v && cd v
           unzip -q "../$OUTNAME"
-          "$LDID" -h Payload/XXTExplorer.app/XXTExplorer | head -5
-          file Payload/XXTExplorer.app/XXTExplorer
-          plutil -p Payload/XXTExplorer.app/Info.plist | head -20
-          ls -la ../
+          ls -la Payload/
+          "$LDID" -h Payload/XXTouchReplica.app/XXTouchReplica | head -6
+          file Payload/XXTouchReplica.app/XXTouchReplica
+          plutil -p Payload/XXTouchReplica.app/Info.plist | head -20
+          echo '--- entitlements ---'
+          "$LDID" -e Payload/XXTouchReplica.app/XXTouchReplica
 
       - name: Upload artifact
         if: steps.build.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.output_name || 'XXTExplorer-replica-troll.tipa' }}
+          name: ${{ inputs.output_name || 'XXTouchReplica-troll.tipa' }}
           path: out/*.tipa
           if-no-files-found: error
 
@@ -87,6 +89,7 @@ jobs:
             echo '- 时间: '"$(date -u '+%Y-%m-%d %H:%M:%S UTC')"
             echo '- 提交: '"$GITHUB_SHA"
             echo '- 工具链: '"$(xcodebuild -version | head -1)"
+            echo '- Bundle ID: com.yoyulyvw.xxtouchreplica'
             echo '- 产物:'
             ls -la dist/ 2>/dev/null || true
           } > dist/BUILD.md

@@ -5,21 +5,21 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>X.X.T.</string>
+	<string>XXTouch Replica</string>
 	<key>CFBundleExecutable</key>
-	<string>XXTExplorer</string>
+	<string>XXTouchReplica</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.xxtouch.XXTExplorer</string>
+	<string>com.yoyulyvw.xxtouchreplica</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>XXTExplorer</string>
+	<string>XXTouchReplica</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.3.8</string>
+	<string>0.1.0</string>
 	<key>CFBundleVersion</key>
-	<string>206</string>
+	<string>1</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>MinimumOSVersion</key>

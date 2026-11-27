@@ -2,14 +2,14 @@
 import PackageDescription
 
 let package = Package(
-    name: "XXTExplorer",
+    name: "XXTouchReplica",
     platforms: [.iOS(.v17)],
     products: [
-        .library(name: "XXTExplorerCore", targets: ["XXTExplorerCore"])
+        .library(name: "XXTouchReplicaCore", targets: ["XXTouchReplicaCore"])
     ],
     targets: [
         .target(
-            name: "XXTExplorerCore",
+            name: "XXTouchReplicaCore",
             path: "Sources",
             resources: [.process("Resources")]
         )

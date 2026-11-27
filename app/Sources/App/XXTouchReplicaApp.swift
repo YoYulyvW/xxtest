@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct XXTExplorerApp: App {
+struct XXTouchReplicaApp: App {
     @StateObject private var fs = FileSystemModel()
     @StateObject private var settings = SettingsModel()
 

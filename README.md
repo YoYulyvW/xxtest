@@ -12,13 +12,23 @@
 
 复刻版产物（CI 自动发布）：
 
-- https://github.com/YoYulyvW/xxtest/raw/main/dist/XXTExplorer-replica-troll.tipa
-- 构建记录：https://github.com/YoYulyvW/xxtest/blob/main/dist/BUILD.md
+- https://github.com/YoYulyvW/xxtest/raw/main/dist/XXTouchReplica-troll.tipa
+
+复刻版的身份与原版完全分开，可以同机共存：
+
+| | 原版 | 复刻版 |
+|---|---|---|
+| Bundle ID | `com.xxtouch.XXTExplorer` | `com.yoyulyvw.xxtouchreplica` |
+| 显示名 | X.X.T. | XXTouch Replica |
+| 可执行文件 | XXTExplorer | XXTouchReplica |
+| 版本 | 1.3.8 (206) | 0.1.0 (1) |
+
+构建记录：https://github.com/YoYulyvW/xxtest/blob/main/dist/BUILD.md
 
 原版重打包（本地跑过，见下文「路线 A」）：
 
 ```bash
-./scripts/troll-repack.sh app.tipa XXTExplorer-troll.tipa
+./scripts/troll-repack.sh app.tipa XXTouch-original-troll.tipa
 ```
 
 ## 路线 C：SwiftUI 复刻版
@@ -28,7 +38,7 @@
 | 文件 | 内容 | 证据来源 |
 |---|---|---|
 | `Support/ObservedSettings.swift` | plist 驱动的设置模型 | `en.lproj/XXTEBuiltInDefaults.plist`（GLOBAL_DEFAULTS / EXPLORER_USER_DEFAULTS / REMOTE_USER_DEFAULTS / SECTION_META / EXPLORER_HOME_SERIES） |
-| `Support/FeatureGate.swift` | 功能清单，**不做激活授权** | 见下文「授权已去掉」 |
+| `Support/FeatureGate.swift` | 功能清单 + 本 app 的 Bundle ID，**不做激活授权** | 见下文「授权已去掉」 |
 | `Explorer/FileEntry.swift` | 18 种文件类型 → 查看器分派 | `XXTEAppDefines.plist` 的 `AVAILABLE_VIEWER` |
 | `Explorer/FileSystemModel.swift` | 目录读取 + 排序（创建/修改/名称/类型/大小，升降序） | `XXTExplorerViewEntryListSortFieldKey` / `...SortOrderKey` |
 | `Explorer/ExplorerView.swift` | 文件浏览器 + Home 入口 + swipe 复制路径 | `EXPLORER_HOME_SERIES` / `XXTExplorerViewEntryHomeEnabledKey` / `...HideOperationLabelKey` |
@@ -40,7 +50,7 @@
 本地编译：
 
 ```bash
-./scripts/build-swiftui.sh app out/XXTExplorer-replica-troll.tipa
+./scripts/build-swiftui.sh app out/XXTouchReplica-troll.tipa
 ```
 
 CI：`.github/workflows/build-swiftui.yml`（macos-15，push 到 main 且改动 app/ 时触发，
@@ -71,6 +81,7 @@ CI：`.github/workflows/build-swiftui.yml`（macos-15，push 到 main 且改动 
 - 原版的语法高亮用 Sublime Text 风格的 `.tmLanguage`，复刻版用等宽字体代替。
 - 1.3.8 的 `Settings.Pro.bundle` / `XXTEMoreReferences.bundle` 在上游 MIT 老仓里没有。
 - 目标系统 iOS 17.0+（用了 `.topBarLeading`、`ContentUnavailableView` 等 17+ API）。
+- 包名与原版不同：`com.yoyulyvw.xxtouchreplica`，可与原版并存安装。
 
 ## 路线 A：重打包原版 .tipa
 
@@ -98,7 +109,7 @@ CI：`.github/workflows/repack-trollstore.yml`（ubuntu-latest，含每日定时
 
 ```bash
 git clone --depth 1 https://github.com/XXTouchNG/XXTouchApp.git src
-./scripts/build-from-source.sh src out/XXTExplorer-fromsrc-troll.tipa
+./scripts/build-from-source.sh src out/XXTouch-fromsrc-troll.tipa
 ```
 
 脚本会做三处适配（现代 Xcode 拒收 2018 年的工程）：
