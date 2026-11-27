@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 /// 本地 daemon（`1ferver`）HTTP 客户端。
 ///

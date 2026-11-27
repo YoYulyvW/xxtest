@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 import CommonCrypto
 
 /// 原版的服务端配置。全部来自 `XXTEAppDefines.plist`（已剔除非法的购买/授权项）。

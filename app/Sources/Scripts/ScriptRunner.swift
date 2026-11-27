@@ -111,16 +111,31 @@ final class ScriptRunner: ObservableObject {
         return RunResult(mode: .builtin, output: builtin.output, error: builtin.error)
     }
 
+    /// daemon 返回的结果。用 class 盒子装，因为闭包里改 var 在并发检查下会被拦。
+    private final class Box: @unchecked Sendable {
+        var value: Result<(output: [String], error: String?), Error> = .failure(DaemonError.badJSON)
+    }
+
     private func runViaDaemon(_ url: URL) -> Result<(output: [String], error: String?), Error> {
-        var result: Result<(output: [String], error: String?), Error> = .failure(DaemonError.badJSON)
+        let box = Box()
         let semaphore = DispatchSemaphore(value: 0)
         daemon.launchScript(path: url.path) { outcome in
-            result = outcome.map { (output: [], error: nil) }
+            switch outcome {
+            case .success(let data):
+                let stdout = data["stdout"] as? String ?? ""
+                let stderr = data["stderr"] as? String ?? ""
+                let output: [String] = stdout.isEmpty
+                    ? (stderr.isEmpty ? [] : stderr.split(separator: "\n").map(String.init))
+                    : stdout.split(separator: "\n").map(String.init)
+                box.value = .success((output: output, error: nil))
+            case .failure(let error):
+                box.value = .failure(error)
+            }
             semaphore.signal()
         }
-        // daemon 在本机，10 秒超时足够
+        // daemon 在本机，超时时间给足
         _ = semaphore.wait(timeout: .now() + (definitions.connectionTimeout + 2))
-        return result
+        return box.value
     }
 
     private func runViaBuiltin(_ url: URL) -> (output: [String], error: String?) {

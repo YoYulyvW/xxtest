@@ -45,6 +45,10 @@ jobs:
         run: |
           ./scripts/check-ios15-apis.sh app
 
+      - name: Typecheck core (fast feedback)
+        run: |
+          ./scripts/typecheck-core.sh .
+
       - name: Build .tipa
         id: build
         continue-on-error: true
