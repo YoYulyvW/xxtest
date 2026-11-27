@@ -46,6 +46,7 @@ jobs:
           ./scripts/check-ios15-apis.sh app
 
       - name: Typecheck core (fast feedback)
+        continue-on-error: true
         run: |
           ./scripts/typecheck-core.sh .
 

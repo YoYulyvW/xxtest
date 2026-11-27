@@ -4,8 +4,10 @@
 # 用途: 快速抓 Swift 层的类型错误（tuple 推断、闭包签名、泛型），
 # 不用等 CI 的 macOS runner 跑一轮才发现。
 #
-# 做法: 给 CommonCrypto 造最小 stub，只 typecheck 不依赖 SwiftUI 的那部分源码
-# （网络层、Lua 层、设置模型、文件模型）。SwiftUI 视图只能靠 CI 的真 SDK 编译。
+# macOS 上用系统自带的 CommonCrypto；Linux 上造最小 stub。
+# 只 typecheck 不依赖 SwiftUI/Combine 的那部分源码
+# （网络层、Lua 层、设置模型、文件模型）。
+# SwiftUI 视图只能靠 CI 的真 SDK 编译验证。
 #
 # 用法: typecheck-core.sh [repo-root]
 set -uo pipefail
@@ -17,11 +19,12 @@ STUBS="$ROOT/.typecheck-stubs"
 
 command -v "$SW" >/dev/null 2>&1 || { echo "需要 swiftc" >&2; exit 1; }
 
-echo "==> 准备 stub"
-rm -rf "$STUBS"
-mkdir -p "$STUBS"
-
-cat > "$STUBS/CommonCrypto.h" <<'EOF'
+EXTRA_ARGS=""
+if [ "$(uname -s)" != "Darwin" ]; then
+  echo "==> 准备 CommonCrypto stub（Linux）"
+  rm -rf "$STUBS"
+  mkdir -p "$STUBS"
+  cat > "$STUBS/CommonCrypto.h" <<'EOF'
 #ifndef STUB_COMMONCRYPTO_H
 #define STUB_COMMONCRYPTO_H
 #include <stddef.h>
@@ -36,21 +39,22 @@ extern unsigned char CC_SHA1(const void*, CC_LONG, unsigned char*);
 extern unsigned char CC_MD5(const void*, CC_LONG, unsigned char*);
 #endif
 EOF
-
-cat > "$STUBS/module.modulemap" <<'EOF'
+  cat > "$STUBS/module.modulemap" <<'EOF'
 module CommonCrypto {
     header "CommonCrypto.h"
     export *
 }
 EOF
+  EXTRA_ARGS="-Xcc -I$STUBS -Xcc -fmodule-map-file=$STUBS/module.modulemap -Xcc -fmodules"
+else
+  echo "==> 用系统 CommonCrypto"
+fi
 
 echo "==> typecheck（网络层 / Lua 层 / 设置模型 / 文件模型）"
 cd "$APP" || exit 1
 
 "$SW" -typecheck \
-  -Xcc -I"$STUBS" \
-  -Xcc -fmodule-map-file="$STUBS/module.modulemap" \
-  -Xcc -fmodules \
+  $EXTRA_ARGS \
   -Xcc -ISources/CLua \
   -Xcc -DLUA_COMPAT_5_2 -Xcc -DLUA_USE_IOS \
   -import-objc-header Sources/CLua/XXTouchReplica-Bridging-Header.h \
