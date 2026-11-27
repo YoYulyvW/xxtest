@@ -11,7 +11,7 @@ final class FileSystemModel: ObservableObject {
 
     /// 原版的排序字段 / 顺序，对应 `XXTExplorerViewEntryListSortFieldKey` /
     /// `XXTExplorerViewEntryListSortOrderKey`。
-    enum SortField: Int, CaseIterable {
+    nonisolated enum SortField: Int, CaseIterable {
         case creationDate, modificationDate, displayName, itemType, itemSize
         var title: String {
             switch self {
@@ -24,7 +24,7 @@ final class FileSystemModel: ObservableObject {
         }
     }
 
-    enum SortOrder: Int, CaseIterable {
+    nonisolated enum SortOrder: Int, CaseIterable {
         case ascend, descend
         var title: String { self == .ascend ? "Ascend" : "Descend" }
     }
@@ -93,7 +93,7 @@ final class FileSystemModel: ObservableObject {
         }
     }
 
-    static func sort(_ items: [FileEntry], by field: SortField, order: SortOrder) -> [FileEntry] {
+    nonisolated static func sort(_ items: [FileEntry], by field: SortField, order: SortOrder) -> [FileEntry] {
         var out = items
         switch field {
         case .creationDate:

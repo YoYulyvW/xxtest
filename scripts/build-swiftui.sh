@@ -22,6 +22,12 @@ cleanup() { rm -rf "$WORK"; }
 trap cleanup EXIT
 
 command -v xcrun >/dev/null 2>&1 || { echo "需要 macOS + Xcode" >&2; exit 1; }
+
+# 在 cd 之前把 OUT 变成绝对路径，否则后面 cd "$SRC" 会让相对路径指向 app/ 里面
+case "$OUT" in
+  /*) OUT_ABS="$OUT" ;;
+  *)  OUT_ABS="$PWD/$OUT" ;;
+esac
 [ -f "$ENTITLEMENTS" ] || { echo "找不到 entitlements: $ENTITLEMENTS" >&2; exit 1; }
 
 SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
@@ -42,7 +48,7 @@ echo "    源文件: $COUNT"
 
 echo "==> 编译 SwiftUI 源码"
 # shellcheck disable=SC2086
-LOGDIR="$(dirname "$OUT")"
+LOGDIR="$(dirname "$OUT_ABS")"
 mkdir -p "$LOGDIR"
 if xcrun -sdk iphoneos swiftc \
   -target "$TARGET" \
@@ -102,10 +108,10 @@ echo "==> 校验"
 "$LDID" -h "$APPNAME" | head -5
 
 echo "==> 打包 $OUT"
-mkdir -p "$(dirname "$OUT")"
-rm -f "$OUT"
+mkdir -p "$(dirname "$OUT_ABS")"
+rm -f "$OUT_ABS"
 mkdir -p "$WORK/pkg/Payload"
 cp -a "$APPDIR" "$WORK/pkg/Payload/"
-(cd "$WORK/pkg" && zip -q -r -y -X "$OUT" Payload)
-ls -la "$OUT"
+(cd "$WORK/pkg" && zip -q -r -y -X "$OUT_ABS" Payload)
+ls -la "$OUT_ABS"
 echo "==> 完成"
