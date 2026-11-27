@@ -73,10 +73,22 @@ CI：`.github/workflows/build-swiftui.yml`（macos-15，push 到 main 且改动 
 ./scripts/check-no-license.sh
 ```
 
+### 检查脚本
+
+| 脚本 | 作用 |
+|---|---|
+| `scripts/check-ios15-apis.sh` | 扫 iOS 16+ API、UIColor-only 成员误用，确认部署目标与 Lua 运行时就位 |
+| `scripts/check-no-license.sh` | 扫授权机制标识（注释行不算） |
+| `scripts/typecheck-core.sh` | 在 Linux 上用 CommonCrypto stub 做类型检查，不用等 CI |
+| `scripts/build-swiftui.sh` | Swift + Lua 交叉编译，打包签名 |
+| `scripts/troll-repack.sh` | 把原版 tipa 重签成 TrollStore 可装包 |
+| `scripts/build-from-source.sh` | 从上游 MIT 源码编译 |
+
 ### 已知边界
 
-- 复刻版是**文件浏览器 + 设置 + 脚本列表**，不含原版的 Lua 运行时、OCR、注入、远控、
-  加密格式。原版的核心能力靠越狱环境下的 `1ferver` daemon 和 tweak 注入。
+- 复刻版是**文件浏览器 + 脚本 + 设备/远控 + 设置**。内置的是标准 Lua 5.3.6，
+  不含原版的 touch/screen/proc/app 等 XXTouch 专有扩展，也不含 OCR 与注入。
+  完整能力靠越狱环境下的 `1ferver` daemon + tweak 注入，装了 daemon 时脚本会自动走 daemon。
 - 原版的图标是自带 PNG 图标集（`xxte-white-icons.plist`），复刻版用 SF Symbols 代替。
 - 原版的语法高亮用 Sublime Text 风格的 `.tmLanguage`，复刻版用等宽字体代替。
 - 1.3.8 的 `Settings.Pro.bundle` / `XXTEMoreReferences.bundle` 在上游 MIT 老仓里没有。
@@ -87,6 +99,35 @@ CI：`.github/workflows/build-swiftui.yml`（macos-15，push 到 main 且改动 
   - 编译目标锁在 `arm64-apple-ios15.0`，任何 16+ API 编译期就报错
   - CI 有 `./scripts/check-ios15-apis.sh` 扫一遍，防止 target 被改回去
 - 包名与原版不同：`com.yoyulyvw.xxtouchreplica`，可与原版并存安装。
+
+
+## 路线 C 包含什么
+
+| 能力 | 实现 | 证据来源 |
+|---|---|---|
+| 云端 API | 阿里云 API 网关完整签名（HMAC-SHA256 + `X-Ca-*` 头体系） | 原版 `XXTECloudApiSdk`，上游 MIT 源码 `Libraries/CloudApiSdk/`；密钥在 `XXTEAppDefines.plist` |
+| 本地 daemon API | 19 个动作端点，POST + JSON | 1.3.8 二进制扫出的动作名 + 上游 `XXLocalNetService.m` |
+| 设备信息 / 远控 | Device tab，含 `open_remote_access` / `close_remote_access` | 原版 `XXTEMoreMoreView` |
+| 多语言界面 | 10 个语言包（zh-Hans/zh-Hant/ja/ko/de/fr/es/ru/vi/pt-BR） | 原版各语言 `Localizable.strings`，剔除了 45 个授权相关 key |
+| Lua 运行时 | 内置 Lua 5.3.6（MIT），纯 Lua 可跑 | Lua 官方源码，改造成能在 iOS 编过（`LUA_USE_IOS`） |
+
+### 脚本执行的两条路
+
+```
+装了原版 daemon  → 走 daemon 的 launch_script_file（完整的 XXTouch 扩展）
+没装 daemon      → 走内置 Lua 5.3.6（纯 Lua，touch/screen 这些扩展没有）
+```
+
+界面左上角会显示当前走哪条路（Daemon / Builtin Lua）。
+
+### 签名验证
+
+阿里云签名不是照着文档抄的，是对着原版 `SignUtil.m` 逐行还原的，
+并且用 C/openssl 复算过——待签串和 Python 按原版逻辑算的结果一致：
+
+```
+sign = 7WdRfe9OiD8itbDK5gZbpyf9nzT5IRVMs15/YK2SSqw=
+```
 
 ## 路线 A：重打包原版 .tipa
 
