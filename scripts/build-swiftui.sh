@@ -39,8 +39,12 @@ APPNAME=XXTouchReplica
 
 echo "==> SDK: $SDK"
 echo "==> 收集 Swift 源文件"
-cd "$SRC"
-SOURCES=""
+# 在 cd 之前把 SRC 解析成绝对路径，否则后面的 CLUA_DIR 会在 cd 之后指向错误位置
+case "$SRC" in
+  /*) SRC_ABS="$SRC" ;;
+  *)  SRC_ABS="$PWD/$SRC" ;;
+esac
+cd "$SRC_ABS"
 COUNT=0
 for f in $(find Sources -name '*.swift' | sort); do
   SOURCES="$SOURCES $f"
@@ -55,7 +59,7 @@ LOGDIR="$(dirname "$OUT_ABS")"
 mkdir -p "$LOGDIR"
 
 # Lua 5.3.6 的 C 源码要一起编进去（Sources/CLua）
-CLUA_DIR="$SRC/Sources/CLua"
+CLUA_DIR="$SRC_ABS/Sources/CLua"
 LUA_OBJS=""
 if [ -d "$CLUA_DIR" ]; then
   echo "==> 编译 Lua 5.3.6 运行时"
@@ -81,8 +85,8 @@ if xcrun -sdk iphoneos swiftc \
   -framework SwiftUI \
   -framework UIKit \
   -framework Foundation \
-  -import-objc-header "$SRC/Sources/CLua/XXTouchReplica-Bridging-Header.h" \
-  -Xcc -I"$SRC/Sources/CLua" \
+  -import-objc-header "$CLUA_DIR/XXTouchReplica-Bridging-Header.h" \
+  -Xcc -I"$CLUA_DIR" \
   $SOURCES \
   $LUA_OBJS \
   -o "$WORK/$APPNAME" > "$WORK/swiftc.log" 2>&1
@@ -122,9 +126,9 @@ echo "==> 组装 .app"
 APPDIR="$WORK/$APPNAME.app"
 mkdir -p "$APPDIR"
 cp "$WORK/$APPNAME" "$APPDIR/$APPNAME"
-cp Info.plist "$APPDIR/Info.plist"
-if [ -d Resources ]; then
-  cp -a Resources/. "$APPDIR/"
+cp "$SRC_ABS/Info.plist" "$APPDIR/Info.plist"
+if [ -d "$SRC_ABS/Resources" ]; then
+  cp -a "$SRC_ABS/Resources/." "$APPDIR/"
   # .lproj 要在 .app 根目录，NSLocalizedString 才认得出语言包
   for lproj in "$APPDIR"/*.lproj; do
     [ -d "$lproj" ] || continue
