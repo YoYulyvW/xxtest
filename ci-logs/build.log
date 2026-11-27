@@ -3,12 +3,14 @@
 ==> 收集 Swift 源文件
     源文件: 18
 ==> 编译 Lua 5.3.6 运行时
-/Users/runner/work/xxtest/xxtest/app/Sources/CLua/loslib.c:143:14: error: 'system' is unavailable: not available on iOS
-  143 |   int stat = system(cmd);
-      |              ^
-/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk/usr/include/_stdlib.h:203:6: note: 'system' has been explicitly marked unavailable here
-  203 | int      system(const char *) __DARWIN_ALIAS_C(system);
-      |          ^
-1 error generated.
+    Lua 对象:       34 个
+==> 编译 SwiftUI 源码
+Sources/Scripts/ScriptRunner.swift:118:34: error: contextual type for closure argument list expects 1 argument, which cannot be implicitly ignored
+116 |         let semaphore = DispatchSemaphore(value: 0)
+117 |         daemon.launchScript(path: url.path) { outcome in
+118 |             result = outcome.map { (output: [], error: nil) }
+    |                                  `- error: contextual type for closure argument list expects 1 argument, which cannot be implicitly ignored
+119 |             semaphore.signal()
+120 |         }
 
-构建失败: Lua 编译失败: loslib.c
+构建失败: swiftc 编译失败 (exit 1)
