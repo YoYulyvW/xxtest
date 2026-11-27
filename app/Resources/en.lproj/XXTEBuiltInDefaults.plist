@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EXPLORER_HOME_SERIES</key>
+	<array>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesRootIcon</string>
+			<key>path</key>
+			<string>/</string>
+			<key>subtitle</key>
+			<string>iOS File System Root Directory</string>
+			<key>title</key>
+			<string>Root Directory</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesHomeIcon</string>
+			<key>path</key>
+			<string></string>
+			<key>subtitle</key>
+			<string>XXTouch Runtime Home Directory</string>
+			<key>title</key>
+			<string>Home Directory</string>
+		</dict>
+	</array>
+	<key>EXPLORER_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<real>0.0</real>
+			<key>description</key>
+			<string>The sort field and order determine the order of items in the explorer.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortFieldKey</string>
+			<key>options</key>
+			<array>
+				<string>Creation Date</string>
+				<string>Modification Date</string>
+				<string>Display Name</string>
+				<string>Item Type</string>
+				<string>Item Size</string>
+			</array>
+			<key>title</key>
+			<string>Explorer Sort Field</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>1</integer>
+			<key>description</key>
+			<string>The sort field and order determine the order of items in the explorer.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortOrderKey</string>
+			<key>options</key>
+			<array>
+				<string>Ascend</string>
+				<string>Descend</string>
+			</array>
+			<key>title</key>
+			<string>Explorer Sort Order</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Show "Home" entry at the top of file explorer.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHomeEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Show "Home" Entry</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Disable this feature to avoid calling helper application.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerAllowsImportFromAlbum</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Allows Import from Album</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Hide files whose name prefixed with a dot (".").</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListHideDotItemKey</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Hide Dot Files</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Hide common file extensions like ".txt", ".lua", etc.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideCommonFileExtensionsEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Hide Common File Extensions</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Hide swipe operation label like "Launch", "Edit", etc.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideOperationLabelKey</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Hide Operation Label</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Allow changing open method in "Item Property".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowOpenMethodKey</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Allow Open Method</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Allow changing file owner/group/permission in "Item Property".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowEditingFileOwnerKey</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Allow Editing File Owner</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Select the script after being launched once in XXTouch.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerViewEntrySelectLaunchedScriptKey</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Select Launched Script</string>
+		</dict>
+	</array>
+	<key>GLOBAL_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>system</string>
+			<key>description</key>
+			<string>Restart XXTouch after changing the interface language.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTouchInterfaceLanguage</string>
+			<key>options</key>
+			<array>
+				<string>System Default</string>
+				<string>English</string>
+				<string>简体中文</string>
+				<string>繁體中文</string>
+				<string>Tiếng Việt</string>
+				<string>日本語</string>
+				<string>한국어</string>
+				<string>Español</string>
+				<string>Português (Brasil)</string>
+				<string>Русский</string>
+				<string>Français</string>
+				<string>Deutsch</string>
+			</array>
+			<key>title</key>
+			<string>Interface Language</string>
+			<key>values</key>
+			<array>
+				<string>system</string>
+				<string>en</string>
+				<string>zh-Hans</string>
+				<string>zh-Hant</string>
+				<string>vi</string>
+				<string>ja</string>
+				<string>ko</string>
+				<string>es</string>
+				<string>pt-BR</string>
+				<string>ru</string>
+				<string>fr</string>
+				<string>de</string>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>Detect license string or downloadable url in general pasteboard when application becomes active.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerPasteboardDetectOnActiveKey</string>
+			<key>options</key>
+			<array>
+				<string>Detect None</string>
+				<string>Detect Downloadable URL</string>
+				<string>Detect License String</string>
+				<string>Detect All</string>
+			</array>
+			<key>title</key>
+			<string>Detect Available Content in Pasteboard on Active</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Fix the owner of file with the command "chown" if possible.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerFixFileOwnerAutomaticallyKey</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Fix File Owner Automatically</string>
+		</dict>
+	</array>
+	<key>REMOTE_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>latest</string>
+			<key>description</key>
+			<string>Use this version when encrypting without choosing a version. Latest follows future updates.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>default_encryption_format</string>
+			<key>options</key>
+			<array>
+				<string>Latest (v4)</string>
+				<string>v3 (2023-10-19)</string>
+				<string>v4 (2026-10-30)</string>
+			</array>
+			<key>title</key>
+			<string>Default Encryption Version</string>
+			<key>values</key>
+			<array>
+				<string>latest</string>
+				<integer>3</integer>
+				<integer>4</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Allows device control shortcut events to launch or stop selected script.</string>
+			<key>enabled</key>
+			<false/>
+			<key>key</key>
+			<string>device_control_toggle</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Enable Shortcut</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Prevent "No SIM" alert from showing. The Tweak injection must be enabled in a fully jailbroken environment for it to take effect.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_alert</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Hide "No SIM" Alert</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Prevent "Low Power" alert from showing. The Tweak injection must be enabled in a fully jailbroken environment for it to take effect.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_low_power_alert</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Hide "Low Power" Alert</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Automatically allows "Allow paste" alerts for iOS 16 and above. The Tweak injection must be enabled in a fully jailbroken environment for it to take effect.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_paste_alert_16</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Allow "Allow Paste" Alert</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Prevent device from real sleep (offline). The Tweak injection must be enabled in a fully jailbroken environment for it to take effect.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_idle</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Insomnia Mode</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Launch the last executed script again if the daemon quitted unexpectedly.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_on_daemon</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Daemon Mode</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Show "Script Stopped" hint toast.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_end_hint</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Script Stopped Toast</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Prevent "Connect to iTunes to Use Push Notifications" alert from showing. The Tweak injection must be enabled in a fully jailbroken environment for it to take effect.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_need_pushid_alert</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Hide "Connect to iTunes..." Alert</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Prevent "No SIM" text on status bar from displaying. The Tweak injection must be enabled in a fully jailbroken environment for it to take effect.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_statusbar</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Hide "No SIM" on Status Bar</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>In record mode, volume button hardware operations can be ignored or recorded.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_volume</string>
+			<key>options</key>
+			<array>
+				<string>None</string>
+				<string>Record Volume +</string>
+				<string>Record Volume -</string>
+				<string>Record Both Volume +/-</string>
+			</array>
+			<key>title</key>
+			<string>Record Volume Keys</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Legacy format replay will accumulate delay, while precision format will not. But legacy format is easier to modify or insert other code.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_legacy_format</string>
+			<key>options</key>
+			<array>
+				<string>Precision Format</string>
+				<string>Legacy Format</string>
+			</array>
+			<key>title</key>
+			<string>Record Format</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Used to set whether to display the user touch trajectory small circle.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>show_user_touch_pose</string>
+			<key>options</key>
+			<array>
+				<string>Hide</string>
+				<string>Show</string>
+			</array>
+			<key>title</key>
+			<string>Touch Trajectory</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>⚠️Daemon OpenAPI allows cross-domain access, there may be security risks, do not allow unnecessary.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>allow_cors</string>
+			<key>options</key>
+			<array>
+				<string>Deny</string>
+				<string>Allow</string>
+			</array>
+			<key>title</key>
+			<string>Cross Origin</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Supports development using TouchElf VSCode plugin. Activating this feature may cause the TouchElf to not work properly.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>touchelf_httpd</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Support TouchElf VScode Plugin</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Launch all scripts(*.lua) in the /var/mobile/Media/1ferver/daemons directory on each XXTouch launch.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>launch_daemons</string>
+			<key>options</key>
+			<array>
+				<string>Off</string>
+				<string>On</string>
+			</array>
+			<key>title</key>
+			<string>Launch Daemons</string>
+		</dict>
+	</array>
+	<key>SECTION_META</key>
+	<array>
+		<dict>
+			<key>key</key>
+			<string>GLOBAL_DEFAULTS</string>
+			<key>title</key>
+			<string>Global Config</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>EXPLORER_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Explorer Config</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>REMOTE_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Daemon Config</string>
+		</dict>
+	</array>
+</dict>
+</plist>

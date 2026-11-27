@@ -45,7 +45,7 @@ enum StoredValue: Hashable {
 
 /// 一条设置行。
 ///
-/// 原版每个设置行由 `en.lproj/XXTEBuiltInDefaults.plist` 里的一个字典描述，
+/// 原版每个设置行由 `<lang>.lproj/XXTEBuiltInDefaults.plist` 里的一个字典描述，
 /// 字段固定为 key / title / description / default / enabled / options / values。
 /// 原版自己就是拿这份数据生成界面的，所以复刻版也拿它生成，不手抄 UI。
 struct SettingRow: Identifiable, Hashable {
@@ -81,7 +81,7 @@ struct SettingSection: Identifiable, Hashable {
 
 /// 从随包 plist 读出的原版设置表。
 ///
-/// 数据源：`en.lproj/XXTEBuiltInDefaults.plist`，顶层五个键：
+/// 数据源：`<lang>.lproj/XXTEBuiltInDefaults.plist`，顶层五个键：
 ///   SECTION_META          —— 组的顺序与标题
 ///   GLOBAL_DEFAULTS       —— Global Config
 ///   EXPLORER_USER_DEFAULTS—— Explorer Config
@@ -92,12 +92,12 @@ enum ObservedSettings {
     /// 直接解析 plist 字典，不用 Codable —— 原版的字段类型不统一
     /// （enabled 有时是 Bool 有时是 "YES"，default 有时是 Bool/Int/Double/String），
     /// 逐个字段手写转换更稳，也不会因为某个字段缺失整组解析失败。
-    private static func topDictionary(bundle: Bundle = .main) -> [String: Any] {
-        guard let url = bundle.url(forResource: "XXTEBuiltInDefaults", withExtension: "plist"),
-              let data = try? Data(contentsOf: url),
-              let top = (try? PropertyListSerialization.propertyList(from: data, format: nil)) as? [String: Any]
-        else { return [:] }
-        return top
+    ///
+    /// **按当前语言找文件**。原版的 `XXTEBuiltInDefaults.plist` 是按语言分目录放的
+    /// （`zh-Hans.lproj/` 里是"界面语言"，`en.lproj/` 里是 "Interface Language"），
+    /// 设置页的标题、说明、选项全部来自这里。走 `BundleResources` 按当前语言取。
+    private static func topDictionary(language: String) -> [String: Any] {
+        BundleResources.plist(language: language, name: "XXTEBuiltInDefaults") ?? [:]
     }
 
     /// 原版的 enabled 字段有时是 Bool，有时是字符串 "YES"。
@@ -108,8 +108,10 @@ enum ObservedSettings {
         return false
     }
 
-    static func load(bundle: Bundle = .main) -> [SettingSection] {
-        let top = topDictionary(bundle: bundle)
+    /// 读设置表。`language` 传当前界面语言。
+    /// `language` 传 nil 表示用当前界面语言。
+    static func load(language: String? = nil) -> [SettingSection] {
+        let top = topDictionary(language: language ?? BundleResources.currentLanguage)
         guard !top.isEmpty else { return [] }
 
         var order: [String] = []
@@ -148,8 +150,8 @@ enum ObservedSettings {
     }
 
     /// 某一行的默认值（原版 plist 里的 "default" 字段）。
-    static func defaultValue(for key: String, bundle: Bundle = .main) -> Any? {
-        let top = topDictionary(bundle: bundle)
+    static func defaultValue(for key: String, language: String? = nil) -> Any? {
+        let top = topDictionary(language: language ?? BundleResources.currentLanguage)
         for name in top.keys {
             guard let rows = top[name] as? [[String: Any]] else { continue }
             for row in rows where (row["key"] as? String) == key {
@@ -169,8 +171,8 @@ enum ObservedSettings {
         var id: String { path }
     }
 
-    static func homeEntries(bundle: Bundle = .main) -> [HomeEntry] {
-        let raw = topDictionary(bundle: bundle)["EXPLORER_HOME_SERIES"] as? [[String: Any]] ?? []
+    static func homeEntries(language: String? = nil) -> [HomeEntry] {
+        let raw = topDictionary(language: language ?? BundleResources.currentLanguage)["EXPLORER_HOME_SERIES"] as? [[String: Any]] ?? []
         return raw.compactMap { e in
             guard let icon = e["icon"] as? String,
                   let path = e["path"] as? String,

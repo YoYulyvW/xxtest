@@ -16,6 +16,7 @@ import SwiftUI
 /// 不用 iOS 16 的 `LabeledContent`。
 struct SettingsView: View {
     @EnvironmentObject private var settings: SettingsModel
+    @EnvironmentObject private var localization: Localization
 
     var body: some View {
         NavigationView {
@@ -23,7 +24,11 @@ struct SettingsView: View {
                 ForEach(settings.sections) { section in
                     Section(header: Text(section.title)) {
                         ForEach(section.rows) { row in
-                            rowView(row)
+                            if row.key == Localization.storageKey {
+                                languagePicker(row)
+                            } else {
+                                rowView(row)
+                            }
                         }
                     }
                 }
@@ -45,6 +50,27 @@ struct SettingsView: View {
             Text(value)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.trailing)
+        }
+    }
+
+    /// 界面语言。
+    ///
+    /// 原版这一项是 `GLOBAL_DEFAULTS` 的第一行（`XXTouchInterfaceLanguage`），
+    /// 选项与原版一一对应。选了之后所有界面文案和设置表都会重新加载。
+    private func languagePicker(_ row: SettingRow) -> some View {
+        let options = Localization.languages
+        return VStack(alignment: .leading, spacing: 4) {
+            Picker(selection: Binding(
+                get: { localization.selected },
+                set: { localization.setLanguage($0) }
+            )) {
+                ForEach(options, id: \.self) { code in
+                    Text(Localization.displayNames[code] ?? code).tag(code)
+                }
+            }
+            if !row.help.isEmpty {
+                Text(row.help).font(.caption).foregroundColor(.secondary)
+            }
         }
     }
 

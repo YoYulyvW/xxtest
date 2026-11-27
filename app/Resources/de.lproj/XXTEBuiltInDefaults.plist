@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EXPLORER_HOME_SERIES</key>
+	<array>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesRootIcon</string>
+			<key>path</key>
+			<string>/</string>
+			<key>subtitle</key>
+			<string>Wurzeldatenträger des iOS-Dateisystems</string>
+			<key>title</key>
+			<string>Wurzelverzeichnis</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesHomeIcon</string>
+			<key>path</key>
+			<string></string>
+			<key>subtitle</key>
+			<string>XXTouch-Laufzeit-Hauptverzeichnis</string>
+			<key>title</key>
+			<string>Hauptverzeichnis</string>
+		</dict>
+	</array>
+	<key>EXPLORER_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<real>0.0</real>
+			<key>description</key>
+			<string>Die Sortierfelder und -methoden bestimmen die Reihenfolge der Elemente in der Dateiliste.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortFieldKey</string>
+			<key>options</key>
+			<array>
+				<string>Erstellungsdatum</string>
+				<string>Änderungsdatum</string>
+				<string>Zeigen des Namens</string>
+				<string>Elementtyp</string>
+				<string>Projektgröße</string>
+			</array>
+			<key>title</key>
+			<string>Sortierfeld für Dateiliste</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>1</integer>
+			<key>description</key>
+			<string>Die Sortierfelder und -methoden bestimmen die Reihenfolge der Elemente in der Dateiliste.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortOrderKey</string>
+			<key>options</key>
+			<array>
+				<string>Aufsteigend sortieren</string>
+				<string>Absteigend sortieren</string>
+			</array>
+			<key>title</key>
+			<string>Sortiermodus für Dateiliste</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Oben im Dateimanager den Eingang "Hauptverzeichnis" anzeigen.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHomeEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Eingang "Hauptverzeichnis" anzeigen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Deaktivierung dieser Funktion verhindert Kommunikation mit Hilfsprogrammen und somit einige seltsame Systemfehler.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerAllowsImportFromAlbum</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Erlauben Import aus dem Album</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Dateien mit Punkt am Anfang (".") verbergen.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListHideDotItemKey</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Punkt-Dateien verbergen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Erweiterungen bekannter Dateien im Dateimanager verbergen, z. B. ".txt", ".lua" usw.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideCommonFileExtensionsEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Erweiterungen bekannter Dateien verbergen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Schaltflächen für Gleitoperationen wie "Starten", "Bearbeiten" usw. verbergen</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideOperationLabelKey</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Aktionsschaltflächen verbergen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Erlauben Änderung der Öffnungsart in den "Projekt-eigenschaften".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowOpenMethodKey</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Erlauben Änderung der Öffnungsart</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Erlauben Änderung der Datei-Eigentümer-/Gruppen-/Rechteinformationen in den "Projekt-eigenschaften".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowEditingFileOwnerKey</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Erlauben Änderung der Datei-Eigentümerinformationen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Automatische Auswahl der im Dateimanager gestarteten Skripte.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerViewEntrySelectLaunchedScriptKey</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Wählen Sie das gestartete Skript aus.</string>
+		</dict>
+	</array>
+	<key>GLOBAL_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>system</string>
+			<key>description</key>
+			<string>Nach Änderung der Sprache muss XXTouch neu gestartet werden.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTouchInterfaceLanguage</string>
+			<key>options</key>
+			<array>
+				<string>Systemeinstellung</string>
+				<string>English</string>
+				<string>简体中文</string>
+				<string>繁體中文</string>
+				<string>Tiếng Việt</string>
+				<string>日本語</string>
+				<string>한국어</string>
+				<string>Español</string>
+				<string>Português (Brasil)</string>
+				<string>Русский</string>
+				<string>Français</string>
+				<string>Deutsch</string>
+			</array>
+			<key>title</key>
+			<string>Sprache des Interfaces</string>
+			<key>values</key>
+			<array>
+				<string>system</string>
+				<string>en</string>
+				<string>zh-Hans</string>
+				<string>zh-Hant</string>
+				<string>vi</string>
+				<string>ja</string>
+				<string>ko</string>
+				<string>es</string>
+				<string>pt-BR</string>
+				<string>ru</string>
+				<string>fr</string>
+				<string>de</string>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>Wenn die Anwendung gestartet wird oder aus dem Hintergrund wieder aktiv wird, wird der Autorisierungscode in der Zwischenablage oder eine herunterladbare URL überprüft.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerPasteboardDetectOnActiveKey</string>
+			<key>options</key>
+			<array>
+				<string>Nicht überprüfen</string>
+				<string>Nur URLs für das Herunterladen überprüfen</string>
+				<string>Nur Autorisierungscode überprüfen</string>
+				<string>Alle überprüfen</string>
+			</array>
+			<key>title</key>
+			<string>Bei Erwecken Prüfung des verfügbaren Inhalts im Zwischenablagebereich</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Falls möglich, Eigenschaften des Dateieigentümers automatisch über die Befehlszeile "chown" korrigieren.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerFixFileOwnerAutomaticallyKey</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Automatische Änderung des Datei-Eigentümers</string>
+		</dict>
+	</array>
+	<key>REMOTE_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>latest</string>
+			<key>description</key>
+			<string>Wird beim Verschlüsseln ohne Versionsauswahl verwendet. Die neueste Version folgt künftigen Updates.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>default_encryption_format</string>
+			<key>options</key>
+			<array>
+				<string>Neueste Version (v4)</string>
+				<string>v3 (2023-10-19)</string>
+				<string>v4 (2026-10-30)</string>
+			</array>
+			<key>title</key>
+			<string>Standardversion der Verschlüsselung</string>
+			<key>values</key>
+			<array>
+				<string>latest</string>
+				<integer>3</integer>
+				<integer>4</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Erlauben Starten oder Beenden ausgewählter Skripte über Gerätesteuerungsskripte.</string>
+			<key>enabled</key>
+			<false/>
+			<key>key</key>
+			<string>device_control_toggle</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Tastenkürzel aktivieren</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Verhindern des Anzeigens des "Kein SIM-Karte"-Fensters. Funktioniert nur, wenn Plugin-Injection in einer vollständigen Jailbreak-Umgebung aktiviert ist.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_alert</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Pop-up "Kein SIM-Karte" verbergen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Verhindern des Anzeigens des "Niedriger Akku"-Fensters. Funktioniert nur, wenn Plugin-Injection in einer vollständigen Jailbreak-Umgebung aktiviert ist.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_low_power_alert</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Pop-up "Niedriger Akkustand" verbergen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Automatische Aktivierung des „Einfügen erlauben“-Fensters in iOS 16 und neueren Versionen. Funktioniert nur, wenn Plugin-Injection in einem vollständig jailbroteten Umfeld aktiviert ist.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_paste_alert_16</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Erlauben des Dialogfelds "Einfügen erlauben"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Verhindern, dass das Gerät in den Ruhezustand geht (Verbindungsverlust). Funktioniert nur, wenn Plugin-Injection in einem vollständig jailbroteten Umfeld aktiviert ist.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_idle</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Schlaflosigkeitsmodus</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Falls der Daemon abstürzt, versuchen, das zuletzt ausgeführte Script neu zu starten.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_on_daemon</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Wächtermodus</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Schwimmendes Hinweisschild "Skript ist gestoppt" anzeigen.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_end_hint</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Meldung zum Beenden des Skripts</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Verhindern des Anzeigens des "Verbinden mit iTunes für Push-Benachrichtigungen"-Fensters. Funktioniert nur, wenn Plugin-Injection in einer vollständigen Jailbreak-Umgebung aktiviert ist.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_need_pushid_alert</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Pop-up "Mit iTunes verbinden..." verbergen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Verhindern der Anzeige des „Kein SIM-Karte“-Textes in der Statusleiste. Funktioniert nur, wenn Plugin-Injection in einer vollständigen Jailbreak-Umgebung aktiviert ist.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_statusbar</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Statusleisten-Label "Kein SIM-Karte" verbergen</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>Im Aufnahmemodus: Handlungen der physischen Lautstärketasten ignorieren oder aufnehmen.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_volume</string>
+			<key>options</key>
+			<array>
+				<string>Nicht aufnehmen</string>
+				<string>Nur Ton aufnehmen +</string>
+				<string>Nur Ton aufnehmen -</string>
+				<string>Gleichzeitige Aufnahme des Lautstärkepegels +/-</string>
+			</array>
+			<key>title</key>
+			<string>Tasten für Tonaufnahme</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Beim Wiedergeben im traditionellen Aufnahmeformat sammelt sich Verzögerung an, beim präzisen Format nicht. Allerdings lässt sich das traditionelle Format leichter ändern oder mit anderen Code-Teilen erweitern.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_legacy_format</string>
+			<key>options</key>
+			<array>
+				<string>Präziser Format</string>
+				<string>Traditionelles Format</string>
+			</array>
+			<key>title</key>
+			<string>Format für Skriptaufzeichnung</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Dient zur Einstellung der Anzeige von kleinen Punkten für Benutzertastbewegungen.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>show_user_touch_pose</string>
+			<key>options</key>
+			<array>
+				<string>Nicht anzeigen</string>
+				<string>Anzeigen</string>
+			</array>
+			<key>title</key>
+			<string>Berührungspfad</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>⚠️Fernzugriff auf den Daemon erlaubt Cross-Origin-Zugriffe, was Sicherheitsrisiken bergen kann; erlauben Sie ihn nur, wenn unbedingt nötig.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>allow_cors</string>
+			<key>options</key>
+			<array>
+				<string>Verboten</string>
+				<string>Erlauben</string>
+			</array>
+			<key>title</key>
+			<string>Cross-Origin-Zugriff</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Unterstützung für Remote-Schnittstellen zur Erstellung von Skripten mit dem VSCode-Plugin für `TouchSprite`. Die Aktivierung dieser Option kann dazu führen, dass `TouchSprite` nicht ordnungsgemäß funktioniert.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>touchelf_httpd</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Unterstützung für das Entwicklungswerkzeug `TouchSprite`</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>XXTouch Der Dienst startet automatisch alle Skripte (*.lua) im Verzeichnis /var/mobile/Media/1ferver/daemons/.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>launch_daemons</string>
+			<key>options</key>
+			<array>
+				<string>Schließen</string>
+				<string>Einschalten</string>
+			</array>
+			<key>title</key>
+			<string>Hintergrund-Script-Dienst</string>
+		</dict>
+	</array>
+	<key>SECTION_META</key>
+	<array>
+		<dict>
+			<key>key</key>
+			<string>GLOBAL_DEFAULTS</string>
+			<key>title</key>
+			<string>Globale Einstellungen</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>EXPLORER_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Einstellungen des Dateimanagers</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>REMOTE_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Einstellungen für den Daemon</string>
+		</dict>
+	</array>
+</dict>
+</plist>

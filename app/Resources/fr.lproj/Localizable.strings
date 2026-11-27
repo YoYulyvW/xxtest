@@ -368,8 +368,6 @@ This operation cannot be revoked.</key>
 Il n’est pas possible d’annuler cette action.</string>
 	<key>Close</key>
 	<string>Fermer</string>
-	<key>Close Remote Access</key>
-	<string>Fermer l'accès à distance</string>
 	<key>Close the app from the app switcher and open it again to continue.</key>
 	<string>Fermez l’app depuis le sélecteur d’apps, puis ouvrez-la à nouveau pour continuer.</string>
 	<key>Code Snippets</key>
@@ -465,7 +463,7 @@ Vous pouvez vérifier la version iOS requise dans les propriétés d’extension
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>daemon</string>
+	<string>Processus gardien</string>
 	<key>Daemon Restarted</key>
 	<string>Le processus gardien a été redémarré</string>
 	<key>Daemon Running</key>
@@ -499,11 +497,11 @@ Cette action est irréversible.</string>
 	<key>Detail</key>
 	<string>Détails</string>
 	<key>Device</key>
-	<string>Appareil</string>
+	<string>Dispositif</string>
 	<key>Device Info</key>
 	<string>Infos appareil</string>
 	<key>Device Model</key>
-	<string>Modèle</string>
+	<string>Modèle de l’appareil</string>
 	<key>Device Name</key>
 	<string>Nom du dispositif</string>
 	<key>Device Type</key>
@@ -595,7 +593,7 @@ Si vous n’acceptez pas nos conditions d’utilisation, vous ne pourrez pas con
 	<key>Execute</key>
 	<string>Exécuter</string>
 	<key>Expired At</key>
-	<string>Expire le</string>
+	<string>Date d’expiration</string>
 	<key>Extended</key>
 	<string>Extension</string>
 	<key>External Installer</key>
@@ -752,8 +750,6 @@ Si vous n’acceptez pas nos conditions d’utilisation, vous ne pourrez pas con
 	<string>Démarreur</string>
 	<key>Layout</key>
 	<string>Mise en page</string>
-	<key>License Unlocked</key>
-	<string>Débloqué (sans licence)</string>
 	<key>Line Count</key>
 	<string>Nombre de lignes</string>
 	<key>Line Endings</key>
@@ -904,8 +900,6 @@ Appuyez ici pour ajouter.</string>
 	<string>Documents en ligne</string>
 	<key>Only regular file, directory and symbolic link are supported.</key>
 	<string>Seuls les fichiers ordinaires, les dossiers et les liens symboliques sont pris en charge.</string>
-	<key>Open Remote Access</key>
-	<string>Ouvrir l'accès à distance</string>
 	<key>Open URL</key>
 	<string>Ouvrir une URL</string>
 	<key>Open With</key>
@@ -1150,8 +1144,6 @@ Appuyez brièvement pour ignorer cet avertissement.</string>
 	<string>Les résultats du scan ont été enregistrés.</string>
 	<key>Script Log</key>
 	<string>Journal du script</string>
-	<key>Script Running</key>
-	<string>Script en cours</string>
 	<key>Script Signature</key>
 	<string>Signature du script</string>
 	<key>Scripts</key>

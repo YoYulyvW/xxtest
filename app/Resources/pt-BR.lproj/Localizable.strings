@@ -368,8 +368,6 @@ This operation cannot be revoked.</key>
 Não há como reverter essa operação.</string>
 	<key>Close</key>
 	<string>Fechar</string>
-	<key>Close Remote Access</key>
-	<string>Fechar controle remoto</string>
 	<key>Close the app from the app switcher and open it again to continue.</key>
 	<string>Feche o app no seletor de apps e abra-o novamente para continuar.</string>
 	<key>Code Snippets</key>
@@ -465,7 +463,7 @@ You can find the required iOS version in extended item properties.</key>
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>daemon</string>
+	<string>Processo de fundo</string>
 	<key>Daemon Restarted</key>
 	<string>Processo de fundo reiniciado</string>
 	<key>Daemon Running</key>
@@ -503,7 +501,7 @@ Não é possível desfazer essa ação.</string>
 	<key>Device Info</key>
 	<string>Informações do dispositivo</string>
 	<key>Device Model</key>
-	<string>Modelo</string>
+	<string>Modelo do dispositivo</string>
 	<key>Device Name</key>
 	<string>Nome do dispositivo</string>
 	<key>Device Type</key>
@@ -595,7 +593,7 @@ Se você não concordar com nosso contrato de serviço, não poderá continuar u
 	<key>Execute</key>
 	<string>Executar</string>
 	<key>Expired At</key>
-	<string>Expira em</string>
+	<string>Prazo de validade</string>
 	<key>Extended</key>
 	<string>Extensão</string>
 	<key>External Installer</key>
@@ -752,8 +750,6 @@ Se você não concordar com nosso contrato de serviço, não poderá continuar u
 	<string>Iniciador</string>
 	<key>Layout</key>
 	<string>Layout</string>
-	<key>License Unlocked</key>
-	<string>Desbloqueado (sem licença)</string>
 	<key>Line Count</key>
 	<string>Número total de linhas</string>
 	<key>Line Endings</key>
@@ -904,8 +900,6 @@ Toque aqui para adicionar.</string>
 	<string>Documentos online</string>
 	<key>Only regular file, directory and symbolic link are supported.</key>
 	<string>Apenas arquivos comuns, pastas e links simbólicos são suportados.</string>
-	<key>Open Remote Access</key>
-	<string>Abrir controle remoto</string>
 	<key>Open URL</key>
 	<string>Abrir URL</string>
 	<key>Open With</key>
@@ -1067,7 +1061,7 @@ Toque para ignorar esta mensagem.</string>
 	<key>Remote</key>
 	<string>Remoto</string>
 	<key>Remote Access</key>
-	<string>Controle remoto</string>
+	<string>Acesso remoto</string>
 	<key>Remote address has been copied to the pasteboard.</key>
 	<string>O endereço remoto foi copiado para a área de transferência.</string>
 	<key>Remove after installation</key>
@@ -1150,8 +1144,6 @@ Toque para ignorar esta mensagem.</string>
 	<string>Os resultados do escaneamento foram salvos.</string>
 	<key>Script Log</key>
 	<string>Log do script</string>
-	<key>Script Running</key>
-	<string>Script em execução</string>
 	<key>Script Signature</key>
 	<string>Assinatura do script</string>
 	<key>Scripts</key>

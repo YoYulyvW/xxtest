@@ -368,8 +368,6 @@ This operation cannot be revoked.</key>
 Es ist nicht möglich, diese Aktion rückgängig zu machen.</string>
 	<key>Close</key>
 	<string>Schließen</string>
-	<key>Close Remote Access</key>
-	<string>Fernzugriff schließen</string>
 	<key>Close the app from the app switcher and open it again to continue.</key>
 	<string>Schließe die App im App-Umschalter und öffne sie erneut, um fortzufahren.</string>
 	<key>Code Snippets</key>
@@ -465,7 +463,7 @@ Die erforderliche iOS-Version finden Sie in den erweiterten Projekteigenschaften
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>daemon</string>
+	<string>Daemon</string>
 	<key>Daemon Restarted</key>
 	<string>Daemon wurde neu gestartet</string>
 	<key>Daemon Running</key>
@@ -595,7 +593,7 @@ Wenn Sie unseren Dienstbedingungen nicht zustimmen, können Sie die App nicht we
 	<key>Execute</key>
 	<string>Ausführen</string>
 	<key>Expired At</key>
-	<string>Ablaufdatum</string>
+	<string>Ablaufzeit</string>
 	<key>Extended</key>
 	<string>Erweitern</string>
 	<key>External Installer</key>
@@ -752,8 +750,6 @@ Wenn Sie unseren Dienstbedingungen nicht zustimmen, können Sie die App nicht we
 	<string>Launcher</string>
 	<key>Layout</key>
 	<string>Layout</string>
-	<key>License Unlocked</key>
-	<string>Entsperrt (ohne Lizenzbeschränkung)</string>
 	<key>Line Count</key>
 	<string>Anzahl der Zeilen</string>
 	<key>Line Endings</key>
@@ -904,8 +900,6 @@ Tippen Sie hier, um hinzuzufügen.</string>
 	<string>Online-Dokumente</string>
 	<key>Only regular file, directory and symbolic link are supported.</key>
 	<string>Nur reguläre Dateien, Verzeichnisse und Symbolverknüpfungen unterstützt.</string>
-	<key>Open Remote Access</key>
-	<string>Fernzugriff öffnen</string>
 	<key>Open URL</key>
 	<string>URL öffnen</string>
 	<key>Open With</key>
@@ -1067,7 +1061,7 @@ Tippen Sie, um diese Meldung zu ignorieren.</string>
 	<key>Remote</key>
 	<string>Remote</string>
 	<key>Remote Access</key>
-	<string>Fernzugriff</string>
+	<string>Remote-Zugriff</string>
 	<key>Remote address has been copied to the pasteboard.</key>
 	<string>Die Remote-Adresse wurde in die Zwischenablage kopiert.</string>
 	<key>Remove after installation</key>
@@ -1150,8 +1144,6 @@ Tippen Sie, um diese Meldung zu ignorieren.</string>
 	<string>Scansergebnisse wurden gespeichert.</string>
 	<key>Script Log</key>
 	<string>Skript-Log</string>
-	<key>Script Running</key>
-	<string>Skript läuft</string>
 	<key>Script Signature</key>
 	<string>Skriptsignatur</string>
 	<key>Scripts</key>

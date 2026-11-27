@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EXPLORER_HOME_SERIES</key>
+	<array>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesRootIcon</string>
+			<key>path</key>
+			<string>/</string>
+			<key>subtitle</key>
+			<string>Корневой каталог файловой системы iOS</string>
+			<key>title</key>
+			<string>Корневая папка</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesHomeIcon</string>
+			<key>path</key>
+			<string></string>
+			<key>subtitle</key>
+			<string>Главный каталог XXTouch во время работы</string>
+			<key>title</key>
+			<string>Главный каталог</string>
+		</dict>
+	</array>
+	<key>EXPLORER_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<real>0.0</real>
+			<key>description</key>
+			<string>Поле сортировки и способ сортировки определяют порядок элементов в списке файлов.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortFieldKey</string>
+			<key>options</key>
+			<array>
+				<string>Дата создания</string>
+				<string>Дата изменения</string>
+				<string>Показать имя</string>
+				<string>Тип элемента</string>
+				<string>Размер элемента</string>
+			</array>
+			<key>title</key>
+			<string>Поле сортировки списка файлов</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>1</integer>
+			<key>description</key>
+			<string>Поле сортировки и способ сортировки определяют порядок элементов в списке файлов.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortOrderKey</string>
+			<key>options</key>
+			<array>
+				<string>По возрастанию</string>
+				<string>Сортировка по убыванию</string>
+			</array>
+			<key>title</key>
+			<string>Способ сортировки списка файлов</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Отображать в верхней части файлового менеджера вход в "Главную папку".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHomeEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Отображение входа в "Главную папку"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Отключение этой функции предотвращает общение с помощными программами, тем самым избегая некоторых странных системных ошибок.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerAllowsImportFromAlbum</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Разрешить импорт из альбома</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Скрытие файлов, начинающихся с точки (".")</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListHideDotItemKey</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Скрытие файлов с точкой</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Скрывать расширения известных файлов в файловом менеджере, такие как ".txt", ".lua" и т.д.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideCommonFileExtensionsEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Скрытие расширений известных файлов</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Скрытие меток слайдовых операций, таких как "Запустить", "Изменить" и т. д.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideOperationLabelKey</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Скрытие меток операций</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Разрешить изменение способа открытия в разделе "Свойства проекта".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowOpenMethodKey</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Разрешить изменение способа открытия</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Разрешить изменение информации владельца/группы/прав доступа файла в разделе "Свойства проекта".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowEditingFileOwnerKey</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Разрешить изменение информации владельца файла</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Автоматический выбор скрипта, запущенного в файловом менеджере</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerViewEntrySelectLaunchedScriptKey</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Выберите запускаемый скрипт</string>
+		</dict>
+	</array>
+	<key>GLOBAL_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>system</string>
+			<key>description</key>
+			<string>После смены языка интерфейса необходимо перезапустить XXTouch.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTouchInterfaceLanguage</string>
+			<key>options</key>
+			<array>
+				<string>Как в системе</string>
+				<string>English</string>
+				<string>简体中文</string>
+				<string>繁體中文</string>
+				<string>Tiếng Việt</string>
+				<string>日本語</string>
+				<string>한국어</string>
+				<string>Español</string>
+				<string>Português (Brasil)</string>
+				<string>Русский</string>
+				<string>Français</string>
+				<string>Deutsch</string>
+			</array>
+			<key>title</key>
+			<string>Язык интерфейса</string>
+			<key>values</key>
+			<array>
+				<string>system</string>
+				<string>en</string>
+				<string>zh-Hans</string>
+				<string>zh-Hant</string>
+				<string>vi</string>
+				<string>ja</string>
+				<string>ko</string>
+				<string>es</string>
+				<string>pt-BR</string>
+				<string>ru</string>
+				<string>fr</string>
+				<string>de</string>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>При запуске приложения или его возврате из фона проверяется код разрешения в буфере обмена или URL для загрузки.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerPasteboardDetectOnActiveKey</string>
+			<key>options</key>
+			<array>
+				<string>Не проверять</string>
+				<string>Только проверять URL для скачивания</string>
+				<string>Только проверять код разрешения</string>
+				<string>Проверить всё</string>
+			</array>
+			<key>title</key>
+			<string>Проверка содержимого буфера обмена при пробуждении</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>При возможности автоматически исправить атрибуты владельца файла с помощью команды "chown" в командной строке.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerFixFileOwnerAutomaticallyKey</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Автоматическое изменение владельца файла</string>
+		</dict>
+	</array>
+	<key>REMOTE_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>latest</string>
+			<key>description</key>
+			<string>Используется при шифровании без выбора версии. Последняя версия меняется с будущими обновлениями.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>default_encryption_format</string>
+			<key>options</key>
+			<array>
+				<string>Последняя (v4)</string>
+				<string>v3 (2023-10-19)</string>
+				<string>v4 (2026-10-30)</string>
+			</array>
+			<key>title</key>
+			<string>Версия шифрования по умолчанию</string>
+			<key>values</key>
+			<array>
+				<string>latest</string>
+				<integer>3</integer>
+				<integer>4</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Разрешить запуск или остановку выбранного скрипта с помощью клавиш управления устройством.</string>
+			<key>enabled</key>
+			<false/>
+			<key>key</key>
+			<string>device_control_toggle</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Включить горячую клавишу</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Запретить отображение окна «Отсутствует SIM». Это сработает только при включённом вставлении плагинов в полностью юзджитованной среде.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_alert</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Скрытие окна "Отсутствует SIM"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Запретить отображение окна «Низкий уровень заряда». Это сработает только при включённом вставлении плагинов в полностью юзджитованной среде.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_low_power_alert</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Скрытие окна "Низкий заряд"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Автоматическое разрешение появления окна "Разрешить вставку" в iOS 16 и новее. Для работы необходимо включить вставку плагинов в полностью jailbreak‑ованной среде.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_paste_alert_16</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Разрешить появление окна "Разрешить вставку"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Предотвращение перехода устройства в режим сна (потеря соединения). Эта функция работает только при активации вставки плагинов в полностью jailbreak-ованной среде.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_idle</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Режим борьбы с бессонницей</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Если фоновый процесс завершится, попытаться перезапустить последний запущенный скрипт.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_on_daemon</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Режим стража</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Отображение подсказки "Скрипт остановлен".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_end_hint</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Уведомление о остановке скрипта</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Запретить отображение окна «Подключиться к iTunes для уведомлений». Это сработает только при включённом вставлении плагинов в полностью юзджитованной среде.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_need_pushid_alert</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Скрытие окна "Подключиться к iTunes..."</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Запретить отображение текстовой метки «Отсутствует SIM» в строке состояния. Это сработает только при включённом вставлении плагинов в полностью юзджитованной среде.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_statusbar</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Скрытие метки статусной полосы "Отсутствует SIM"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>В режиме записи игнорировать или записывать действия физических кнопок громкости.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_volume</string>
+			<key>options</key>
+			<array>
+				<string>Не записывать</string>
+				<string>Записывать только громкость +</string>
+				<string>Записывать только громкость –</string>
+				<string>Громкость записи одновременно +/-</string>
+			</array>
+			<key>title</key>
+			<string>Кнопка громкости для записи</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>При воспроизведении в традиционном формате накапливается задержка, в точном формате — нет. Однако традиционный формат легче модифицировать или вставлять другой код.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_legacy_format</string>
+			<key>options</key>
+			<array>
+				<string>Точный формат</string>
+				<string>Традиционный формат</string>
+			</array>
+			<key>title</key>
+			<string>Формат записи скрипта</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Используется для настройки отображения точек следов движения пальца.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>show_user_touch_pose</string>
+			<key>options</key>
+			<array>
+				<string>Не отображать</string>
+				<string>Отображение</string>
+			</array>
+			<key>title</key>
+			<string>Траектория касания</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>⚠️Расстояненный доступ к фоновым процессам разрешает междоменный доступ, что может создавать риски безопасности; не разрешайте его, если это не нужно.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>allow_cors</string>
+			<key>options</key>
+			<array>
+				<string>Запретить</string>
+				<string>Разрешить</string>
+			</array>
+			<key>title</key>
+			<string>Междоменный доступ</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Поддержка удаленных интерфейсов для скриптов с плагином VSCode для "Touch Monkey". Активация этого параметра может привести к некорректной работе "Touch Monkey".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>touchelf_httpd</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Поддержка инструмента разработки "Touch Monkey"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>При запуске сервиса XXTouch автоматически запускаются все скрипты (*.lua) из каталога /var/mobile/Media/1ferver/daemons/.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>launch_daemons</string>
+			<key>options</key>
+			<array>
+				<string>Закрыть</string>
+				<string>Включить</string>
+			</array>
+			<key>title</key>
+			<string>Дополнительный фоновый скриптовый сервис</string>
+		</dict>
+	</array>
+	<key>SECTION_META</key>
+	<array>
+		<dict>
+			<key>key</key>
+			<string>GLOBAL_DEFAULTS</string>
+			<key>title</key>
+			<string>Глобальные настройки</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>EXPLORER_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Настройки менеджера файлов</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>REMOTE_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Настройки фонового процесса</string>
+		</dict>
+	</array>
+</dict>
+</plist>

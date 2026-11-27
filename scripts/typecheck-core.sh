@@ -65,8 +65,8 @@ cd "$APP" || exit 1
   Sources/Lua/LuaRuntime.swift \
   Sources/Support/ObservedSettings.swift \
   Sources/Support/FeatureGate.swift \
-  Sources/Explorer/FileEntry.swift \
-  Sources/Support/L10n.swift
+  Sources/Support/BundleResources.swift \
+  Sources/Explorer/FileEntry.swift
 
 rc=$?
 rm -rf "$STUBS"

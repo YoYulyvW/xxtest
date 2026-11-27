@@ -18,9 +18,24 @@ final class SettingsModel: ObservableObject {
 
     private let defaults = UserDefaults.standard
 
+    /// 当前界面语言。语言切换时要重读设置表。
+    private var language: String = BundleResources.currentLanguage
+
     init() {
-        sections = ObservedSettings.load()
+        sections = ObservedSettings.load(language: language)
         loadValues()
+        // 语言切换后重读整个设置表（标题、说明、选项都是语言相关的）
+        NotificationCenter.default.addObserver(forName: .localizationChanged, object: nil, queue: .main) { [weak self] _ in
+            self?.reloadForLanguage()
+        }
+    }
+
+    /// 语言切换后重读。
+    func reloadForLanguage() {
+        language = BundleResources.currentLanguage
+        sections = ObservedSettings.load(language: language)
+        loadValues()
+        objectWillChange.send()
     }
 
     /// 设置项的默认值也来自那份 plist，这里读回来做初始值。
@@ -28,11 +43,11 @@ final class SettingsModel: ObservableObject {
         for section in sections {
             for row in section.rows {
                 if defaults.object(forKey: row.key) == nil,
-                   let fallback = ObservedSettings.defaultValue(for: row.key) {
+                   let fallback = ObservedSettings.defaultValue(for: row.key, language: language) {
                     defaults.set(fallback, forKey: row.key)
                 }
                 values[row.key] = defaults.object(forKey: row.key)
-                    ?? ObservedSettings.defaultValue(for: row.key)
+                    ?? ObservedSettings.defaultValue(for: row.key, language: language)
                     ?? false
             }
         }

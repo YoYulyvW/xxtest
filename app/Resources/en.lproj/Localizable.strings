@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>About</key>
+	<string>About</string>
+	<key>Builtin Lua</key>
+	<string>Builtin Lua</string>
+	<key>Bundle ID</key>
+	<string>Bundle ID</string>
+	<key>Copy Path</key>
+	<string>Copy Path</string>
+	<key>Daemon</key>
+	<string>Daemon</string>
+	<key>Daemon Running</key>
+	<string>Daemon Running</string>
+	<key>Daemon Unreachable</key>
+	<string>Daemon Unreachable</string>
+	<key>Device</key>
+	<string>Device</string>
+	<key>Device Info</key>
+	<string>Device Info</string>
+	<key>Device Model</key>
+	<string>Device Model</string>
+	<key>Done</key>
+	<string>Done</string>
+	<key>Edit</key>
+	<string>Edit</string>
+	<key>Expired At</key>
+	<string>Expired At</string>
+	<key>File Explorer</key>
+	<string>File Explorer</string>
+	<key>Files</key>
+	<string>Files</string>
+	<key>Hide Common Extensions</key>
+	<string>Hide Common Extensions</string>
+	<key>Hide Dot Files</key>
+	<string>Hide Dot Files</string>
+	<key>Home</key>
+	<string>Home</string>
+	<key>No Scripts</key>
+	<string>No Scripts</string>
+	<key>Output</key>
+	<string>Output</string>
+	<key>Remote Access</key>
+	<string>Remote Access</string>
+	<key>Root</key>
+	<string>Root</string>
+	<key>Root Directory</key>
+	<string>Root Directory</string>
+	<key>Run</key>
+	<string>Run</string>
+	<key>Scripts</key>
+	<string>Scripts</string>
+	<key>Settings</key>
+	<string>Settings</string>
+	<key>Sort</key>
+	<string>Sort</string>
+	<key>Sort Field</key>
+	<string>Sort Field</string>
+	<key>Sort Order</key>
+	<string>Sort Order</string>
+	<key>Style</key>
+	<string>Style</string>
+	<key>Version</key>
+	<string>Version</string>
+	<key>iOS Version</key>
+	<string>iOS Version</string>
+</dict>
+</plist>

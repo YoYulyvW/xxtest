@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EXPLORER_HOME_SERIES</key>
+	<array>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesRootIcon</string>
+			<key>path</key>
+			<string>/</string>
+			<key>subtitle</key>
+			<string>Thư mục gốc hệ thống tập tin iOS</string>
+			<key>title</key>
+			<string>Thư mục gốc</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesHomeIcon</string>
+			<key>path</key>
+			<string></string>
+			<key>subtitle</key>
+			<string>Thư mục chính khi chạy XXTouch</string>
+			<key>title</key>
+			<string>Thư mục chính</string>
+		</dict>
+	</array>
+	<key>EXPLORER_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<real>0.0</real>
+			<key>description</key>
+			<string>Trường sắp xếp và cách sắp xếp quyết định thứ tự các mục trong danh sách tập tin.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortFieldKey</string>
+			<key>options</key>
+			<array>
+				<string>Ngày tạo</string>
+				<string>Ngày thay đổi</string>
+				<string>Tên hiển thị</string>
+				<string>Loại mục</string>
+				<string>Kích thước của mục</string>
+			</array>
+			<key>title</key>
+			<string>Trường sắp xếp danh sách tập tin</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>1</integer>
+			<key>description</key>
+			<string>Trường sắp xếp và cách sắp xếp quyết định thứ tự các mục trong danh sách tập tin.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortOrderKey</string>
+			<key>options</key>
+			<array>
+				<string>Sắp xếp theo thứ tự tăng dần</string>
+				<string>Sắp xếp theo thứ tự giảm dần</string>
+			</array>
+			<key>title</key>
+			<string>Cách sắp xếp danh sách tập tin</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Hiển thị mục “Thư mục chính” ở phía trên trình quản lý tập tin.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHomeEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Hiển thị mục “Thư mục chính”.</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Hãy tắt tính năng này để tránh việc giao tiếp với chương trình hỗ trợ, nhằm tránh các lỗi hệ thống bất thường.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerAllowsImportFromAlbum</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Cho phép nhập dữ liệu từ album ảnh</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Ẩn những tên tệp bắt đầu bằng dấu chấm (“.”).</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListHideDotItemKey</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Ẩn tệp có dấu chấm</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Ẩn các phần mở rộng tên tập tin như “.txt”, “.lua”, v.v. trong trình quản lý tập tin.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideCommonFileExtensionsEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Ẩn phần mở rộng tên tập tin đã biết</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Ẩn các nhãn thao tác cuộn, như “Khởi động”, “Chỉnh sửa” v.v.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideOperationLabelKey</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Ẩn nhãn thao tác</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Cho phép thay đổi cách mở tập tin trong “Thuộc tính dự án”.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowOpenMethodKey</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Cho phép thay đổi cách mở tập tin</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Cho phép thay đổi thông tin chủ sở hữu/tập nhóm/quyền truy cập của tập tin trong mục “Thuộc tính tập tin”.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowEditingFileOwnerKey</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Cho phép thay đổi thông tin chủ sở hữu tập tin.</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Tự động chọn các script đã được khởi chạy trong trình quản lý tập tin.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerViewEntrySelectLaunchedScriptKey</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Chọn script sẽ được chạy khi khởi động</string>
+		</dict>
+	</array>
+	<key>GLOBAL_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>system</string>
+			<key>description</key>
+			<string>Sau khi thay đổi ngôn ngữ giao diện, cần khởi động lại XXTouch.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTouchInterfaceLanguage</string>
+			<key>options</key>
+			<array>
+				<string>Theo hệ thống</string>
+				<string>English</string>
+				<string>简体中文</string>
+				<string>繁體中文</string>
+				<string>Tiếng Việt</string>
+				<string>日本語</string>
+				<string>한국어</string>
+				<string>Español</string>
+				<string>Português (Brasil)</string>
+				<string>Русский</string>
+				<string>Français</string>
+				<string>Deutsch</string>
+			</array>
+			<key>title</key>
+			<string>Ngôn ngữ giao diện</string>
+			<key>values</key>
+			<array>
+				<string>system</string>
+				<string>en</string>
+				<string>zh-Hans</string>
+				<string>zh-Hant</string>
+				<string>vi</string>
+				<string>ja</string>
+				<string>ko</string>
+				<string>es</string>
+				<string>pt-BR</string>
+				<string>ru</string>
+				<string>fr</string>
+				<string>de</string>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>Khi ứng dụng khởi động hoặc được kích hoạt từ chế độ nền, hãy kiểm tra mã xác thực hoặc địa chỉ URL có thể được tải xuống trong bảng điều khiển.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerPasteboardDetectOnActiveKey</string>
+			<key>options</key>
+			<array>
+				<string>Không kiểm tra</string>
+				<string>Chỉ kiểm tra các URL có thể tải về.</string>
+				<string>Chỉ kiểm tra mã xác thực</string>
+				<string>Kiểm tra toàn bộ</string>
+			</array>
+			<key>title</key>
+			<string>Kiểm tra nội dung trong bảng nhớ tạm khi ứng dụng được khởi động.</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Nếu có thể, hãy sử dụng lệnh “chown” trong dòng lệnh để tự động sửa đổi chủ sở hữu của tập tin.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerFixFileOwnerAutomaticallyKey</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Sửa tự động chủ sở hữu tập tin</string>
+		</dict>
+	</array>
+	<key>REMOTE_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>latest</string>
+			<key>description</key>
+			<string>Dùng phiên bản này khi mã hóa mà không chọn phiên bản. Mới nhất sẽ theo các bản cập nhật sau này.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>default_encryption_format</string>
+			<key>options</key>
+			<array>
+				<string>Mới nhất (v4)</string>
+				<string>v3 (2023-10-19)</string>
+				<string>v4 (2026-10-30)</string>
+			</array>
+			<key>title</key>
+			<string>Phiên bản mã hóa mặc định</string>
+			<key>values</key>
+			<array>
+				<string>latest</string>
+				<integer>3</integer>
+				<integer>4</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Cho phép sử dụng phím tắt để khởi động hoặc dừng các script được chọn.</string>
+			<key>enabled</key>
+			<false/>
+			<key>key</key>
+			<string>device_control_toggle</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Kích hoạt phím tắt</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Ngăn chặn việc hiển thị thông báo “Không có SIM”. Cần phải kích hoạt chức năng này trong môi trường jailbreak đầy đủ thì mới có hiệu lực.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_alert</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Ẩn hộp thoại “Không có SIM”.</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Cấm hiển thị thông báo “Pin yếu”. Chức năng này chỉ có thể hoạt động khi kích hoạt việc chèn plugin trong môi trường jailbreak hoàn chỉnh.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_low_power_alert</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Ẩn hộp thoại “Pin yếu”.</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Cho phép hiển thị hộp thoại “Cho phép dán” trong các phiên bản iOS 16 trở lên. Tính năng này chỉ hoạt động khi việc chèn các plugin được kích hoạt trong môi trường jailbreak hoàn chỉnh.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_paste_alert_16</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Cho phép hiển thị hộp thoại “Cho phép dán”.</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Ngăn chặn thiết bị chuyển sang chế độ ngủ (mất kết nối). Cần phải kích hoạt chức năng này trong môi trường jailbreak đầy đủ thì mới có hiệu lực.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_idle</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Chế độ mất ngủ</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Nếu tiến trình nền bị sập, hãy cố gắng khởi động lại script vừa được chạy.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_on_daemon</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Chế độ bảo vệ</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Hiển thị thông báo “Script đã ngừng hoạt động”.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_end_hint</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Thông báo dừng kịch bản</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Ngăn chặn việc hiển thị thông báo “Kết nối với iTunes để nhận thông báo”. Cần phải kích hoạt chức năng này trong môi trường jailbreak đầy đủ thì mới có hiệu lực.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_need_pushid_alert</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Ẩn hộp thoại “Kết nối với iTunes…”</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Ngăn chặn việc hiển thị thông báo “Không có SIM” trên thanh trạng thái. Cần phải kích hoạt chức năng này trong môi trường jailbreak đầy đủ thì mới có hiệu lực.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_statusbar</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Ẩn nhãn “Không có SIM” trên thanh trạng thái.</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>Trong chế độ ghi âm, các nút điều chỉnh âm lượng sẽ bị bỏ qua.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_volume</string>
+			<key>options</key>
+			<array>
+				<string>Không ghi lại</string>
+				<string>Chỉ ghi âm ở mức âm lượng cao.</string>
+				<string>Chỉ ghi âm ở mức âm lượng thấp.</string>
+				<string>Ghi âm cùng lúc với mức âm lượng +/-</string>
+			</array>
+			<key>title</key>
+			<string>Nút điều chỉnh âm lượng khi ghi âm</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Khi phát lại các tập tin được ghi theo định dạng truyền thống, sẽ có sự chậm trễ do sự tích lũy các độ trễ. Ngược lại, định dạng chính xác thì không gặp vấn đề này. Tuy nhiên, định dạng truyền thống lại dễ bị sửa đổi hoặc chèn thêm mã nguồn khác vào.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_legacy_format</string>
+			<key>options</key>
+			<array>
+				<string>Định dạng chính xác</string>
+				<string>Định dạng truyền thống</string>
+			</array>
+			<key>title</key>
+			<string>Định dạng kịch bản ghi âm</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Dùng để thiết lập việc hiển thị hay không các điểm nhỏ biểu thị quỹ đạo chạm của người dùng.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>show_user_touch_pose</string>
+			<key>options</key>
+			<array>
+				<string>Không hiển thị</string>
+				<string>Hiển thị</string>
+			</array>
+			<key>title</key>
+			<string>Dấu vết chạm</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>⚠️ Chức năng truy cập từ xa cho phép truy cập giữa các miền khác nhau; điều này có thể gây ra rủi ro về bảo mật. Không nên kích hoạt chức năng này nếu không cần thiết.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>allow_cors</string>
+			<key>options</key>
+			<array>
+				<string>Cấm</string>
+				<string>Cho phép</string>
+			</array>
+			<key>title</key>
+			<string>Truy cập xuyên miền</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Hỗ trợ phát triển giao diện từ xa cho script bằng tiện ích mở rộng VSCode sử dụng `TouchSprite`. Việc kích hoạt tùy chọn này có thể khiến `TouchSprite` không hoạt động bình thường.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>touchelf_httpd</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Hỗ trợ công cụ phát triển `Touch Elf`.</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Khi chương trình dịch vụ XXTouch được khởi động, tất cả các tập tin script (*.lua) trong thư mục /var/mobile/Media/1ferver/daemons/ cũng sẽ được khởi động cùng lúc.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>launch_daemons</string>
+			<key>options</key>
+			<array>
+				<string>Đóng</string>
+				<string>Kích hoạt</string>
+			</array>
+			<key>title</key>
+			<string>Dịch vụ script nền</string>
+		</dict>
+	</array>
+	<key>SECTION_META</key>
+	<array>
+		<dict>
+			<key>key</key>
+			<string>GLOBAL_DEFAULTS</string>
+			<key>title</key>
+			<string>Cài đặt toàn cục</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>EXPLORER_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Cài đặt quản lý tập tin</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>REMOTE_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Cài đặt tiến trình bảo vệ</string>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EXPLORER_HOME_SERIES</key>
+	<array>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesRootIcon</string>
+			<key>path</key>
+			<string>/</string>
+			<key>subtitle</key>
+			<string>Diretório raiz do sistema de arquivos iOS</string>
+			<key>title</key>
+			<string>Diretório raiz</string>
+		</dict>
+		<dict>
+			<key>icon</key>
+			<string>XXTExplorerViewSectionHomeSeriesHomeIcon</string>
+			<key>path</key>
+			<string></string>
+			<key>subtitle</key>
+			<string>Diretório principal em tempo de execução do XXTouch</string>
+			<key>title</key>
+			<string>Diretório principal</string>
+		</dict>
+	</array>
+	<key>EXPLORER_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<real>0.0</real>
+			<key>description</key>
+			<string>Os campos e métodos de ordenação determinam a sequência dos itens na lista de arquivos.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortFieldKey</string>
+			<key>options</key>
+			<array>
+				<string>Data de criação</string>
+				<string>Data de modificação</string>
+				<string>Nome completo</string>
+				<string>Tipo de projeto</string>
+				<string>Tamanho do projeto</string>
+			</array>
+			<key>title</key>
+			<string>Campo de ordenação da lista de arquivos</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>1</integer>
+			<key>description</key>
+			<string>Os campos e métodos de ordenação determinam a sequência dos itens na lista de arquivos.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListSortOrderKey</string>
+			<key>options</key>
+			<array>
+				<string>Ordem crescente</string>
+				<string>Ordem decrescente</string>
+			</array>
+			<key>title</key>
+			<string>Modo de ordenação da lista de arquivos</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Exibir a entrada "Diretório principal" na parte superior do gerenciador de arquivos.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHomeEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Exibir a entrada "Diretório principal"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Desativar essa função para evitar comunicação com o assistente, evitando erros estranhos do sistema.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerAllowsImportFromAlbum</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Permitir importar do álbum</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Ocultar arquivos cujo nome começa com ponto (".")</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryListHideDotItemKey</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Ocultar arquivos com ponto final</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Ocultar extensões de arquivos conhecidos no gerenciador de arquivos, como ".txt", ".lua" etc.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideCommonFileExtensionsEnabledKey</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Ocultar os sufixos dos arquivos conhecidos</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Ocultar rótulos de ação deslizante, como "Iniciar", "Editar", etc.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerViewEntryHideOperationLabelKey</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Ocultar rótulos de ação</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Permitir alterar o aplicativo de abertura nas "Propriedades do projeto".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowOpenMethodKey</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Permitir alterar o aplicativo de abertura</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Permitir alterar as informações de proprietário/grupo/permissões no "Projeto".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTExplorerAllowEditingFileOwnerKey</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Permitir alterar as informações do proprietário do arquivo</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Selecionar automaticamente scripts iniciados no gerenciador de arquivos</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerViewEntrySelectLaunchedScriptKey</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Escolha o script a ser executado</string>
+		</dict>
+	</array>
+	<key>GLOBAL_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>system</string>
+			<key>description</key>
+			<string>É necessário reiniciar o XXTouch após alterar o idioma da interface.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>XXTouchInterfaceLanguage</string>
+			<key>options</key>
+			<array>
+				<string>Seguir o sistema</string>
+				<string>English</string>
+				<string>简体中文</string>
+				<string>繁體中文</string>
+				<string>Tiếng Việt</string>
+				<string>日本語</string>
+				<string>한국어</string>
+				<string>Español</string>
+				<string>Português (Brasil)</string>
+				<string>Русский</string>
+				<string>Français</string>
+				<string>Deutsch</string>
+			</array>
+			<key>title</key>
+			<string>Idioma da interface</string>
+			<key>values</key>
+			<array>
+				<string>system</string>
+				<string>en</string>
+				<string>zh-Hans</string>
+				<string>zh-Hant</string>
+				<string>vi</string>
+				<string>ja</string>
+				<string>ko</string>
+				<string>es</string>
+				<string>pt-BR</string>
+				<string>ru</string>
+				<string>fr</string>
+				<string>de</string>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>Quando o aplicativo é iniciado ou retomado do segundo plano, verifica‑se o código de autorização na área de transferência ou o URL disponível para download.</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerPasteboardDetectOnActiveKey</string>
+			<key>options</key>
+			<array>
+				<string>Não verificar</string>
+				<string>Apenas verificar URLs disponíveis para download</string>
+				<string>Apenas verificar código de autorização</string>
+				<string>Verificar tudo</string>
+			</array>
+			<key>title</key>
+			<string>Verificar conteúdo disponível na área de transferência ao acordar</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Se possível, corrigir automaticamente as propriedades de dono do arquivo usando a linha de comando "chown".</string>
+			<key>enabled</key>
+			<string>YES</string>
+			<key>key</key>
+			<string>XXTExplorerFixFileOwnerAutomaticallyKey</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Corrigir automaticamente o dono do arquivo</string>
+		</dict>
+	</array>
+	<key>REMOTE_USER_DEFAULTS</key>
+	<array>
+		<dict>
+			<key>default</key>
+			<string>latest</string>
+			<key>description</key>
+			<string>Usada ao criptografar sem escolher uma versão. A mais recente acompanha as futuras atualizações.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>default_encryption_format</string>
+			<key>options</key>
+			<array>
+				<string>Mais recente (v4)</string>
+				<string>v3 (2023-10-19)</string>
+				<string>v4 (2026-10-30)</string>
+			</array>
+			<key>title</key>
+			<string>Versão de criptografia padrão</string>
+			<key>values</key>
+			<array>
+				<string>latest</string>
+				<integer>3</integer>
+				<integer>4</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Permitir que atalhos de controle do dispositivo iniciem ou parem scripts selecionados.</string>
+			<key>enabled</key>
+			<false/>
+			<key>key</key>
+			<string>device_control_toggle</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Habilitar atalho</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Proibir a exibição da caixa de mensagem "Sem SIM". Isso só funciona se a inserção de plugins estiver ativada em um ambiente de jailbreak completo.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_alert</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Ocultar a caixa de mensagem "Sem SIM"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Proibir a exibição da caixa de mensagem "Bateria fraca". Isso só funciona se a inserção de plugins estiver ativada em um ambiente de jailbreak completo.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_low_power_alert</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Ocultar a caixa de mensagem "Bateria baixa"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Permitir automaticamente a exibição da caixa de diálogo "Permitir colar" em sistemas iOS 16 ou superior. Isso só funciona se a injeção de plugins estiver ativada em um ambiente de jailbreak completo.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_paste_alert_16</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Permitir a caixa de diálogo "Permitir colar"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Impedir que o dispositivo entre no modo de suspensão (perda de conexão). Deve ser ativado com injeção de plugins em um ambiente de jailbreak completo para funcionar.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_idle</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Modo insônia</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Se o processo de fundo travar, tentar reiniciar o script executado pela última vez.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_on_daemon</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Modo de guarda</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<true/>
+			<key>description</key>
+			<string>Exibir a mensagem flutuante "Script interrompido".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>script_end_hint</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Mensagem de parada do script</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Proibir a exibição da caixa de mensagem "Conectar ao iTunes para notificações push". Isso só funciona se a inserção de plugins estiver ativada em um ambiente de jailbreak completo.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_need_pushid_alert</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Ocultar a caixa de mensagem "Conectar ao iTunes..."</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Proibir a exibição do texto "Sem SIM" na barra de status. Isso só funciona se a inserção de plugins estiver ativada em um ambiente de jailbreak completo.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>no_nosim_statusbar</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Ocultar o rótulo "Sem SIM" na barra de status</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<integer>0</integer>
+			<key>description</key>
+			<string>No modo de gravação, ignorar ou gravar ações dos botões físicos de volume.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_volume</string>
+			<key>options</key>
+			<array>
+				<string>Não gravar</string>
+				<string>Apenas gravar volume +</string>
+				<string>Apenas gravar volume -</string>
+				<string>Volume de gravação simultânea +/-</string>
+			</array>
+			<key>title</key>
+			<string>Tecla de volume para gravação</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>No formato de gravação tradicional, o atraso acumula ao reproduzir, enquanto o formato preciso não. Porém, o formato tradicional permite alterações ou inserção de outros códigos com mais facilidade.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>record_legacy_format</string>
+			<key>options</key>
+			<array>
+				<string>Formato preciso</string>
+				<string>Formato tradicional</string>
+			</array>
+			<key>title</key>
+			<string>Formato de gravação de script</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Usado para definir se os pontos de rastreamento de toque do usuário devem ser exibidos.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>show_user_touch_pose</string>
+			<key>options</key>
+			<array>
+				<string>Não exibir</string>
+				<string>Exibir</string>
+			</array>
+			<key>title</key>
+			<string>Trajeto do toque</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>⚠️Acesso remoto ao processo de fundo permite acesso cross‑domain, o que pode trazer riscos de segurança; não permita se não for necessário.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>allow_cors</string>
+			<key>options</key>
+			<array>
+				<string>Proibir</string>
+				<string>Permitir</string>
+			</array>
+			<key>title</key>
+			<string>Acesso entre domínios</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>Suporta a interface remota para desenvolvimento de scripts com o complemento VSCode para "Touch Monkey". Ativar essa opção pode impedir o funcionamento normal do "Touch Monkey".</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>touchelf_httpd</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Suporta a ferramenta de desenvolvimento "Touch Monkey"</string>
+		</dict>
+		<dict>
+			<key>default</key>
+			<false/>
+			<key>description</key>
+			<string>O serviço XXTouch inicia automaticamente todos os arquivos de script (*.lua) no diretório /var/mobile/Media/1ferver/daemons/.</string>
+			<key>enabled</key>
+			<true/>
+			<key>key</key>
+			<string>launch_daemons</string>
+			<key>options</key>
+			<array>
+				<string>Fechar</string>
+				<string>Ativar</string>
+			</array>
+			<key>title</key>
+			<string>Serviço de script adicional em segundo plano</string>
+		</dict>
+	</array>
+	<key>SECTION_META</key>
+	<array>
+		<dict>
+			<key>key</key>
+			<string>GLOBAL_DEFAULTS</string>
+			<key>title</key>
+			<string>Configurações globais</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>EXPLORER_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Configurações do gerenciador de arquivos</string>
+		</dict>
+		<dict>
+			<key>key</key>
+			<string>REMOTE_USER_DEFAULTS</string>
+			<key>title</key>
+			<string>Configurações do processo de fundo</string>
+		</dict>
+	</array>
+</dict>
+</plist>

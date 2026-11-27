@@ -368,8 +368,6 @@ This operation cannot be revoked.</key>
 此操作無法撤銷.</string>
 	<key>Close</key>
 	<string>關閉</string>
-	<key>Close Remote Access</key>
-	<string>關閉遠端控制</string>
 	<key>Close the app from the app switcher and open it again to continue.</key>
 	<string>請從背景關閉此 App，然後重新開啟以繼續使用。</string>
 	<key>Code Snippets</key>
@@ -465,7 +463,7 @@ You can find the required iOS version in extended item properties.</key>
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>daemon</string>
+	<string>守護進程</string>
 	<key>Daemon Restarted</key>
 	<string>守護進程已重新啟動</string>
 	<key>Daemon Running</key>
@@ -752,8 +750,6 @@ If you do not agree to our "Terms Of Service", you cannot continue using our app
 	<string>啟動器</string>
 	<key>Layout</key>
 	<string>布局</string>
-	<key>License Unlocked</key>
-	<string>已解鎖（無授權限制）</string>
 	<key>Line Count</key>
 	<string>行數</string>
 	<key>Line Endings</key>
@@ -904,8 +900,6 @@ Tap here to add</key>
 	<string>在線文件</string>
 	<key>Only regular file, directory and symbolic link are supported.</key>
 	<string>只支援一般檔案、目錄及符號連結。</string>
-	<key>Open Remote Access</key>
-	<string>開啟遠端控制</string>
 	<key>Open URL</key>
 	<string>開啟 URL</string>
 	<key>Open With</key>
@@ -1067,7 +1061,7 @@ Tap to dismiss this notice.</key>
 	<key>Remote</key>
 	<string>遠端</string>
 	<key>Remote Access</key>
-	<string>遠端控制</string>
+	<string>遠端訪問</string>
 	<key>Remote address has been copied to the pasteboard.</key>
 	<string>遠程地址已經被複製到剪貼板中。</string>
 	<key>Remove after installation</key>
@@ -1150,8 +1144,6 @@ Tap to dismiss this notice.</key>
 	<string>掃描結果已儲存。</string>
 	<key>Script Log</key>
 	<string>腳本日誌</string>
-	<key>Script Running</key>
-	<string>腳本執行中</string>
 	<key>Script Signature</key>
 	<string>腳本簽名</string>
 	<key>Scripts</key>
@@ -1227,7 +1219,7 @@ Stop running scripts before migration. The app will close when migration starts 
 	<key>Selected Applications (%lu)</key>
 	<string>已經選擇的應用程式為 (%lu)</string>
 	<key>Serial Number</key>
-	<string>序號</string>
+	<string>序列號</string>
 	<key>Server message: %@.</key>
 	<string>伺服器端訊息：%@.</string>
 	<key>Service Port</key>
