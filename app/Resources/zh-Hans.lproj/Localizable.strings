@@ -1,0 +1,1640 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>
+
+Test finished.
+</key>
+	<string>
+
+调试结束.
+</string>
+	<key>
+Ready.
+</key>
+	<string>
+准备就绪.
+</string>
+	<key>
+Syntax check passed, testing...
+
+</key>
+	<string>
+语法检查通过, 调试中...
+
+</string>
+	<key>
+Testing %@...
+</key>
+	<string>
+调试 %@...
+</string>
+	<key>"%@"</key>
+	<string>"%@"</string>
+	<key>"Home Entries" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>"主目录" 已关闭, 在 "更多 &gt; 用户偏好设置" 中可以重新开启它.</string>
+	<key>"RSS Feed" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>"RSS 订阅" 已关闭, 在 "更多 &gt; 用户偏好设置" 中可以重新开启它.</string>
+	<key>%@
+
+Created at: %@
+Modified at: %@</key>
+	<string>%@
+
+创建于 %@
+修改于 %@</string>
+	<key>%@
+%@</key>
+	<string>%@
+%@</string>
+	<key>%@
+%@: %@</key>
+	<string>%@
+%@: %@</string>
+	<key>%@
+(%@ on disk)</key>
+	<string>%@
+(%@ on disk)</string>
+	<key>%@ stored.</key>
+	<string>%@ 已存储.</string>
+	<key>%@, %@ free</key>
+	<string>%@, %@ 可用</string>
+	<key>%d Day </key>
+	<string>%d 天 </string>
+	<key>%d Days </key>
+	<string>%d 天 </string>
+	<key>%d Hour </key>
+	<string>%d 时 </string>
+	<key>%d Hours </key>
+	<string>%d 时 </string>
+	<key>%d items</key>
+	<string>%d 项</string>
+	<key>%lu Application(s) selected.</key>
+	<string>%lu 应用程序已选择.</string>
+	<key>%lu Selected</key>
+	<string>%lu 已选择</string>
+	<key>%lu items</key>
+	<string>%lu 项</string>
+	<key>%lu tables</key>
+	<string>%lu 数据表</string>
+	<key>%lu/%lu</key>
+	<string>%lu/%lu</string>
+	<key>(0)</key>
+	<string>(0)</string>
+	<key>(0/%d)</key>
+	<string>(0/%d)</string>
+	<key>(Un)Comment</key>
+	<string>切换注释</string>
+	<key>...</key>
+	<string>...</string>
+	<key>/private/var/mobile</key>
+	<string>/private/var/mobile</string>
+	<key>0/0</key>
+	<string>0/0</string>
+	<key>1 item</key>
+	<string>1 项</string>
+	<key>3+2 touches to enter/exit fullscreen.</key>
+	<string>三指双击以进入/退出全屏.</string>
+	<key>A directory with nothing inside.</key>
+	<string>空目录.</string>
+	<key>A regular lua file from template. (text/lua)</key>
+	<string>从模板创建常规 Lua 文件. (text/lua)</string>
+	<key>A soft reboot is used by default.</key>
+	<string>默认使用软重启。</string>
+	<key>About</key>
+	<string>关于</string>
+	<key>Access Denied</key>
+	<string>访问被拒绝</string>
+	<key>Access Restricted</key>
+	<string>访问被限制</string>
+	<key>Access denied.</key>
+	<string>访问被拒绝.</string>
+	<key>Accessory Keyboard</key>
+	<string>辅助小键盘</string>
+	<key>Actions</key>
+	<string>操作</string>
+	<key>Agree</key>
+	<string>同意</string>
+	<key>Album</key>
+	<string>相册</string>
+	<key>Aliyun gateway error: %@</key>
+	<string>阿里云网关错误: %@</string>
+	<key>All user defaults will be removed, but your file will not be deleted.
+This operation cannot be revoked.</key>
+	<string>所有应用程序配置将会被重置, 但用户文档及数据将不会被删除.
+该操作无法被撤销.</string>
+	<key>Allowed file extensions: %@.</key>
+	<string>允许的文件扩展名: %@.</string>
+	<key>An empty regular file.</key>
+	<string>常规空白文件.</string>
+	<key>An empty regular text file. (text/plain)</key>
+	<string>空白的常规文本文件. (text/plain)</string>
+	<key>Application</key>
+	<string>应用程序</string>
+	<key>Application List</key>
+	<string>应用列表</string>
+	<key>Applications</key>
+	<string>应用程序</string>
+	<key>Apply Recursively</key>
+	<string>递归应用</string>
+	<key>Applying changes. This may take a while.</key>
+	<string>正在应用更改，文件较多时需要一些时间。</string>
+	<key>Archive</key>
+	<string>归档</string>
+	<key>Archive %@ to "%@"</key>
+	<string>归档 %@ 到 "%@"</string>
+	<key>Archive %@?</key>
+	<string>归档 %@?</string>
+	<key>Archive Confirm</key>
+	<string>归档确认</string>
+	<key>Archiving process terminated: User interrupt occurred.</key>
+	<string>归档进程终止: 用户结束操作.</string>
+	<key>Ask you for a choice.</key>
+	<string>询问用户的选择.</string>
+	<key>Author</key>
+	<string>作者</string>
+	<key>Author: %@</key>
+	<string>作者: %@</string>
+	<key>Auto Capitalization</key>
+	<string>自动大写</string>
+	<key>Auto Correction</key>
+	<string>自动更正</string>
+	<key>Auto Fullscreen</key>
+	<string>自动全屏</string>
+	<key>Auto Indent</key>
+	<string>自动缩进</string>
+	<key>Auto Insert Brackets</key>
+	<string>自动配对括号</string>
+	<key>Auto Word Wrap</key>
+	<string>自动折行</string>
+	<key>Background services could not be stopped. Try again shortly.</key>
+	<string>后台服务暂时无法停止，请稍后重试。</string>
+	<key>Backspace Key</key>
+	<string>退格键</string>
+	<key>Basic</key>
+	<string>基本</string>
+	<key>Boot Script</key>
+	<string>开机启动项</string>
+	<key>Boot script path has been copied to the pasteboard.</key>
+	<string>开机启动项路径已被复制到剪贴板.</string>
+	<key>Bright +</key>
+	<string>亮度 +</string>
+	<key>Bright -</key>
+	<string>亮度 -</string>
+	<key>Builtin Lua</key>
+	<string>内置 Lua</string>
+	<key>Bundle ID</key>
+	<string>Bundle 标识符</string>
+	<key>Bundle Path</key>
+	<string>Bundle 路径</string>
+	<key>Buy</key>
+	<string>购买</string>
+	<key>Calculating...
+</key>
+	<string>计算中...
+</string>
+	<key>Cancel</key>
+	<string>取消</string>
+	<key>Cannot check update: %@</key>
+	<string>无法检查更新: %@</string>
+	<key>Cannot clean temporarily XPP Bundle: "%@", reason: %@.</key>
+	<string>无法清理临时 XPP 脚本包: "%@", 错误原因: %@.</string>
+	<key>Cannot connect to video device.</key>
+	<string>无法连接到视频设备.</string>
+	<key>Cannot create archive file "%@".</key>
+	<string>无法创建归档文件 "%@".</string>
+	<key>Cannot create destination directory "%@".</key>
+	<string>无法创建目标目录 "%@".</string>
+	<key>Cannot create file "%@".</key>
+	<string>无法创建文件 "%@".</string>
+	<key>Cannot create file "%@": %@.</key>
+	<string>无法创建文件 "%@": %@.</string>
+	<key>Cannot create temporarily directory "%@".</key>
+	<string>无法创建临时目录 "%@".</string>
+	<key>Cannot create temporarily file "%@".
+%@</key>
+	<string>无法创建临时文件 "%@".
+%@</string>
+	<key>Cannot decompress data.</key>
+	<string>无法解压数据.</string>
+	<key>Cannot decompress raw data.</key>
+	<string>无法解压原始数据.</string>
+	<key>Cannot download from url "%@".
+%@</key>
+	<string>无法从 URL "%@" 下载.
+%@</string>
+	<key>Cannot encrypt: %@</key>
+	<string>无法加密: %@</string>
+	<key>Cannot extract package, which may be a corrupted archive.</key>
+	<string>无法解压安装包, 它可能已经损坏.</string>
+	<key>Cannot find QR Code in the image.</key>
+	<string>图像中找不到二维码.</string>
+	<key>Cannot find control file "%@".</key>
+	<string>找不到 control 信息文件 "%@".</string>
+	<key>Cannot find log file "%@".</key>
+	<string>找不到日志文件 "%@".</string>
+	<key>Cannot find top-level XPP from "%@".</key>
+	<string>无法加载顶层 XPP 项目: "%@".</string>
+	<key>Cannot generate code snippet because template table field "output" is undefined or empty.</key>
+	<string>无法生成代码片段, 因为模板表字段 "output" 未定义或为空.</string>
+	<key>Cannot generate code snippet: unknown error.</key>
+	<string>无法生成代码片段: 未知错误, 文件可能不是一个合法的代码片段模板.</string>
+	<key>Cannot launch inspector process.</key>
+	<string>无法启动权限注入进程.</string>
+	<key>Cannot launch installer process.</key>
+	<string>无法启动安装进程.</string>
+	<key>Cannot launch script: %@</key>
+	<string>无法启动脚本: %@</string>
+	<key>Cannot load image from cache: %@</key>
+	<string>无法从缓存载入图片: %@</string>
+	<key>Cannot load movie "%@": %@</key>
+	<string>无法加载视频 "%@": %@</string>
+	<key>Cannot move temporarily file "%@" to "%@".
+%@</key>
+	<string>无法移动临时文件 "%@" 到 "%@".
+%@</string>
+	<key>Cannot open "%@".</key>
+	<string>无法打开 "%@".</string>
+	<key>Cannot open archive file "%@".</key>
+	<string>无法打开归档文件 "%@".</string>
+	<key>Cannot open control file "%@".</key>
+	<string>无法打开 control 信息文件 "%@".</string>
+	<key>Cannot open file "%@" for writing.</key>
+	<string>无法打开文件以供写入 "%@".</string>
+	<key>Cannot open log file "%@".</key>
+	<string>无法打开日志文件 "%@".</string>
+	<key>Cannot open url "%@".</key>
+	<string>无法打开 URL "%@".</string>
+	<key>Cannot open: "%@"</key>
+	<string>无法打开: "%@"</string>
+	<key>Cannot overwrite file "%@".
+%@</key>
+	<string>无法覆盖文件 "%@".
+%@</string>
+	<key>Cannot parse and override specific script: "%@".</key>
+	<string>无法解析并覆盖指定脚本文件: "%@".</string>
+	<key>Cannot parse log with UTF-8 encoding: "%@".</key>
+	<string>无法以 UTF-8 编码解析日志: "%@".</string>
+	<key>Cannot parse text with UTF-8 encoding: "%@".</key>
+	<string>无法以 UTF-8 编码解析文本: "%@".</string>
+	<key>Cannot perform operation "%@" on Pasteboard URL "%@".</key>
+	<string>无法执行操作 "%@": 剪贴板链接 "%@".</string>
+	<key>Cannot process archive file "%@" (0x%02x).</key>
+	<string>无法处理归档文件 "%@" (0x%02x).</string>
+	<key>Cannot read "%@" (error: %@).</key>
+	<string>无法读取“%@”（错误：%@）。</string>
+	<key>Cannot read "%@" from inspector process.</key>
+	<string>无法从权限注入进程读取 "%@".</string>
+	<key>Cannot read archive file "%@".</key>
+	<string>无法读取归档文件 "%@".</string>
+	<key>Cannot read archive file "%@": Password protected archive is not supported.</key>
+	<string>无法读取归档文件 "%@": 不支持密码保护归档.</string>
+	<key>Cannot read image data, invalid image?</key>
+	<string>无法读取图片, 请确认图片是否有效.</string>
+	<key>Cannot read or parse specific script: "%@".</key>
+	<string>无法读取或解析指定脚本文件: "%@".</string>
+	<key>Cannot read template "%@".</key>
+	<string>无法读取模板 "%@".</string>
+	<key>Cannot recognize the format of archive file "%@".</key>
+	<string>无法识别归档文件格式 "%@".</string>
+	<key>Cannot resolve selected group.</key>
+	<string>无法解析所选用户组。</string>
+	<key>Cannot resolve selected owner.</key>
+	<string>无法解析所选所有者。</string>
+	<key>Cannot restart daemon: %@</key>
+	<string>无法重启守护进程: %@</string>
+	<key>Cannot save changes: %@</key>
+	<string>无法保存更改: %@</string>
+	<key>Cannot save the interface language.</key>
+	<string>无法保存界面语言。</string>
+	<key>Cannot select more points.</key>
+	<string>无法继续选择更多点.</string>
+	<key>Cannot select script: %@</key>
+	<string>无法选中脚本: %@</string>
+	<key>Cannot stop script: %@</key>
+	<string>无法停止脚本: %@</string>
+	<key>Cannot sync with daemon: %@</key>
+	<string>无法与守护进程同步: %@</string>
+	<key>Canvas locked, it cannot be moved or zoomed.</key>
+	<string>画布已锁定, 不可被移动或缩放.</string>
+	<key>Canvas reset.</key>
+	<string>画布已重置.</string>
+	<key>Canvas unlocked.</key>
+	<string>画布已解锁.</string>
+	<key>Case Sensitive</key>
+	<string>区分大小写</string>
+	<key>Centralized gestures and button management for iOS.</key>
+	<string>中心化的 iOS 手势与按钮动作管理插件.</string>
+	<key>Character Count</key>
+	<string>字符数</string>
+	<key>Check Update</key>
+	<string>检查更新</string>
+	<key>Choose an package operation for "%@".</key>
+	<string>请为 "%@" 选择一项安装包操作.</string>
+	<key>Clean All</key>
+	<string>全清设备</string>
+	<key>Clean Application Data</key>
+	<string>清理应用程序数据</string>
+	<key>Clean GPS Caches</key>
+	<string>清理 GPS 缓存</string>
+	<key>Clean Now</key>
+	<string>立即清理</string>
+	<key>Clean UI Caches</key>
+	<string>清理 UI 缓存</string>
+	<key>Clean all the data of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>清除应用程序 "%@" 的所有数据?
+该操作无法被撤销.</string>
+	<key>Clean failed: %@</key>
+	<string>清理失败: %@</string>
+	<key>Clean succeed: %@</key>
+	<string>清理成功: %@</string>
+	<key>Clean the GPS caches of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>清除应用程序 "%@" 的所有地理位置缓存?
+该操作无法被撤销.</string>
+	<key>Clear</key>
+	<string>清空</string>
+	<key>Clear Confirm</key>
+	<string>清除确认</string>
+	<key>Clear Now</key>
+	<string>立即清除</string>
+	<key>Clear Pasteboard</key>
+	<string>清空剪贴板</string>
+	<key>Clear all history?
+This operation cannot be revoked.</key>
+	<string>清除所有历史记录? 
+该操作无法被撤销.</string>
+	<key>Close</key>
+	<string>关闭</string>
+	<key>Close Remote Access</key>
+	<string>关闭远控</string>
+	<key>Close the app from the app switcher and open it again to continue.</key>
+	<string>请从后台关闭此 App，然后重新打开以继续使用。</string>
+	<key>Code Snippets</key>
+	<string>代码片段</string>
+	<key>Code Viewer</key>
+	<string>代码查看器</string>
+	<key>Color</key>
+	<string>颜色</string>
+	<key>Command exit with code: %@</key>
+	<string>命令运行结束: %@</string>
+	<key>Complie and encrypt "%@"?
+Encrypted script will be saved to current directory.</key>
+	<string>编译并加密 "%@"?
+加密脚本将保存到当前目录.</string>
+	<key>Configure</key>
+	<string>配置</string>
+	<key>Configure this XPP Bundle requires XXT version greater than or equal to %@, not %@.
+You can upgrade to the latest release in "More" &gt; "About" &gt; "Check Update".</key>
+	<string>配置该脚本包需要 XXT 版本至少为 %@, 不支持当前值 %@.
+你可以在 "更多" &gt; "关于" &gt; "检查更新" 中尝试更新到最新的发行版本.</string>
+	<key>Configure this XPP Bundle requires iOS version between (%@, %@), not %@.
+You can find the required iOS version in extended item properties.</key>
+	<string>配置该脚本包需要 iOS 版本 (%@, %@), 不支持当前值 %@.
+你可以在项目扩展属性中检查必需的 iOS 版本.</string>
+	<key>Confirm</key>
+	<string>确认</string>
+	<key>Confirm Again</key>
+	<string>再次确认</string>
+	<key>Connect to Wi-fi network.</key>
+	<string>请连接到无线局域网.</string>
+	<key>Connect to the update server...</key>
+	<string>连接到更新服务器...</string>
+	<key>Connecting...</key>
+	<string>连接中...</string>
+	<key>Console</key>
+	<string>终端</string>
+	<key>Contact</key>
+	<string>联系</string>
+	<key>Container Path</key>
+	<string>容器路径</string>
+	<key>Contents</key>
+	<string>内容</string>
+	<key>Continue</key>
+	<string>继续</string>
+	<key>Continue Anyway</key>
+	<string>仍然继续</string>
+	<key>Continue as Archive</key>
+	<string>作为归档继续</string>
+	<key>Continue in Safari</key>
+	<string>在 Safari 中继续</string>
+	<key>Copied to the pasteboard.</key>
+	<string>已复制到剪贴板.</string>
+	<key>Copy</key>
+	<string>复制</string>
+	<key>Copy %@</key>
+	<string>复制 %@</string>
+	<key>Copy Path</key>
+	<string>复制路径</string>
+	<key>Copyright</key>
+	<string>版权</string>
+	<key>Could not connect to the daemon.</key>
+	<string>无法连接到守护进程.</string>
+	<key>Could not connect to the daemon: %@</key>
+	<string>无法连接到守护进程: %@</string>
+	<key>Counting</key>
+	<string>计数</string>
+	<key>Create Failed</key>
+	<string>创建失败</string>
+	<key>Create Item</key>
+	<string>创建项目</string>
+	<key>Create Link at "%@"</key>
+	<string>创建链接于 "%@"</string>
+	<key>Create Package</key>
+	<string>创建安装包</string>
+	<key>Create Snippet</key>
+	<string>创建代码片段</string>
+	<key>Created At</key>
+	<string>创建于</string>
+	<key>Created at %@.</key>
+	<string>创建于 %@.</string>
+	<key>Creation Failed</key>
+	<string>创建失败</string>
+	<key>Current</key>
+	<string>当前</string>
+	<key>Current Configuration File</key>
+	<string>当前配置文件</string>
+	<key>Current Document Directory</key>
+	<string>当前文档目录</string>
+	<key>Current Script</key>
+	<string>当前脚本</string>
+	<key>Current path has been copied to the pasteboard.</key>
+	<string>当前路径已被复制到剪贴板.</string>
+	<key>DIR</key>
+	<string>DIR</string>
+	<key>Daemon</key>
+	<string>daemon</string>
+	<key>Daemon Restarted</key>
+	<string>守护进程已重启</string>
+	<key>Daemon Running</key>
+	<string>daemon 运行中</string>
+	<key>Daemon Unreachable</key>
+	<string>daemon 未运行</string>
+	<key>Database Viewer</key>
+	<string>数据库查看器</string>
+	<key>Debugger</key>
+	<string>调试器</string>
+	<key>Decompressing terminated unexpectedly.</key>
+	<string>解压异常终止.</string>
+	<key>Delete</key>
+	<string>删除</string>
+	<key>Delete "%@"?
+This operation cannot be revoked.</key>
+	<string>删除 "%@"?
+该操作无法被撤销.</string>
+	<key>Delete %@?
+This operation cannot be revoked.</key>
+	<string>删除 %@?
+该操作无法撤销.</string>
+	<key>Delete Confirm</key>
+	<string>删除确认</string>
+	<key>Deleting "%@"</key>
+	<string>删除 "%@"</string>
+	<key>Deleting %@</key>
+	<string>删除 %@</string>
+	<key>Description</key>
+	<string>描述</string>
+	<key>Detail</key>
+	<string>详情</string>
+	<key>Device</key>
+	<string>设备</string>
+	<key>Device Info</key>
+	<string>设备信息</string>
+	<key>Device Model</key>
+	<string>设备型号</string>
+	<key>Device Name</key>
+	<string>设备名称</string>
+	<key>Device Type</key>
+	<string>设备类型</string>
+	<key>Device-specific Directory</key>
+	<string>设备专属目录</string>
+	<key>Directories and Ports</key>
+	<string>目录与端口</string>
+	<key>Directories are being migrated. Please wait.</key>
+	<string>正在迁移目录，请稍候。</string>
+	<key>Directories are being migrated. Try again after migration finishes.</key>
+	<string>正在迁移目录，请在完成后重试。</string>
+	<key>Directory</key>
+	<string>目录</string>
+	<key>Disable this feature to ignore all shortcut events that can launch or stop selected script.</key>
+	<string>关闭以上功能将忽略所有内置快捷键以及 Activator 启停脚本事件.</string>
+	<key>Discard all changes and reset the canvas?</key>
+	<string>放弃所有更改并重置画布?</string>
+	<key>Discovery Port</key>
+	<string>发现端口</string>
+	<key>Dismiss</key>
+	<string>忽略</string>
+	<key>Do you want to quit XXTouch? 
+If you do not agree to our "Terms Of Service", you cannot continue using our application.</key>
+	<string>你确定要退出 X.X.T. 吗? 
+如果你不同意我们的服务协议, 你将不能继续使用我们的应用程序.</string>
+	<key>Documents</key>
+	<string>文档</string>
+	<key>Done</key>
+	<string>完成</string>
+	<key>Download</key>
+	<string>下载</string>
+	<key>Download "%@" from "%@".</key>
+	<string>下载 "%@", 从 "%@".</string>
+	<key>Download Failed</key>
+	<string>下载失败</string>
+	<key>Download Finished</key>
+	<string>下载完成</string>
+	<key>Download Times</key>
+	<string>下载次数</string>
+	<key>Download Times: %lu</key>
+	<string>下载次数: %lu</string>
+	<key>Download cancelled: Certificate not trusted.</key>
+	<string>下载已取消: 证书不受信任.</string>
+	<key>Download terminated, unsupported server response: %@ (%ld).</key>
+	<string>下载终止, 不支持的服务端响应: %@ (%ld).</string>
+	<key>Download terminated: User interrupt occurred.</key>
+	<string>下载终止: 用户结束操作.</string>
+	<key>Drag &amp; Drop 📌</key>
+	<string>拖拽定位📌</string>
+	<key>Drop to parent directory</key>
+	<string>移动到上级目录</string>
+	<key>Edit</key>
+	<string>编辑</string>
+	<key>Edit Upon Creating</key>
+	<string>创建项目后编辑</string>
+	<key>Editing any properties in this section is not supported.</key>
+	<string>暂不支持更改此区域中的任何属性.</string>
+	<key>Empty response.</key>
+	<string>响应数据为空.</string>
+	<key>Empty server response (%@).</key>
+	<string>服务端响应数据为空 (%@).</string>
+	<key>Enable "Soft Tabs" to insert spaces instead of a tab character when you press the Tab key.</key>
+	<string>启用 "软缩进" 将在按下 Tab 键时插入指定数量的空格而不是缩进符 (\t). </string>
+	<key>Enable Boot Script</key>
+	<string>启用开机启动项</string>
+	<key>Enable Shortcut</key>
+	<string>启用快捷键</string>
+	<key>Encoding</key>
+	<string>编码</string>
+	<key>Encrypt</key>
+	<string>加密</string>
+	<key>Encrypt "%@" to "%@"</key>
+	<string>加密 "%@" 到 "%@"</string>
+	<key>Encrypt Confirm</key>
+	<string>加密确认</string>
+	<key>Enter a directory, and tap the "Select" button.</key>
+	<string>进入目录中, 然后轻按 "选择" 按钮.</string>
+	<key>Error</key>
+	<string>错误</string>
+	<key>Error Log</key>
+	<string>错误日志</string>
+	<key>Error code: %d</key>
+	<string>错误代码: %d</string>
+	<key>Esc Key</key>
+	<string>Esc 键</string>
+	<key>Everyone</key>
+	<string>任何人</string>
+	<key>Execute</key>
+	<string>执行</string>
+	<key>Expired At</key>
+	<string>过期时间</string>
+	<key>Extended</key>
+	<string>扩展</string>
+	<key>External Installer</key>
+	<string>外部安装器</string>
+	<key>FIL</key>
+	<string>FIL</string>
+	<key>FLEX</key>
+	<string>FLEX</string>
+	<key>Failed to clean: %@</key>
+	<string>无法清理: %@</string>
+	<key>Feedback</key>
+	<string>反馈</string>
+	<key>File "%@" already exists.</key>
+	<string>文件 "%@" 已经存在.</string>
+	<key>File "%@" can't be configured because its configuration file can't be found or loaded.</key>
+	<string>文件 "%@" 无法被配置, 因为无法定位并加载其配置文件.</string>
+	<key>File "%@" can't be configured because its configurator can't be found.</key>
+	<string>文件 "%@" 无法被配置, 找不到它的配置器.</string>
+	<key>File "%@" can't be edited because its editor can't be found.</key>
+	<string>文件 "%@" 无法被编辑, 找不到它的编辑器.</string>
+	<key>File "%@" exists, overwrite or rename it?</key>
+	<string>文件 "%@" 存在, 是否覆盖或重命名?</string>
+	<key>File "%@" saved.</key>
+	<string>文件 "%@" 已保存.</string>
+	<key>File Explorer</key>
+	<string>文件浏览器</string>
+	<key>File System</key>
+	<string>文件系统</string>
+	<key>File Transfer Port</key>
+	<string>文件传输端口</string>
+	<key>File transfers are still in progress. Try again shortly.</key>
+	<string>文件传输尚未结束，请稍后再试。</string>
+	<key>Filename</key>
+	<string>文件名</string>
+	<key>Files</key>
+	<string>文件</string>
+	<key>Files left in the old directory will be merged into the current directory.</key>
+	<string>旧目录中遗留的文件将合并到当前目录。</string>
+	<key>Find</key>
+	<string>查找</string>
+	<key>Font</key>
+	<string>字体</string>
+	<key>Font Family</key>
+	<string>字体</string>
+	<key>Font Size</key>
+	<string>字体尺寸</string>
+	<key>Format</key>
+	<string>格式</string>
+	<key>From "%@"</key>
+	<string>来自 "%@"</string>
+	<key>General</key>
+	<string>通用</string>
+	<key>Generate Available Ports</key>
+	<string>随机生成可用端口</string>
+	<key>Generated code snippet has been saved to "%@".</key>
+	<string>生成的代码片段已保存到 "%@".</string>
+	<key>Group</key>
+	<string>组</string>
+	<key>Hard Reboot</key>
+	<string>硬重启</string>
+	<key>Hardware Keys</key>
+	<string>硬件按键</string>
+	<key>Help</key>
+	<string>帮助</string>
+	<key>Here is our new script market.</key>
+	<string>欢迎访问我们全新的脚本商城.</string>
+	<key>Hide</key>
+	<string>隐藏</string>
+	<key>Hide Common Extensions</key>
+	<string>隐藏常见扩展名</string>
+	<key>Hide Dot Files</key>
+	<string>隐藏隐藏文件</string>
+	<key>Home</key>
+	<string>主目录</string>
+	<key>Home Button</key>
+	<string>Home 键</string>
+	<key>I Agree</key>
+	<string>我同意</string>
+	<key>I Agree To "Terms Of Service (XXTouch)".</key>
+	<string>我同意「X.X.T. 服务协议」.</string>
+	<key>If "Infinite Repeat" is enabled, "Repeat Times" will make no sense.</key>
+	<string>如果 "无限循环" 处于启用状态, 那么 "循环次数" 将不起作用.</string>
+	<key>Ignore this version</key>
+	<string>忽略此版本</string>
+	<key>Image Viewer</key>
+	<string>图片查看器</string>
+	<key>Image(s) imported, %lu succeed, %lu failed.</key>
+	<string>图片已导入, %lu 张成功, %lu 张失败.</string>
+	<key>Indent Wrapped Lines</key>
+	<string>折行缩进</string>
+	<key>Infinite Repeat</key>
+	<string>无限循环</string>
+	<key>Information</key>
+	<string>信息</string>
+	<key>Install</key>
+	<string>安装</string>
+	<key>Install via %@</key>
+	<string>通过 %@ 安装</string>
+	<key>Installer</key>
+	<string>安装器</string>
+	<key>Installer process returned non-zero code (%d).</key>
+	<string>安装进程返回错误代码 (%d).</string>
+	<key>Instant View / Run</key>
+	<string>立即查看</string>
+	<key>Integer (1 ~ %ld)</key>
+	<string>整数 (1 ~ %ld)</string>
+	<key>Interface Viewer</key>
+	<string>界面查看器</string>
+	<key>Internal Shortcut</key>
+	<string>内置快捷键</string>
+	<key>Internal server error (%@).</key>
+	<string>内部服务器错误 (%@).</string>
+	<key>Invalid RAW Data.</key>
+	<string>无效的原始数据.</string>
+	<key>Invalid XPP Bundle: "%@".</key>
+	<string>无效的 XPP 脚本包: "%@".</string>
+	<key>Invalid package data.</key>
+	<string>无效的列表数据.</string>
+	<key>Invalid url parameters.</key>
+	<string>无效的 URL 参数.</string>
+	<key>Issued to Devices</key>
+	<string>授权设备</string>
+	<key>Item %lu</key>
+	<string>项目 %lu</string>
+	<key>Item Detail</key>
+	<string>项目详情</string>
+	<key>Key Event</key>
+	<string>按键事件</string>
+	<key>Keyboard</key>
+	<string>键盘</string>
+	<key>Keyboard Keys</key>
+	<string>键盘按键</string>
+	<key>Kind</key>
+	<string>类型</string>
+	<key>LUA</key>
+	<string>LUA</string>
+	<key>Later</key>
+	<string>稍后</string>
+	<key>Latest</key>
+	<string>最新</string>
+	<key>Latest Version</key>
+	<string>最新版本</string>
+	<key>Launch</key>
+	<string>启动</string>
+	<key>Launch / Stop Selected Script</key>
+	<string>启动 / 停止选中脚本</string>
+	<key>Launch Application</key>
+	<string>启动应用</string>
+	<key>Launch Selected Script</key>
+	<string>启动选中脚本</string>
+	<key>Launch or stop the selected script directly.</key>
+	<string>直接启动或停止当前选中脚本.</string>
+	<key>Launcher</key>
+	<string>启动器</string>
+	<key>Layout</key>
+	<string>布局</string>
+	<key>License Unlocked</key>
+	<string>已解锁（无授权限制）</string>
+	<key>Line Count</key>
+	<string>行数</string>
+	<key>Line Endings</key>
+	<string>换行符</string>
+	<key>Line Numbers</key>
+	<string>行号</string>
+	<key>Link</key>
+	<string>链接</string>
+	<key>Link %@ to "%@"</key>
+	<string>链接 %@ 到 "%@"</string>
+	<key>Linking process terminated: User interrupt occurred.</key>
+	<string>链接进程终止: 用户结束操作.</string>
+	<key>Loading...</key>
+	<string>载入中...</string>
+	<key>Local Debugger</key>
+	<string>本地调试器</string>
+	<key>Local time is not accurate.</key>
+	<string>设备时间异常, 请前往 "设置 &gt; 通用 &gt; 日期与时间" 校准设备时间.</string>
+	<key>Location</key>
+	<string>位置</string>
+	<key>Location Select</key>
+	<string>地理位置选择</string>
+	<key>Log</key>
+	<string>日志</string>
+	<key>Log Port</key>
+	<string>日志端口</string>
+	<key>Log Viewer</key>
+	<string>日志查看器</string>
+	<key>Lua (*.lua)</key>
+	<string>Lua (*.lua, *.xui)</string>
+	<key>Lua 运行时不可用</key>
+	<string>Lua 运行时不可用</string>
+	<key>MAC Address</key>
+	<string>MAC 地址</string>
+	<key>Mac (CR)</key>
+	<string>Mac (CR)</string>
+	<key>Mac Classic</key>
+	<string>Mac Classic</string>
+	<key>Media Forward 2 Key</key>
+	<string>多媒体下一首2</string>
+	<key>Media Forward Key</key>
+	<string>多媒体下一首</string>
+	<key>Media Keys</key>
+	<string>多媒体按键</string>
+	<key>Media Play/Pause Key</key>
+	<string>多媒体暂停</string>
+	<key>Media Rewind 2 Key</key>
+	<string>多媒体上一首2</string>
+	<key>Media Rewind Key</key>
+	<string>多媒体上一首</string>
+	<key>Merge Old Data</key>
+	<string>合并旧数据</string>
+	<key>Merging old data failed. Existing data has been restored.</key>
+	<string>合并旧数据失败，现有数据已恢复。</string>
+	<key>Mobile Configurator</key>
+	<string>配置器</string>
+	<key>Modified At</key>
+	<string>修改于</string>
+	<key>More</key>
+	<string>更多</string>
+	<key>More...</key>
+	<string>更多...</string>
+	<key>Move</key>
+	<string>移动</string>
+	<key>Move %@ to "%@"</key>
+	<string>移动 %@ 到 "%@"</string>
+	<key>Move Back to Legacy Directory</key>
+	<string>迁回旧版目录</string>
+	<key>Move Failed</key>
+	<string>移动失败</string>
+	<key>Move to "%@"</key>
+	<string>移动到 "%@"</string>
+	<key>Movie Player</key>
+	<string>视频播放器</string>
+	<key>Moving back failed. The device-specific directory has been restored.</key>
+	<string>迁回失败，已恢复设备专属目录。</string>
+	<key>Moving process terminated: User interrupt occurred.</key>
+	<string>移动进程终止: 用户结束操作.</string>
+	<key>Mute Button</key>
+	<string>静音</string>
+	<key>My Scripts</key>
+	<string>我的脚本</string>
+	<key>N/A</key>
+	<string>N/A</string>
+	<key>N/A
+(Not Available)</key>
+	<string>N/A
+(不可用)</string>
+	<key>Name</key>
+	<string>名称</string>
+	<key>Native Open</key>
+	<string>本地打开</string>
+	<key>Needs Respring</key>
+	<string>需要注销</string>
+	<key>New Item</key>
+	<string>新项目</string>
+	<key>New Version: %@</key>
+	<string>新版本: %@</string>
+	<key>New version found: v%@
+Current version: v%@</key>
+	<string>发现新版本: v%@
+当前版本: v%@</string>
+	<key>Next</key>
+	<string>下一步</string>
+	<key>No</key>
+	<string>否</string>
+	<key>No Action</key>
+	<string>无动作</string>
+	<key>No Result</key>
+	<string>无结果</string>
+	<key>No Scripts</key>
+	<string>没有脚本</string>
+	<key>No action</key>
+	<string>无动作</string>
+	<key>No description.</key>
+	<string>暂无描述.</string>
+	<key>No file can be found.
+Import file via File Sharing or iTunes.</key>
+	<string>您还一个文件都没有.
+请通过文件共享或 iTunes 导入文件.</string>
+	<key>No image
+Tap here to add</key>
+	<string>无图片
+轻按此处以添加</string>
+	<key>No item</key>
+	<string>无项目</string>
+	<key>No script can be found.</key>
+	<string>您还没有任何脚本.</string>
+	<key>No symbol definition found for this language.</key>
+	<string>找不到当前语言的符号定义.</string>
+	<key>None</key>
+	<string>无</string>
+	<key>Not After</key>
+	<string>失效时间</string>
+	<key>Not Before</key>
+	<string>生效时间</string>
+	<key>Nothing will be performed.</key>
+	<string>什么都不会发生.</string>
+	<key>OK</key>
+	<string>好</string>
+	<key>Object Viewer</key>
+	<string>对象查看器</string>
+	<key>Off</key>
+	<string>关闭</string>
+	<key>Old data has been merged.</key>
+	<string>旧数据已合并。</string>
+	<key>On</key>
+	<string>开启</string>
+	<key>Online Documents</key>
+	<string>在线文档</string>
+	<key>Only regular file, directory and symbolic link are supported.</key>
+	<string>仅支持常规文件, 目录及符号链接.</string>
+	<key>Open Remote Access</key>
+	<string>开启远控</string>
+	<key>Open URL</key>
+	<string>打开 URL</string>
+	<key>Open With</key>
+	<string>打开方式</string>
+	<key>Open in Safari</key>
+	<string>在 Safari 中打开</string>
+	<key>Open with...</key>
+	<string>打开方式...</string>
+	<key>Operation Failed</key>
+	<string>操作失败</string>
+	<key>Operation aborted.</key>
+	<string>操作终止.</string>
+	<key>Operation completed.</key>
+	<string>操作完成.</string>
+	<key>Operation failed (%d).</key>
+	<string>操作失败 (%d).</string>
+	<key>Operation succeed.</key>
+	<string>操作成功.</string>
+	<key>Original</key>
+	<string>原身</string>
+	<key>Other</key>
+	<string>其它</string>
+	<key>Others</key>
+	<string>其它</string>
+	<key>Outdated</key>
+	<string>已过期</string>
+	<key>Output</key>
+	<string>输出</string>
+	<key>Overwrite</key>
+	<string>覆盖</string>
+	<key>Overwrite Confirm</key>
+	<string>覆盖确认</string>
+	<key>Overwrite Failed</key>
+	<string>覆盖失败</string>
+	<key>Owner</key>
+	<string>所有者</string>
+	<key>Package Operation</key>
+	<string>安装包操作</string>
+	<key>Paste</key>
+	<string>粘贴</string>
+	<key>Paste %@ to "%@"</key>
+	<string>粘贴 %@ 到 "%@"</string>
+	<key>Paste to "%@"</key>
+	<string>粘贴到 "%@"</string>
+	<key>Pasteboard</key>
+	<string>剪贴板</string>
+	<key>Pasting process terminated: User interrupt occurred.</key>
+	<string>粘贴进程终止: 用户结束操作.</string>
+	<key>Path has been copied to the pasteboard.</key>
+	<string>路径已被复制到剪贴板.</string>
+	<key>Paths</key>
+	<string>路径</string>
+	<key>Permission</key>
+	<string>权限</string>
+	<key>Photos Library</key>
+	<string>照片图库</string>
+	<key>Plain Text (*.txt)</key>
+	<string>Plain Text (*.txt)</string>
+	<key>Playback</key>
+	<string>播放</string>
+	<key>Please confirm these information.
+
+The data source is provided by third party author. If you encounter a problem, please contact its author by the contact details under the previous page. Tap "Save" if you can make sure that the source is trusted.</key>
+	<string>请确认这些信息.
+
+该数据源由第三方作者提供, 如果你遇到任何问题, 请通过前一页面下方的联系方式联系其作者解决. 如果你信任该数据源, 轻按 "存储" 以继续.</string>
+	<key>Please download this image from iCloud.</key>
+	<string>请从 iCloud 下载该图片.</string>
+	<key>Please enter "CLEAR".</key>
+	<string>请输入 "CLEAR".</string>
+	<key>Please enter a valid configuration file path.</key>
+	<string>请输入有效的配置文件路径。</string>
+	<key>Please enter a valid document directory.</key>
+	<string>请输入有效的文档目录。</string>
+	<key>Please enter a valid positive integer.</key>
+	<string>请输入一个有效的正整数.</string>
+	<key>Please read our "Terms Of Service" for more than 5 seconds, %ld seconds left.</key>
+	<string>请仔细阅读我们的服务协议, 不得少于 5 秒, 还剩 %ld 秒.</string>
+	<key>Please select a directory.</key>
+	<string>请选择一个目录.</string>
+	<key>Please setup "Mail" to send mail feedback directly.</key>
+	<string>请设置邮件客户端以直接发送电子邮件进行反馈.</string>
+	<key>Pop-up Menu</key>
+	<string>弹出菜单</string>
+	<key>Popular</key>
+	<string>热门</string>
+	<key>Ports</key>
+	<string>端口</string>
+	<key>Ports range from 10000 to 65535. Set discovery, file transfer or log ports to 0 to disable the service.</key>
+	<string>端口可设置为 10000 到 65535。发现、文件传输和日志端口填 0 可关闭服务。</string>
+	<key>Position</key>
+	<string>位置</string>
+	<key>Position &amp; Color</key>
+	<string>位置与颜色</string>
+	<key>Power Button</key>
+	<string>电源键</string>
+	<key>Press "Home" button to quit.
+Tap to dismiss this notice.</key>
+	<string>按下主屏幕按钮以退出.
+轻按以忽略本提示.</string>
+	<key>Press "Volume +"</key>
+	<string>按下 "音量 +"</string>
+	<key>Press "Volume -"</key>
+	<string>按下 "音量 -"</string>
+	<key>Press &amp; Hold "Volume +"</key>
+	<string>按住 "音量 +"</string>
+	<key>Press &amp; Hold "Volume -"</key>
+	<string>按住 "音量 -"</string>
+	<key>Preview</key>
+	<string>预览</string>
+	<key>Property</key>
+	<string>属性</string>
+	<key>Provider</key>
+	<string>提供者</string>
+	<key>QR Scan</key>
+	<string>二维码扫描</string>
+	<key>QRCode</key>
+	<string>二维码</string>
+	<key>QRCode Scan</key>
+	<string>二维码扫描</string>
+	<key>Quit</key>
+	<string>退出</string>
+	<key>Quit Confirm</key>
+	<string>退出确认</string>
+	<key>Quit Now</key>
+	<string>立即退出</string>
+	<key>Ranking</key>
+	<string>评分</string>
+	<key>Read</key>
+	<string>读</string>
+	<key>Read Only</key>
+	<string>只读模式</string>
+	<key>Reboot Device</key>
+	<string>重启设备</string>
+	<key>Reboot Now</key>
+	<string>立即重启</string>
+	<key>Reboot this device? The connection may be lost after restarting.</key>
+	<string>确定要重启设备吗？重启后可能会失去连接。</string>
+	<key>Recovery</key>
+	<string>恢复</string>
+	<key>Rectangle</key>
+	<string>矩形</string>
+	<key>Recursively</key>
+	<string>递归</string>
+	<key>Redirect Confirm</key>
+	<string>跳转确认</string>
+	<key>Regular Expression</key>
+	<string>正则表达式</string>
+	<key>Regular File</key>
+	<string>常规文件</string>
+	<key>Regular Lua File</key>
+	<string>常规 Lua 文件</string>
+	<key>Regular Text File</key>
+	<string>常规文本文件</string>
+	<key>Remind me later</key>
+	<string>稍后提醒我</string>
+	<key>Remind me tomorrow</key>
+	<string>明天提醒我</string>
+	<key>Remote</key>
+	<string>远程</string>
+	<key>Remote Access</key>
+	<string>远控</string>
+	<key>Remote address has been copied to the pasteboard.</key>
+	<string>远程地址已被复制到剪贴板.</string>
+	<key>Remove after installation</key>
+	<string>安装成功后移除安装包</string>
+	<key>Remove all logs in "%@"?</key>
+	<string>移除 "%@" 中的所有日志?</string>
+	<key>Remove all text in "%@"?</key>
+	<string>移除 "%@" 中的所有文本?</string>
+	<key>Removing process terminated: User interrupt occurred.</key>
+	<string>删除进程终止: 用户结束操作.</string>
+	<key>Rename</key>
+	<string>重命名</string>
+	<key>Repeat</key>
+	<string>循环</string>
+	<key>Repeat Times</key>
+	<string>循环次数</string>
+	<key>Replace</key>
+	<string>替换</string>
+	<key>Replace All</key>
+	<string>全部替换</string>
+	<key>Replace Now</key>
+	<string>立即替换</string>
+	<key>Replace...</key>
+	<string>替换...</string>
+	<key>Reset</key>
+	<string>重置</string>
+	<key>Reset Defaults</key>
+	<string>恢复初始设置</string>
+	<key>Respring</key>
+	<string>注销</string>
+	<key>Respring Device</key>
+	<string>注销设备</string>
+	<key>Respring Now</key>
+	<string>立即注销</string>
+	<key>Restart Daemon</key>
+	<string>重启守护进程</string>
+	<key>Restart Device</key>
+	<string>重启设备</string>
+	<key>Restart Now</key>
+	<string>立即重启</string>
+	<key>Restart Required</key>
+	<string>需要重新启动</string>
+	<key>Restart XXTouch to apply the new interface language.</key>
+	<string>重新启动 X.X.T. 以应用新的界面语言。</string>
+	<key>Restart daemon, please wait...</key>
+	<string>正在重启守护进程, 请稍候...</string>
+	<key>Restarting...</key>
+	<string>正在重新启动...</string>
+	<key>Restore Default Ports</key>
+	<string>恢复默认端口</string>
+	<key>Restore to default.</key>
+	<string>恢复默认值.</string>
+	<key>Retry</key>
+	<string>重试</string>
+	<key>Retry Recovery</key>
+	<string>重试恢复</string>
+	<key>Retrying the previous change.</key>
+	<string>正在恢复上一次更改。</string>
+	<key>Return Key</key>
+	<string>回车键</string>
+	<key>Root</key>
+	<string>根目录</string>
+	<key>Root Directory</key>
+	<string>根目录</string>
+	<key>RuanMao Cloud</key>
+	<string>找脚本</string>
+	<key>Run</key>
+	<string>运行</string>
+	<key>Runtime data needs to be recovered before settings can be changed.</key>
+	<string>运行数据需要先恢复，暂时无法更改设置。</string>
+	<key>Save</key>
+	<string>保存</string>
+	<key>Save to Camera Roll</key>
+	<string>保存到相机胶卷</string>
+	<key>Scan</key>
+	<string>扫描</string>
+	<key>Scan Error</key>
+	<string>扫描错误</string>
+	<key>Scan result has been saved.</key>
+	<string>扫描结果已保存.</string>
+	<key>Script Log</key>
+	<string>脚本日志</string>
+	<key>Script Running</key>
+	<string>脚本运行中</string>
+	<key>Script Signature</key>
+	<string>脚本签名</string>
+	<key>Scripts</key>
+	<string>脚本</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Before installing an older version that does not support device-specific directories, turn this switch off and finish moving the data back.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>迁移后，使用固定目录路径的脚本或工具可能无法访问文件，请相应修改路径。
+
+降级到不支持设备专属目录的旧版本前，请先关闭此开关并完成迁回。
+
+迁移前请停止正在运行的脚本。开始时会关闭 App；若从前台开始，完成后会自动重新打开。</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Wait until the data has been moved back before installing an older version.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>迁移后，使用固定目录路径的脚本或工具可能无法访问文件，请相应修改路径。
+
+请等待迁回完成后再安装旧版本。
+
+迁移前请停止正在运行的脚本。开始时会关闭 App；若从前台开始，完成后会自动重新打开。</string>
+	<key>Search</key>
+	<string>搜索</string>
+	<key>Search "%@"</key>
+	<string>搜索 "%@"</string>
+	<key>Search Application</key>
+	<string>搜索应用程序</string>
+	<key>Search Files</key>
+	<string>搜索文件</string>
+	<key>Search Log</key>
+	<string>搜索日志</string>
+	<key>Search Results (%ld)</key>
+	<string>搜索结果 (%ld)</string>
+	<key>Search RuanMao Cloud</key>
+	<string>搜索软猫云</string>
+	<key>Search Symbol</key>
+	<string>搜索符号</string>
+	<key>Search User Defaults</key>
+	<string>搜索用户偏好设置</string>
+	<key>Search...</key>
+	<string>搜索...</string>
+	<key>Select</key>
+	<string>选择</string>
+	<key>Select Boot Script</key>
+	<string>选择开机启动项</string>
+	<key>Select Photos</key>
+	<string>选择照片</string>
+	<key>Select a color by tapping on image.</key>
+	<string>轻按以选择图片中任意位置的颜色.</string>
+	<key>Select a key event</key>
+	<string>请选择一个按键事件</string>
+	<key>Select a location by dragging 📌</key>
+	<string>拖拽以选择地理位置 📌</string>
+	<key>Select a position by tapping on image.</key>
+	<string>轻按以选择图片中任意位置.</string>
+	<key>Select a rectangle area by dragging its corners.</key>
+	<string>拖拽矩形顶点以选择区域.</string>
+	<key>Select an application.</key>
+	<string>选择一个应用程序.</string>
+	<key>Select an image from album.</key>
+	<string>从相册选择一张图片</string>
+	<key>Select item from the left panel</key>
+	<string>请从左侧面板中选择项目</string>
+	<key>Select several positions by tapping on image.</key>
+	<string>轻按以选择图片中若干位置.</string>
+	<key>Select some applications.</key>
+	<string>选择一些应用程序.</string>
+	<key>Selected</key>
+	<string>已选择</string>
+	<key>Selected Applications (%lu)</key>
+	<string>已选择的应用程序 (%lu)</string>
+	<key>Serial Number</key>
+	<string>序列号</string>
+	<key>Server message: %@.</key>
+	<string>服务端消息: %@.</string>
+	<key>Service Port</key>
+	<string>服务端口</string>
+	<key>Set GID</key>
+	<string>设置 GID</string>
+	<key>Set Permission</key>
+	<string>设置权限</string>
+	<key>Set UID</key>
+	<string>设置 UID</string>
+	<key>Settings</key>
+	<string>设置</string>
+	<key>Settings Saved</key>
+	<string>设置已保存</string>
+	<key>Shift Left</key>
+	<string>减少缩进</string>
+	<key>Shift Right</key>
+	<string>增加缩进</string>
+	<key>Shortcut Config</key>
+	<string>快捷键设置</string>
+	<key>Show Invisible Characters</key>
+	<string>显示控制字符</string>
+	<key>Show/Hide Keyboard</key>
+	<string>显示/隐藏键盘</string>
+	<key>Size</key>
+	<string>尺寸</string>
+	<key>Snippet Error</key>
+	<string>代码片段错误</string>
+	<key>Snippet Viewer</key>
+	<string>代码片段查看器</string>
+	<key>Soft Tabs</key>
+	<string>软缩进</string>
+	<key>Sort</key>
+	<string>排序</string>
+	<key>Sort Field</key>
+	<string>排序字段</string>
+	<key>Sort Order</key>
+	<string>排序顺序</string>
+	<key>Sort by Modification Date Descend</key>
+	<string>按修改日期降序排列</string>
+	<key>Sort by Name Ascend</key>
+	<string>按名称升序排列</string>
+	<key>Source URL</key>
+	<string>源 URL</string>
+	<key>Source URL has been copied to the pasteboard.</key>
+	<string>源 URL 已被复制到剪贴板.</string>
+	<key>Space Key</key>
+	<string>空格键</string>
+	<key>Special</key>
+	<string>特殊</string>
+	<key>Speed</key>
+	<string>速度</string>
+	<key>Speed and Repeat Settings</key>
+	<string>速度与循环设置</string>
+	<key>Spell Checking</key>
+	<string>拼写检查</string>
+	<key>Spotlight Key</key>
+	<string>Spotlight 键</string>
+	<key>Start Migration</key>
+	<string>开始迁移</string>
+	<key>Statistics</key>
+	<string>统计</string>
+	<key>Status</key>
+	<string>状态</string>
+	<key>Sticky</key>
+	<string>粘滞</string>
+	<key>Stop</key>
+	<string>停止</string>
+	<key>Stop Current Script</key>
+	<string>停止当前脚本</string>
+	<key>Stop the running script before migrating directories.</key>
+	<string>请先停止正在运行的脚本，再迁移目录。</string>
+	<key>Style</key>
+	<string>样式</string>
+	<key>Successfully saved to "%@".</key>
+	<string>成功保存到 "%@".</string>
+	<key>Suggested</key>
+	<string>建议</string>
+	<key>Switching directories failed. The previous directory has been restored.</key>
+	<string>切换目录失败，已恢复原目录。</string>
+	<key>Symbolic Link</key>
+	<string>符号链接</string>
+	<key>Symbols</key>
+	<string>符号表</string>
+	<key>Sync Failed</key>
+	<string>同步失败</string>
+	<key>Syntax Definition</key>
+	<string>语法定义</string>
+	<key>Syntax Highlight</key>
+	<string>语法高亮</string>
+	<key>Syntax highlighting is disabled for files larger than %luMB.</key>
+	<string>大于 %luMB 的文件已停用语法高亮。</string>
+	<key>System</key>
+	<string>系统</string>
+	<key>System Applications</key>
+	<string>系统应用程序</string>
+	<key>TCP ports cannot be duplicated.</key>
+	<string>TCP 端口不能重复。</string>
+	<key>TXT</key>
+	<string>TXT</string>
+	<key>Tab Key</key>
+	<string>Tab 键</string>
+	<key>Tabs</key>
+	<string>缩进符</string>
+	<key>Tap "Install" to continue...</key>
+	<string>轻按 "安装" 以继续...</string>
+	<key>Tap "Respring" to continue...</key>
+	<string>轻按 "注销" 以继续...</string>
+	<key>Tap here to add a directory.</key>
+	<string>轻按以添加目录</string>
+	<key>Tap here to add a file.</key>
+	<string>轻按以添加文件.</string>
+	<key>Tap here to setup configuration file in Safari.</key>
+	<string>轻按此处以在 Safari 中安装描述文件.</string>
+	<key>Tap to load more...</key>
+	<string>轻按以加载更多...</string>
+	<key>Target Path</key>
+	<string>目标路径</string>
+	<key>Target Path has been copied to the pasteboard.</key>
+	<string>目标路径已被复制到剪贴板.</string>
+	<key>Temporarily XPP Bundle cleaned: "%@".</key>
+	<string>已清理临时 XPP 脚本包: "%@".</string>
+	<key>Temporarily directory "%@" already exists.</key>
+	<string>临时目录 "%@" 已经存在.</string>
+	<key>Temporarily file "%@" already exists.</key>
+	<string>临时文件 "%@" 已存在.</string>
+	<key>Terms Of Service (XXTouch)</key>
+	<string>X.X.T. 服务协议</string>
+	<key>Test</key>
+	<string>测试</string>
+	<key>Text</key>
+	<string>文本</string>
+	<key>Text Content</key>
+	<string>文本内容</string>
+	<key>Text Editor</key>
+	<string>文本编辑器</string>
+	<key>Text Viewer</key>
+	<string>文本查看器</string>
+	<key>The alias "%@" can't be opened because the original item can't be found.</key>
+	<string>替身 "%@" 无法打开, 因为找不到其原身.</string>
+	<key>The content of log file "%@" is empty.</key>
+	<string>日志文件 "%@" 的内容为空.</string>
+	<key>The content of text file "%@" is empty.</key>
+	<string>文本文件 "%@" 的内容为空.</string>
+	<key>The current file could not be saved. Migration was not started.</key>
+	<string>当前文件无法保存，迁移尚未开始。</string>
+	<key>The daemon has been restarted.</key>
+	<string>守护进程重启完成.</string>
+	<key>The directory change failed.</key>
+	<string>目录更改失败。</string>
+	<key>The directory operation has finished. Close and reopen the app to continue.</key>
+	<string>目录操作已结束，请关闭并重新打开 App 后继续。</string>
+	<key>The information below is provided by the third party script author.</key>
+	<string>以下信息由第三方脚本作者提供.</string>
+	<key>The information on this page is provided by RuanMao Cloud.</key>
+	<string>此页面信息由软猫云提供.</string>
+	<key>The language preference was saved. Close XXTouch and open it again to apply the change.</key>
+	<string>语言设置已保存。请关闭并重新打开 X.X.T. 以应用更改。</string>
+	<key>The member type of "%@" should be "%@".</key>
+	<string>"%@" 的成员类型应该为 "%@".</string>
+	<key>The new ports are active.</key>
+	<string>新端口已生效。</string>
+	<key>The previous change needs recovery before the runtime service can start.</key>
+	<string>上一次更改需要恢复后才能启动运行服务。</string>
+	<key>The previous directory change must be recovered before settings can be changed.</key>
+	<string>上一次目录更改需要先恢复，暂时无法修改设置。</string>
+	<key>The runtime service did not respond in time.</key>
+	<string>运行服务响应超时，请稍后重试。</string>
+	<key>The runtime service does not support this operation yet.</key>
+	<string>当前运行服务暂不支持此操作。</string>
+	<key>The server "%@" is using a self-signed or untrusted certificate.
+
+This connection may not be secure. Are you sure you want to continue?</key>
+	<string>服务器 "%@" 使用的是自签名或不受信任的证书.
+
+此连接可能不安全. 你确定要继续吗?</string>
+	<key>The service port must be between 10000 and 65535. Discovery, file transfer and log ports also accept 0 to disable the service.</key>
+	<string>服务端口必须在 10000 到 65535 之间。发现、文件传输和日志端口也可填 0 关闭服务。</string>
+	<key>The size of "%@" and "%@" does not match.</key>
+	<string>"%@" 与 "%@" 的尺寸不匹配.</string>
+	<key>Theme</key>
+	<string>主题</string>
+	<key>This XPP Bundle does not support the resolution of this device.
+You can find the supported resolutions in extended item properties.</key>
+	<string>该脚本包不支持当前设备的分辨率.
+你可以在项目扩展属性中检查支持的分辨率.</string>
+	<key>This feature is not supported.</key>
+	<string>该功能暂不支持当前系统.</string>
+	<key>This feature requires iOS 8.0 or later.</key>
+	<string>该功能需要 iOS 8.0 以上版本.</string>
+	<key>This feature requires iOS 9.0 or later.</key>
+	<string>该功能需要 iOS 9.0 以上版本.</string>
+	<key>This operation will kill SpringBoard and all user applications.</key>
+	<string>该操作将注销设备并强行关闭所有应用程序.</string>
+	<key>This operation will kill all applications and reset icon caches, which may cause icons to disappear.</key>
+	<string>该操作将强行关闭所有应用程序并重置图标缓存, 这可能造成图标丢失.</string>
+	<key>This operation will kill all user applications, and remove all the documents and caches of them.
+Please enter "CLEAR" to continue.</key>
+	<string>该操作将强行关闭所有应用程序, 并且移除这些应用的所有文档及数据.
+请输入 "CLEAR" 以继续清理.</string>
+	<key>This operation will reset system location caches.</key>
+	<string>该操作将重置系统地理位置缓存.</string>
+	<key>This operation will restart daemon, and wait until it launched.</key>
+	<string>该操作将重启守护进程, 并等待直至操作完成.</string>
+	<key>This operation will shut down the device and launch it again.</key>
+	<string>该操作将使设备关闭, 并重新启动它.</string>
+	<key>This page is provided by the script producer.</key>
+	<string>该页所示内容由脚本开发商提供.</string>
+	<key>Thread terminated.</key>
+	<string>线程终止</string>
+	<key>Title</key>
+	<string>标题</string>
+	<key>Torch is not available.</key>
+	<string>闪光灯不可用.</string>
+	<key>Trash</key>
+	<string>删除</string>
+	<key>Troubleshooting</key>
+	<string>疑难解答</string>
+	<key>Try Again</key>
+	<string>重试</string>
+	<key>Try it!</key>
+	<string>试试看</string>
+	<key>Turn on the switch: 
+- Access the Web/WebDAV Server. 
+- Upload file(s) to device via Wi-Fi.</key>
+	<string>启用远程访问以: 
+- 访问 Web/WebDAV 服务. 
+- 通过无线局域网向设备上传文件.</string>
+	<key>Turn to "Settings &gt; Privacy &gt; Camera" and enable %@ to use your camera.</key>
+	<string>请前往 "设置 &gt; 隐私 &gt; 相机", 并允许 %@ 使用您的相机.</string>
+	<key>Type</key>
+	<string>类型</string>
+	<key>Unable to Close</key>
+	<string>无法关闭</string>
+	<key>Unable to Restart</key>
+	<string>无法重新启动</string>
+	<key>Unable to connect to the runtime service.</key>
+	<string>无法连接运行服务。</string>
+	<key>Unable to find available ports.</key>
+	<string>无法找到可用端口。</string>
+	<key>Unable to save settings.</key>
+	<string>无法保存设置。</string>
+	<key>Unarchive</key>
+	<string>解归档</string>
+	<key>Unarchive "%@" to current directory?</key>
+	<string>解压 "%@" 到当前目录?</string>
+	<key>Unarchive Confirm</key>
+	<string>解归档确认</string>
+	<key>Unarchiver</key>
+	<string>解压器</string>
+	<key>Unarchiving "%@" to "%@"</key>
+	<string>解压 "%@" 到 "%@"</string>
+	<key>Unarchiving process terminated: User interrupt occurred.</key>
+	<string>解归档进程终止: 用户结束操作.</string>
+	<key>Undefined</key>
+	<string>未定义</string>
+	<key>Unicode (UTF-8)</key>
+	<string>Unicode (UTF-8)</string>
+	<key>Unique ID</key>
+	<string>唯一标识符 (UDID)</string>
+	<key>Unix (LF)</key>
+	<string>Unix (LF)</string>
+	<key>Unknown</key>
+	<string>未知</string>
+	<key>Unknown server response (%@).</key>
+	<string>未知的服务端响应 (%@).</string>
+	<key>Unknown server response type (%@).</key>
+	<string>未知的服务端响应类型 (%@).</string>
+	<key>Unlimited</key>
+	<string>无限制</string>
+	<key>Unselected Applications (%lu)</key>
+	<string>未选择的应用程序 (%lu)</string>
+	<key>Unsupported Pasteboard URL: "%@".</key>
+	<string>不支持的剪贴板链接: "%@".</string>
+	<key>Unsupported package format.
+Supported formats are: deb, ipa.</key>
+	<string>不支持的安装包格式.
+支持的格式有: deb, ipa.</string>
+	<key>Untitled</key>
+	<string>未命名</string>
+	<key>Untrusted Certificate</key>
+	<string>不受信任的证书</string>
+	<key>Use Device-specific Directory</key>
+	<string>使用设备专属目录</string>
+	<key>Use this viewer to open all documents like this one.</key>
+	<string>使用该查看器查看所有此类型文档.</string>
+	<key>User Applications</key>
+	<string>用户应用程序</string>
+	<key>User Defaults</key>
+	<string>用户偏好设置</string>
+	<key>Value</key>
+	<string>值</string>
+	<key>Version</key>
+	<string>版本</string>
+	<key>View History</key>
+	<string>历史记录</string>
+	<key>Volume +</key>
+	<string>音量 +</string>
+	<key>Volume -</key>
+	<string>音量 -</string>
+	<key>Warning</key>
+	<string>警告</string>
+	<key>Warning: Bootscript could leave system at a unpredictable state. You can hold "Volume +" before booting to stop vulnerable script from being launched.</key>
+	<string>警告: 开机启动项会使系统处于不可预料的状态, 你可以在开机前按住 "音量 +" 以防止有害脚本加载.</string>
+	<key>Web Browser</key>
+	<string>Web 浏览器</string>
+	<key>Where</key>
+	<string>位置</string>
+	<key>Width</key>
+	<string>宽度</string>
+	<key>Will open url: 
+"%@", continue?</key>
+	<string>即将打开 URL: 
+"%@", 继续?</string>
+	<key>Windows (CRLF)</key>
+	<string>Windows (CRLF)</string>
+	<key>Word Column</key>
+	<string>行宽度</string>
+	<key>Word Count</key>
+	<string>单词数</string>
+	<key>Word Wrap</key>
+	<string>折行</string>
+	<key>Workspace</key>
+	<string>工作区</string>
+	<key>Write</key>
+	<string>写</string>
+	<key>XUI Error</key>
+	<string>XUI 错误</string>
+	<key>XXTouch could not restart automatically. Please open it manually.</key>
+	<string>X.X.T. 无法自动重新启动，请手动打开。</string>
+	<key>Yes</key>
+	<string>是</string>
+	<key>You cannot share directory.</key>
+	<string>不允许分享目录.</string>
+	<key>You have unsaved changes.</key>
+	<string>有未保存的更改</string>
+	<key>You should respring your device to continue using this application.</key>
+	<string>注销此设备以继续使用该应用程序.</string>
+	<key>You will be redirected to "Safari" and "Preferences".
+Follow the instruction to finish configuration.</key>
+	<string>即将跳转到 "Safari" 和 "设置" 应用.
+它们将指导你完成配置.</string>
+	<key>You will be redirected to the ordering page.
+Follow that page to finish your order.</key>
+	<string>即将跳转到外部支付页面.
+该页面将指导你完成购买.</string>
+	<key>You will be redirected to the page hosted by RuanMao Cloud.
+Follow that page to finish your order.</key>
+	<string>即将跳转到由软猫云提供的页面.
+该页面将指导你完成购买.</string>
+	<key>Your version v%@ is up-to-date with remote.</key>
+	<string>此应用程序版本 v%@ 是最新的.</string>
+	<key>[%@]
+Path "%@" (treated as "NSArray") is empty.</key>
+	<string>[%@]
+路径 "%@" (作为 "NSArray") 为空.</string>
+	<key>[%@]
+Path "%@" is missing.</key>
+	<string>[%@]
+路径 "%@" 缺失.</string>
+	<key>[%@]
+Path "%@" should be "%@".</key>
+	<string>[%@]
+路径 "%@" 应该为 "%@".</string>
+	<key>[%@]
+Path "items[%lu]", %@</key>
+	<string>[%@]
+路径 "items[%lu]", %@</string>
+	<key>[%@]
+The key of path "%@" is undefined.</key>
+	<string>[%@]
+路径的键 "%@" 未定义.</string>
+	<key>[%@]
+The selector "%@" is unknown.</key>
+	<string>[%@]
+选择器 "%@" 是无效的.</string>
+	<key>[%@]
+The value of path "%@" ("%@") is invalid.</key>
+	<string>[%@]
+路径的值 "%@" ("%@") 无效.</string>
+	<key>[ERROR] %@</key>
+	<string>[错误] %@</string>
+	<key>[FAILED] %@</key>
+	<string>[失败] %@</string>
+	<key>iOS Version</key>
+	<string>iOS 版本</string>
+	<key>key "%@" ("%@") is invalid.</key>
+	<string>键 "%@" 的值 ("%@") 是无效的.</string>
+	<key>key "%@", should be "%@".</key>
+	<string>键 "%@", 应该为 "%@".</string>
+	<key>local play_speed = %@  -- Speed</key>
+	<string>local play_speed = %@  -- 速度 (Speed)</string>
+	<key>local play_times = %@  -- Repeat Times</key>
+	<string>local play_times = %@  -- 循环次数 (Repeat Times)</string>
+	<key>of</key>
+	<string>/</string>
+	<key>photo</key>
+	<string>张照片</string>
+	<key>photos</key>
+	<string>张照片</string>
+	<key>pt</key>
+	<string>pt</string>
+	<key>the value "%@" of key "%@" is invalid.</key>
+	<string>值 "%@" 键 "%@" 是无效的.</string>
+	<key>v1.0</key>
+	<string>v1.0</string>
+</dict>
+</plist>

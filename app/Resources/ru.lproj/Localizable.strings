@@ -1,0 +1,1638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>
+
+Test finished.
+</key>
+	<string>
+
+Отладка завершена.
+</string>
+	<key>
+Ready.
+</key>
+	<string>
+Готово.
+</string>
+	<key>
+Syntax check passed, testing...
+
+</key>
+	<string>
+Проверка синтаксиса пройдена, ведётся отладка...
+
+</string>
+	<key>
+Testing %@...
+</key>
+	<string>
+Отладка %@ в процессе...
+</string>
+	<key>"%@"</key>
+	<string>"%@"</string>
+	<key>"Home Entries" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>"Главный каталог" отключен, его можно включить в разделе "Дополнительно &gt; Настройки пользователя".</string>
+	<key>"RSS Feed" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>"RSS-подписка" отключена, её можно включить в разделе "Дополнительно &gt; Настройки пользователя".</string>
+	<key>%@
+
+Created at: %@
+Modified at: %@</key>
+	<string>%@
+
+Создано %@
+Изменено %@</string>
+	<key>%@
+%@</key>
+	<string>%@
+%@</string>
+	<key>%@
+%@: %@</key>
+	<string>%@
+%@: %@</string>
+	<key>%@
+(%@ on disk)</key>
+	<string>%@
+(%@ on disk)</string>
+	<key>%@ stored.</key>
+	<string>%@ сохранён.</string>
+	<key>%@, %@ free</key>
+	<string>%@, %@ доступны</string>
+	<key>%d Day </key>
+	<string>%d дней </string>
+	<key>%d Days </key>
+	<string>%d дней </string>
+	<key>%d Hour </key>
+	<string>%d часов </string>
+	<key>%d Hours </key>
+	<string>%d часов </string>
+	<key>%d items</key>
+	<string>%d элементов</string>
+	<key>%lu Application(s) selected.</key>
+	<string>%lu приложение выбрано.</string>
+	<key>%lu Selected</key>
+	<string>%lu выбрано</string>
+	<key>%lu items</key>
+	<string>%lu элементов</string>
+	<key>%lu tables</key>
+	<string>%lu таблица данных</string>
+	<key>%lu/%lu</key>
+	<string>%lu/%lu</string>
+	<key>(0)</key>
+	<string>(0)</string>
+	<key>(0/%d)</key>
+	<string>(0/%d)</string>
+	<key>(Un)Comment</key>
+	<string>Переключить комментарии</string>
+	<key>...</key>
+	<string>...</string>
+	<key>/private/var/mobile</key>
+	<string>/private/var/mobile</string>
+	<key>0/0</key>
+	<string>0/0</string>
+	<key>1 item</key>
+	<string>1 элемент</string>
+	<key>3+2 touches to enter/exit fullscreen.</key>
+	<string>Двойной клик трёмя пальцами — вход/выход в режим полноэкранного отображения.</string>
+	<key>A directory with nothing inside.</key>
+	<string>Пустой каталог.</string>
+	<key>A regular lua file from template. (text/lua)</key>
+	<string>Создать обычный файл Lua по шаблону. (text/lua)</string>
+	<key>A soft reboot is used by default.</key>
+	<string>По умолчанию используется мягкая перезагрузка.</string>
+	<key>About</key>
+	<string>Об информации</string>
+	<key>Access Denied</key>
+	<string>Доступ отклонён</string>
+	<key>Access Restricted</key>
+	<string>Доступ ограничен</string>
+	<key>Access denied.</key>
+	<string>Доступ отклонён</string>
+	<key>Accessory Keyboard</key>
+	<string>Вспомогательная клавиатура</string>
+	<key>Actions</key>
+	<string>Операция</string>
+	<key>Agree</key>
+	<string>Согласиться</string>
+	<key>Album</key>
+	<string>Альбом фотографий</string>
+	<key>Aliyun gateway error: %@</key>
+	<string>Ошибка шлюза Alibaba Cloud: %@</string>
+	<key>All user defaults will be removed, but your file will not be deleted.
+This operation cannot be revoked.</key>
+	<string>Все настройки приложения будут сброшены, но документация и данные пользователя не будут удалены.
+Отменить эту операцию невозможно.</string>
+	<key>Allowed file extensions: %@.</key>
+	<string>Разрешённые расширения файлов: %@.</string>
+	<key>An empty regular file.</key>
+	<string>Обычный пустой файл.</string>
+	<key>An empty regular text file. (text/plain)</key>
+	<string>Пустой обычный текстовый файл. (text/plain)</string>
+	<key>Application</key>
+	<string>Приложение</string>
+	<key>Application List</key>
+	<string>Список приложений</string>
+	<key>Applications</key>
+	<string>Приложение</string>
+	<key>Apply Recursively</key>
+	<string>Применение рекурсии</string>
+	<key>Applying changes. This may take a while.</key>
+	<string>Применяются изменения. Это может занять некоторое время.</string>
+	<key>Archive</key>
+	<string>Архивировать</string>
+	<key>Archive %@ to "%@"</key>
+	<string>Архивировать %@ в "%@"</string>
+	<key>Archive %@?</key>
+	<string>Архивировать %@?</string>
+	<key>Archive Confirm</key>
+	<string>Подтверждение архивирования</string>
+	<key>Archiving process terminated: User interrupt occurred.</key>
+	<string>Процесс архивирования завершён: пользователь прервал операцию.</string>
+	<key>Ask you for a choice.</key>
+	<string>Запрос выбора пользователя</string>
+	<key>Author</key>
+	<string>Автор</string>
+	<key>Author: %@</key>
+	<string>Автор: %@</string>
+	<key>Auto Capitalization</key>
+	<string>Автоматическое преобразование в верхний регистр</string>
+	<key>Auto Correction</key>
+	<string>Автоматическая коррекция</string>
+	<key>Auto Fullscreen</key>
+	<string>Автоматический полноэкранный режим</string>
+	<key>Auto Indent</key>
+	<string>Автоматический отступ</string>
+	<key>Auto Insert Brackets</key>
+	<string>Автоматическое сопоставление скобок</string>
+	<key>Auto Word Wrap</key>
+	<string>Автоматическое перенос на новую строку</string>
+	<key>Background services could not be stopped. Try again shortly.</key>
+	<string>Не удалось остановить фоновые службы. Повторите попытку немного позже.</string>
+	<key>Backspace Key</key>
+	<string>Клавиша Backspace</string>
+	<key>Basic</key>
+	<string>Основные настройки</string>
+	<key>Boot Script</key>
+	<string>Пункт запуска при старте</string>
+	<key>Boot script path has been copied to the pasteboard.</key>
+	<string>Путь пункта запуска скопирован в буфер обмена.</string>
+	<key>Bright +</key>
+	<string>Яркость +</string>
+	<key>Bright -</key>
+	<string>Яркость –</string>
+	<key>Builtin Lua</key>
+	<string>Встроенный Lua</string>
+	<key>Bundle ID</key>
+	<string>Идентификатор пакета</string>
+	<key>Bundle Path</key>
+	<string>Путь к пакету</string>
+	<key>Buy</key>
+	<string>Покупка</string>
+	<key>Calculating...
+</key>
+	<string>Вычисления в процессе...
+</string>
+	<key>Cancel</key>
+	<string>Отмена</string>
+	<key>Cannot check update: %@</key>
+	<string>Невозможно проверить обновления: %@</string>
+	<key>Cannot clean temporarily XPP Bundle: "%@", reason: %@.</key>
+	<string>Невозможно удалить временный пакет скриптов XPP: "%@", причина ошибки: %@.</string>
+	<key>Cannot connect to video device.</key>
+	<string>Невозможно подключиться к видеоустройству.</string>
+	<key>Cannot create archive file "%@".</key>
+	<string>Невозможно создать архивный файл "%@".</string>
+	<key>Cannot create destination directory "%@".</key>
+	<string>Невозможно создать целевую папку "%@".</string>
+	<key>Cannot create file "%@".</key>
+	<string>Невозможно создать файл "%@".</string>
+	<key>Cannot create file "%@": %@.</key>
+	<string>Невозможно создать файл "%@": %@.</string>
+	<key>Cannot create temporarily directory "%@".</key>
+	<string>Невозможно создать временную папку "%@".</string>
+	<key>Cannot create temporarily file "%@".
+%@</key>
+	<string>Невозможно создать временный файл "%@".
+%@</string>
+	<key>Cannot decompress data.</key>
+	<string>Невозможно распаковать данные.</string>
+	<key>Cannot decompress raw data.</key>
+	<string>Невозможно распаковать исходные данные.</string>
+	<key>Cannot download from url "%@".
+%@</key>
+	<string>Невозможно загрузить из URL "%@".
+%@</string>
+	<key>Cannot encrypt: %@</key>
+	<string>Невозможно зашифровать: %@</string>
+	<key>Cannot extract package, which may be a corrupted archive.</key>
+	<string>Невозможно распаковать пакет установки, возможно, он повреждён.</string>
+	<key>Cannot find QR Code in the image.</key>
+	<string>Код QR не найден на изображении.</string>
+	<key>Cannot find control file "%@".</key>
+	<string>Не найден файл с информацией контроля "%@".</string>
+	<key>Cannot find log file "%@".</key>
+	<string>Не найден файл журнала "%@".</string>
+	<key>Cannot find top-level XPP from "%@".</key>
+	<string>Невозможно загрузить верхнюю XPP-папку: "%@".</string>
+	<key>Cannot generate code snippet because template table field "output" is undefined or empty.</key>
+	<string>Невозможно сгенерировать фрагмент кода, так как поле шаблона "output" не определено или пусто.</string>
+	<key>Cannot generate code snippet: unknown error.</key>
+	<string>Невозможно сгенерировать фрагмент кода: неизвестная ошибка, файл, вероятно, не является допустимым шаблоном фрагмента кода.</string>
+	<key>Cannot launch inspector process.</key>
+	<string>Невозможно запустить процесс внедрения прав.</string>
+	<key>Cannot launch installer process.</key>
+	<string>Невозможно запустить процесс установки.</string>
+	<key>Cannot launch script: %@</key>
+	<string>Невозможно запустить скрипт: %@</string>
+	<key>Cannot load image from cache: %@</key>
+	<string>Невозможно загрузить изображение из кэша: %@</string>
+	<key>Cannot load movie "%@": %@</key>
+	<string>Невозможно загрузить видео "%@": %@</string>
+	<key>Cannot move temporarily file "%@" to "%@".
+%@</key>
+	<string>Невозможно переместить временный файл "%@" в "%@".
+%@</string>
+	<key>Cannot open "%@".</key>
+	<string>Невозможно открыть "%@".</string>
+	<key>Cannot open archive file "%@".</key>
+	<string>Невозможно открыть архивный файл "%@".</string>
+	<key>Cannot open control file "%@".</key>
+	<string>Невозможно открыть файл информации control "%@".</string>
+	<key>Cannot open file "%@" for writing.</key>
+	<string>Невозможно открыть файл для записи "%@".</string>
+	<key>Cannot open log file "%@".</key>
+	<string>Невозможно открыть файл логов "%@".</string>
+	<key>Cannot open url "%@".</key>
+	<string>Невозможно открыть URL "%@".</string>
+	<key>Cannot open: "%@"</key>
+	<string>Невозможно открыть: "%@"</string>
+	<key>Cannot overwrite file "%@".
+%@</key>
+	<string>Невозможно перезаписать файл "%@".
+%@</string>
+	<key>Cannot parse and override specific script: "%@".</key>
+	<string>Невозможно обработать и перезаписать указанный файл скрипта: "%@".</string>
+	<key>Cannot parse log with UTF-8 encoding: "%@".</key>
+	<string>Невозможно распарсить лог в кодировке UTF-8: "%@".</string>
+	<key>Cannot parse text with UTF-8 encoding: "%@".</key>
+	<string>Невозможно распарсить текст в кодировке UTF-8: "%@".</string>
+	<key>Cannot perform operation "%@" on Pasteboard URL "%@".</key>
+	<string>Невозможно выполнить операцию "%@": ссылка из буфера обмена "%@".</string>
+	<key>Cannot process archive file "%@" (0x%02x).</key>
+	<string>Невозможно обработать архивный файл "%@" (0x%02x).</string>
+	<key>Cannot read "%@" (error: %@).</key>
+	<string>Невозможно прочитать "%@" (ошибка: %@).</string>
+	<key>Cannot read "%@" from inspector process.</key>
+	<string>Невозможно прочитать "%@" из процесса внедрения прав.</string>
+	<key>Cannot read archive file "%@".</key>
+	<string>Невозможно прочитать архивный файл "%@".</string>
+	<key>Cannot read archive file "%@": Password protected archive is not supported.</key>
+	<string>Невозможно прочитать архивный файл "%@": архивы с защитой паролем не поддерживаются.</string>
+	<key>Cannot read image data, invalid image?</key>
+	<string>Невозможно прочитать изображение, проверьте его корректность.</string>
+	<key>Cannot read or parse specific script: "%@".</key>
+	<string>Невозможно прочитать или обработать указанный файл скрипта: "%@".</string>
+	<key>Cannot read template "%@".</key>
+	<string>Невозможно прочитать шаблон "%@".</string>
+	<key>Cannot recognize the format of archive file "%@".</key>
+	<string>Невозможно распознать формат архивного файла "%@".</string>
+	<key>Cannot resolve selected group.</key>
+	<string>Невозможно обработать выбранные группы пользователей.</string>
+	<key>Cannot resolve selected owner.</key>
+	<string>Невозможно обработать выбранных владельцев.</string>
+	<key>Cannot restart daemon: %@</key>
+	<string>Невозможно перезапустить демон: %@</string>
+	<key>Cannot save changes: %@</key>
+	<string>Невозможно сохранить изменения: %@</string>
+	<key>Cannot save the interface language.</key>
+	<string>Невозможно сохранить язык интерфейса.</string>
+	<key>Cannot select more points.</key>
+	<string>Невозможно выбрать дополнительные элементы.</string>
+	<key>Cannot select script: %@</key>
+	<string>Невозможно выбрать скрипт: %@</string>
+	<key>Cannot stop script: %@</key>
+	<string>Невозможно остановить скрипт: %@</string>
+	<key>Cannot sync with daemon: %@</key>
+	<string>Невозможно синхронизировать с фоновым процессом: %@</string>
+	<key>Canvas locked, it cannot be moved or zoomed.</key>
+	<string>Холст заблокирован; нельзя перемещать или масштабировать.</string>
+	<key>Canvas reset.</key>
+	<string>Холст сброшен.</string>
+	<key>Canvas unlocked.</key>
+	<string>Холст разблокирован.</string>
+	<key>Case Sensitive</key>
+	<string>Различие регистров</string>
+	<key>Centralized gestures and button management for iOS.</key>
+	<string>Централизованный плагин управления жестами и действиями кнопок iOS.</string>
+	<key>Character Count</key>
+	<string>Количество символов</string>
+	<key>Check Update</key>
+	<string>Проверить обновления</string>
+	<key>Choose an package operation for "%@".</key>
+	<string>Пожалуйста, выберите операцию установки для «%@».</string>
+	<key>Clean All</key>
+	<string>Очистить всё на устройстве</string>
+	<key>Clean Application Data</key>
+	<string>Очистка данных приложения</string>
+	<key>Clean GPS Caches</key>
+	<string>Очистка кэша GPS</string>
+	<key>Clean Now</key>
+	<string>Очистить немедленно</string>
+	<key>Clean UI Caches</key>
+	<string>Очистка кэша интерфейса</string>
+	<key>Clean all the data of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>Очистить все данные приложения "%@"?
+Отменить эту операцию невозможно.</string>
+	<key>Clean failed: %@</key>
+	<string>Очистка не удалась: %@</string>
+	<key>Clean succeed: %@</key>
+	<string>Очистка успешна: %@</string>
+	<key>Clean the GPS caches of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>Очистить всю кэш‑информацию о местоположении приложения "%@"?
+Отменить эту операцию невозможно.</string>
+	<key>Clear</key>
+	<string>Очистить всё</string>
+	<key>Clear Confirm</key>
+	<string>Подтвердить удаление</string>
+	<key>Clear Now</key>
+	<string>Удалить немедленно</string>
+	<key>Clear Pasteboard</key>
+	<string>Очистить буфер обмена</string>
+	<key>Clear all history?
+This operation cannot be revoked.</key>
+	<string>Очистить всю историю? 
+Отменить эту операцию невозможно.</string>
+	<key>Close</key>
+	<string>Закрыть</string>
+	<key>Close Remote Access</key>
+	<string>Закрыть удалённый доступ</string>
+	<key>Close the app from the app switcher and open it again to continue.</key>
+	<string>Закройте приложение в переключателе приложений и откройте его снова, чтобы продолжить.</string>
+	<key>Code Snippets</key>
+	<string>Фрагмент кода</string>
+	<key>Code Viewer</key>
+	<string>Просмотр кода</string>
+	<key>Color</key>
+	<string>Цвет</string>
+	<key>Command exit with code: %@</key>
+	<string>Завершение выполнения команды: %@</string>
+	<key>Complie and encrypt "%@"?
+Encrypted script will be saved to current directory.</key>
+	<string>Компилировать и шифровать "%@"?
+Шаблон шифрования будет сохранён в текущей папке.</string>
+	<key>Configure</key>
+	<string>Настройки</string>
+	<key>Configure this XPP Bundle requires XXT version greater than or equal to %@, not %@.
+You can upgrade to the latest release in "More" &gt; "About" &gt; "Check Update".</key>
+	<string>Для настройки этого пакета скриптов требуется версия XXT не ниже %@; текущая версия %@ не поддерживается.
+Вы можете попробовать обновиться до последней версии в разделе "Дополнительно" &gt; "Об информации" &gt; "Проверить обновления".</string>
+	<key>Configure this XPP Bundle requires iOS version between (%@, %@), not %@.
+You can find the required iOS version in extended item properties.</key>
+	<string>Для настройки этого пакета скриптов требуется версия iOS (%@, %@); текущая версия %@ не поддерживается.
+В свойствах расширения проекта можно узнать требуемую версию iOS.</string>
+	<key>Confirm</key>
+	<string>Подтвердить</string>
+	<key>Confirm Again</key>
+	<string>Подтвердить снова</string>
+	<key>Connect to Wi-fi network.</key>
+	<string>Пожалуйста, подключитесь к беспроводной сети.</string>
+	<key>Connect to the update server...</key>
+	<string>Подключение к серверу обновлений...</string>
+	<key>Connecting...</key>
+	<string>Подключение в процессе...</string>
+	<key>Console</key>
+	<string>Терминал</string>
+	<key>Contact</key>
+	<string>Контакты</string>
+	<key>Container Path</key>
+	<string>Путь контейнера</string>
+	<key>Contents</key>
+	<string>Содержимое</string>
+	<key>Continue</key>
+	<string>Продолжить</string>
+	<key>Continue Anyway</key>
+	<string>Продолжить</string>
+	<key>Continue as Archive</key>
+	<string>Продолжить в режиме архива</string>
+	<key>Continue in Safari</key>
+	<string>Продолжить в Safari</string>
+	<key>Copied to the pasteboard.</key>
+	<string>Копировано в буфер обмена.</string>
+	<key>Copy</key>
+	<string>Копировать</string>
+	<key>Copy %@</key>
+	<string>Копировать %@</string>
+	<key>Copy Path</key>
+	<string>Копировать путь</string>
+	<key>Copyright</key>
+	<string>Авторские права</string>
+	<key>Could not connect to the daemon.</key>
+	<string>Невозможно подключиться к демону.</string>
+	<key>Could not connect to the daemon: %@</key>
+	<string>Невозможно подключиться к демону: %@</string>
+	<key>Counting</key>
+	<string>Подсчёт</string>
+	<key>Create Failed</key>
+	<string>Ошибка создания</string>
+	<key>Create Item</key>
+	<string>Создать проект</string>
+	<key>Create Link at "%@"</key>
+	<string>Создать ссылку на "%@"</string>
+	<key>Create Package</key>
+	<string>Создать пакет установки</string>
+	<key>Create Snippet</key>
+	<string>Создать фрагмент кода</string>
+	<key>Created At</key>
+	<string>Создано</string>
+	<key>Created at %@.</key>
+	<string>Создано %@.</string>
+	<key>Creation Failed</key>
+	<string>Ошибка создания</string>
+	<key>Current</key>
+	<string>Текущее</string>
+	<key>Current Configuration File</key>
+	<string>Текущий файл конфигурации</string>
+	<key>Current Document Directory</key>
+	<string>Текущий каталог документов</string>
+	<key>Current Script</key>
+	<string>Текущий скрипт</string>
+	<key>Current path has been copied to the pasteboard.</key>
+	<string>Текущий путь скопирован в буфер обмена.</string>
+	<key>DIR</key>
+	<string>DIR</string>
+	<key>Daemon</key>
+	<string>daemon</string>
+	<key>Daemon Restarted</key>
+	<string>Фоновый процесс перезапущен</string>
+	<key>Daemon Running</key>
+	<string>daemon запущен</string>
+	<key>Daemon Unreachable</key>
+	<string>daemon недоступен</string>
+	<key>Database Viewer</key>
+	<string>Просмотрщик баз данных</string>
+	<key>Debugger</key>
+	<string>Отладчик</string>
+	<key>Decompressing terminated unexpectedly.</key>
+	<string>Прерывание распаковки из‑за ошибки</string>
+	<key>Delete</key>
+	<string>Удалить</string>
+	<key>Delete "%@"?
+This operation cannot be revoked.</key>
+	<string>Удалить "%@"?
+Отменить эту операцию невозможно.</string>
+	<key>Delete %@?
+This operation cannot be revoked.</key>
+	<string>Удалить %@?
+Эту операцию нельзя отменить.</string>
+	<key>Delete Confirm</key>
+	<string>Подтверждение удаления</string>
+	<key>Deleting "%@"</key>
+	<string>Удалить "%@"</string>
+	<key>Deleting %@</key>
+	<string>Удалить %@</string>
+	<key>Description</key>
+	<string>Описание</string>
+	<key>Detail</key>
+	<string>Подробности</string>
+	<key>Device</key>
+	<string>Устройство</string>
+	<key>Device Info</key>
+	<string>Сведения об устройстве</string>
+	<key>Device Model</key>
+	<string>Модель</string>
+	<key>Device Name</key>
+	<string>Имя устройства</string>
+	<key>Device Type</key>
+	<string>Тип устройства</string>
+	<key>Device-specific Directory</key>
+	<string>Отдельный каталог устройства</string>
+	<key>Directories and Ports</key>
+	<string>Каталоги и порты</string>
+	<key>Directories are being migrated. Please wait.</key>
+	<string>Выполняется перенос каталогов. Подождите.</string>
+	<key>Directories are being migrated. Try again after migration finishes.</key>
+	<string>Выполняется перенос каталогов. Повторите попытку после его завершения.</string>
+	<key>Directory</key>
+	<string>Каталог</string>
+	<key>Disable this feature to ignore all shortcut events that can launch or stop selected script.</key>
+	<string>Отключение этих функций приведёт к игнорированию всех встроенных клавиш и событий запуска/остановки скриптов Activator.</string>
+	<key>Discard all changes and reset the canvas?</key>
+	<string>Отменить все изменения и сбросить холст?</string>
+	<key>Discovery Port</key>
+	<string>Порт обнаружения</string>
+	<key>Dismiss</key>
+	<string>Игнорировать</string>
+	<key>Do you want to quit XXTouch? 
+If you do not agree to our "Terms Of Service", you cannot continue using our application.</key>
+	<string>Вы действительно хотите выйти из XXTouch? 
+Если вы не согласны с нашими условиями использования, вы не сможете продолжать использовать наше приложение.</string>
+	<key>Documents</key>
+	<string>Документ</string>
+	<key>Done</key>
+	<string>Готово</string>
+	<key>Download</key>
+	<string>Скачать</string>
+	<key>Download "%@" from "%@".</key>
+	<string>Скачать "%@" из "%@".</string>
+	<key>Download Failed</key>
+	<string>Скачивание не удалось</string>
+	<key>Download Finished</key>
+	<string>Скачивание завершено</string>
+	<key>Download Times</key>
+	<string>Количество скачиваний</string>
+	<key>Download Times: %lu</key>
+	<string>Количество скачиваний: %lu</string>
+	<key>Download cancelled: Certificate not trusted.</key>
+	<string>Скачивание отменено: сертификат недостоверен.</string>
+	<key>Download terminated, unsupported server response: %@ (%ld).</key>
+	<string>Скачивание прервано: ответ сервера недопустим: %@ (%ld).</string>
+	<key>Download terminated: User interrupt occurred.</key>
+	<string>Скачивание прервано: пользователь прекратил действие.</string>
+	<key>Drag &amp; Drop 📌</key>
+	<string>Перетащить для установки координат 📌</string>
+	<key>Drop to parent directory</key>
+	<string>Перейти в родительский каталог</string>
+	<key>Edit</key>
+	<string>Редактировать</string>
+	<key>Edit Upon Creating</key>
+	<string>Редактировать после создания проекта</string>
+	<key>Editing any properties in this section is not supported.</key>
+	<string>В настоящее время нельзя изменять свойства в этой области.</string>
+	<key>Empty response.</key>
+	<string>Данные ответа отсутствуют.</string>
+	<key>Empty server response (%@).</key>
+	<string>Данные ответа сервера пусты (%@).</string>
+	<key>Enable "Soft Tabs" to insert spaces instead of a tab character when you press the Tab key.</key>
+	<string>Включить "мягкую отступку": при нажатии Tab вставляется указанное количество пробелов вместо символов отступа (\t). </string>
+	<key>Enable Boot Script</key>
+	<string>Включить стартовую задачу при загрузке</string>
+	<key>Enable Shortcut</key>
+	<string>Включить горячую клавишу</string>
+	<key>Encoding</key>
+	<string>Кодировка</string>
+	<key>Encrypt</key>
+	<string>Шифрование</string>
+	<key>Encrypt "%@" to "%@"</key>
+	<string>Шифровать "%@" в "%@"</string>
+	<key>Encrypt Confirm</key>
+	<string>Подтверждение шифрования</string>
+	<key>Enter a directory, and tap the "Select" button.</key>
+	<string>Войдите в каталог, затем нажмите кнопку «Выбрать».</string>
+	<key>Error</key>
+	<string>Ошибка</string>
+	<key>Error Log</key>
+	<string>Журнал ошибок</string>
+	<key>Error code: %d</key>
+	<string>Код ошибки: %d</string>
+	<key>Esc Key</key>
+	<string>Клавиша Esc</string>
+	<key>Everyone</key>
+	<string>Любой человек</string>
+	<key>Execute</key>
+	<string>Выполнить</string>
+	<key>Expired At</key>
+	<string>Истекает</string>
+	<key>Extended</key>
+	<string>Расширение</string>
+	<key>External Installer</key>
+	<string>Внешний установщик</string>
+	<key>FIL</key>
+	<string>FIL</string>
+	<key>FLEX</key>
+	<string>FLEX</string>
+	<key>Failed to clean: %@</key>
+	<string>Невозможно очистить: %@</string>
+	<key>Feedback</key>
+	<string>Отзывы</string>
+	<key>File "%@" already exists.</key>
+	<string>Файл "%@" уже существует.</string>
+	<key>File "%@" can't be configured because its configuration file can't be found or loaded.</key>
+	<string>Файл "%@" нельзя настроить, так как не удаётся найти и загрузить его конфигурационный файл.</string>
+	<key>File "%@" can't be configured because its configurator can't be found.</key>
+	<string>Файл "%@" нельзя настроить — не найден соответствующий конфигуратор.</string>
+	<key>File "%@" can't be edited because its editor can't be found.</key>
+	<string>Файл "%@" нельзя отредактировать — не найден соответствующий редактор.</string>
+	<key>File "%@" exists, overwrite or rename it?</key>
+	<string>Файл "%@" существует, заменить или переименовать?</string>
+	<key>File "%@" saved.</key>
+	<string>Файл "%@" сохранён.</string>
+	<key>File Explorer</key>
+	<string>Обозреватель файлов</string>
+	<key>File System</key>
+	<string>Файловая система</string>
+	<key>File Transfer Port</key>
+	<string>Порт передачи файлов</string>
+	<key>File transfers are still in progress. Try again shortly.</key>
+	<string>Передача файлов ещё не завершена. Повторите попытку немного позже.</string>
+	<key>Filename</key>
+	<string>Имя файла</string>
+	<key>Files</key>
+	<string>Файл</string>
+	<key>Files left in the old directory will be merged into the current directory.</key>
+	<string>Файлы, оставшиеся в старом каталоге, будут объединены с файлами текущего каталога.</string>
+	<key>Find</key>
+	<string>Поиск</string>
+	<key>Font</key>
+	<string>Шрифт</string>
+	<key>Font Family</key>
+	<string>Шрифт</string>
+	<key>Font Size</key>
+	<string>Размер шрифта</string>
+	<key>Format</key>
+	<string>Формат</string>
+	<key>From "%@"</key>
+	<string>Из "%@"</string>
+	<key>General</key>
+	<string>Общее</string>
+	<key>Generate Available Ports</key>
+	<string>Сгенерировать свободные порты</string>
+	<key>Generated code snippet has been saved to "%@".</key>
+	<string>Сгенерированный фрагмент кода сохранён в "%@".</string>
+	<key>Group</key>
+	<string>Группа</string>
+	<key>Hard Reboot</key>
+	<string>Полная перезагрузка</string>
+	<key>Hardware Keys</key>
+	<string>Клавиши оборудования</string>
+	<key>Help</key>
+	<string>Помощь</string>
+	<key>Here is our new script market.</key>
+	<string>Добро пожаловать в наш новый магазин скриптов.</string>
+	<key>Hide</key>
+	<string>Скрытие</string>
+	<key>Hide Common Extensions</key>
+	<string>Скрыть частые расширения</string>
+	<key>Hide Dot Files</key>
+	<string>Скрыть скрытые файлы</string>
+	<key>Home</key>
+	<string>Домой</string>
+	<key>Home Button</key>
+	<string>Клавиша Home</string>
+	<key>I Agree</key>
+	<string>Я согласен</string>
+	<key>I Agree To "Terms Of Service (XXTouch)".</key>
+	<string>Я согласен с «Условиями обслуживания XXTouch».</string>
+	<key>If "Infinite Repeat" is enabled, "Repeat Times" will make no sense.</key>
+	<string>Если режим "бесконечная петля" включён, параметр "Количество циклов" не будет работать.</string>
+	<key>Ignore this version</key>
+	<string>Игнорировать эту версию</string>
+	<key>Image Viewer</key>
+	<string>Просмотрщик изображений</string>
+	<key>Image(s) imported, %lu succeed, %lu failed.</key>
+	<string>Изображения импортированы: %lu успешно, %lu — с ошибкой.</string>
+	<key>Indent Wrapped Lines</key>
+	<string>Отступ при разбиении на строки</string>
+	<key>Infinite Repeat</key>
+	<string>Бесконечный цикл</string>
+	<key>Information</key>
+	<string>Информация</string>
+	<key>Install</key>
+	<string>Установка</string>
+	<key>Install via %@</key>
+	<string>Установка через %@</string>
+	<key>Installer</key>
+	<string>Установщик</string>
+	<key>Installer process returned non-zero code (%d).</key>
+	<string>Процесс установки вернул код ошибки (%d).</string>
+	<key>Instant View / Run</key>
+	<string>Просмотреть немедленно</string>
+	<key>Integer (1 ~ %ld)</key>
+	<string>Целое число (1 ~ %ld)</string>
+	<key>Interface Viewer</key>
+	<string>Просмотр интерфейса</string>
+	<key>Internal Shortcut</key>
+	<string>Встроенные клавиши</string>
+	<key>Internal server error (%@).</key>
+	<string>Ошибка внутреннего сервера (%@).</string>
+	<key>Invalid RAW Data.</key>
+	<string>Недопустимые исходные данные.</string>
+	<key>Invalid XPP Bundle: "%@".</key>
+	<string>Недопустимый пакет скриптов XPP: "%@".</string>
+	<key>Invalid package data.</key>
+	<string>Недопустимые данные списка.</string>
+	<key>Invalid url parameters.</key>
+	<string>Недопустимый параметр URL.</string>
+	<key>Issued to Devices</key>
+	<string>Устройство с разрешением</string>
+	<key>Item %lu</key>
+	<string>Элемент %lu</string>
+	<key>Item Detail</key>
+	<string>Подробности элемента</string>
+	<key>Key Event</key>
+	<string>Событие нажатия клавиши</string>
+	<key>Keyboard</key>
+	<string>Клавиатура</string>
+	<key>Keyboard Keys</key>
+	<string>Клавиши клавиатуры</string>
+	<key>Kind</key>
+	<string>Тип</string>
+	<key>LUA</key>
+	<string>LUA</string>
+	<key>Later</key>
+	<string>Позже</string>
+	<key>Latest</key>
+	<string>Самое новое</string>
+	<key>Latest Version</key>
+	<string>Последняя версия</string>
+	<key>Launch</key>
+	<string>Запустить</string>
+	<key>Launch / Stop Selected Script</key>
+	<string>Запустить / Остановить выбранный скрипт</string>
+	<key>Launch Application</key>
+	<string>Запустить приложение</string>
+	<key>Launch Selected Script</key>
+	<string>Запустить выбранный скрипт</string>
+	<key>Launch or stop the selected script directly.</key>
+	<string>Немедленно запустить или остановить выбранный скрипт.</string>
+	<key>Launcher</key>
+	<string>Запускатель</string>
+	<key>Layout</key>
+	<string>Макет</string>
+	<key>License Unlocked</key>
+	<string>Разблокировано (без лицензии)</string>
+	<key>Line Count</key>
+	<string>Количество строк</string>
+	<key>Line Endings</key>
+	<string>Символ переноса строки</string>
+	<key>Line Numbers</key>
+	<string>Номер строки</string>
+	<key>Link</key>
+	<string>Ссылка</string>
+	<key>Link %@ to "%@"</key>
+	<string>Связать %@ с "%@"</string>
+	<key>Linking process terminated: User interrupt occurred.</key>
+	<string>Процесс связи прерван: пользователь завершил операцию.</string>
+	<key>Loading...</key>
+	<string>Загрузка в процессе...</string>
+	<key>Local Debugger</key>
+	<string>Локальный отладчик</string>
+	<key>Local time is not accurate.</key>
+	<string>Необычное время устройства, пожалуйста, перейдите в "Настройки &gt; Общее &gt; Дата и время", чтобы скорректировать время устройства</string>
+	<key>Location</key>
+	<string>Позиция</string>
+	<key>Location Select</key>
+	<string>Выбор местоположения</string>
+	<key>Log</key>
+	<string>Журнал</string>
+	<key>Log Port</key>
+	<string>Порт журнала</string>
+	<key>Log Viewer</key>
+	<string>Просмотрщик журнала</string>
+	<key>Lua (*.lua)</key>
+	<string>Lua (*.lua, *.xui)</string>
+	<key>MAC Address</key>
+	<string>Адрес MAC</string>
+	<key>Mac (CR)</key>
+	<string>Mac (CR)</string>
+	<key>Mac Classic</key>
+	<string>Mac Classic</string>
+	<key>Media Forward 2 Key</key>
+	<string>Следующая песня 2 в медиа</string>
+	<key>Media Forward Key</key>
+	<string>Следующая песня в медиа</string>
+	<key>Media Keys</key>
+	<string>Кнопки медиа</string>
+	<key>Media Play/Pause Key</key>
+	<string>Пауза в медиа</string>
+	<key>Media Rewind 2 Key</key>
+	<string>Предыдущая песня 2 в медиа</string>
+	<key>Media Rewind Key</key>
+	<string>Предыдущая песня в медиа</string>
+	<key>Merge Old Data</key>
+	<string>Объединить старые данные</string>
+	<key>Merging old data failed. Existing data has been restored.</key>
+	<string>Не удалось объединить старые данные. Существующие данные восстановлены.</string>
+	<key>Mobile Configurator</key>
+	<string>Конфигуратор</string>
+	<key>Modified At</key>
+	<string>Изменено</string>
+	<key>More</key>
+	<string>Ещё</string>
+	<key>More...</key>
+	<string>Ещё...</string>
+	<key>Move</key>
+	<string>Переместить</string>
+	<key>Move %@ to "%@"</key>
+	<string>Переместить %@ в "%@"</string>
+	<key>Move Back to Legacy Directory</key>
+	<string>Вернуться к старому каталогу</string>
+	<key>Move Failed</key>
+	<string>Перемещение не удалось</string>
+	<key>Move to "%@"</key>
+	<string>Переместить в "%@"</string>
+	<key>Movie Player</key>
+	<string>Плеер видео</string>
+	<key>Moving back failed. The device-specific directory has been restored.</key>
+	<string>Не удалось вернуться к старому каталогу. Отдельный каталог устройства восстановлен.</string>
+	<key>Moving process terminated: User interrupt occurred.</key>
+	<string>Процесс перемещения прерван: пользователь завершил операцию.</string>
+	<key>Mute Button</key>
+	<string>Тишина</string>
+	<key>My Scripts</key>
+	<string>Мои скрипты</string>
+	<key>N/A</key>
+	<string>N/A</string>
+	<key>N/A
+(Not Available)</key>
+	<string>N/A
+(Недоступно)</string>
+	<key>Name</key>
+	<string>Имя</string>
+	<key>Native Open</key>
+	<string>Открыть локально</string>
+	<key>Needs Respring</key>
+	<string>Требуется выход</string>
+	<key>New Item</key>
+	<string>Новый проект</string>
+	<key>New Version: %@</key>
+	<string>Новая версия: %@</string>
+	<key>New version found: v%@
+Current version: v%@</key>
+	<string>Обнаружена новая версия: v%@
+Текущая версия: v%@</string>
+	<key>Next</key>
+	<string>Следующий шаг</string>
+	<key>No</key>
+	<string>Нет</string>
+	<key>No Action</key>
+	<string>Без действий</string>
+	<key>No Result</key>
+	<string>Нет результатов</string>
+	<key>No Scripts</key>
+	<string>Нет скриптов</string>
+	<key>No action</key>
+	<string>Без действий</string>
+	<key>No description.</key>
+	<string>Описание отсутствует.</string>
+	<key>No file can be found.
+Import file via File Sharing or iTunes.</key>
+	<string>У вас ещё нет ни одного файла.
+Импортируйте файлы через обмен файлами или iTunes.</string>
+	<key>No image
+Tap here to add</key>
+	<string>Изображений нет
+Нажмите здесь, чтобы добавить</string>
+	<key>No item</key>
+	<string>Нет элементов</string>
+	<key>No script can be found.</key>
+	<string>У вас пока нет никаких скриптов.</string>
+	<key>No symbol definition found for this language.</key>
+	<string>Не найдено определение символов для текущего языка.</string>
+	<key>None</key>
+	<string>Нет</string>
+	<key>Not After</key>
+	<string>Срок действия</string>
+	<key>Not Before</key>
+	<string>Время вступления в силу</string>
+	<key>Nothing will be performed.</key>
+	<string>Ничего не произойдёт.</string>
+	<key>OK</key>
+	<string>Хорошо</string>
+	<key>Object Viewer</key>
+	<string>Просмотрщик объектов</string>
+	<key>Off</key>
+	<string>Закрыть</string>
+	<key>Old data has been merged.</key>
+	<string>Старые данные объединены.</string>
+	<key>On</key>
+	<string>Включить</string>
+	<key>Online Documents</key>
+	<string>Онлайн-документы</string>
+	<key>Only regular file, directory and symbolic link are supported.</key>
+	<string>Поддерживаются только обычные файлы, каталоги и символические ссылки.</string>
+	<key>Open Remote Access</key>
+	<string>Открыть удалённый доступ</string>
+	<key>Open URL</key>
+	<string>Открыть URL</string>
+	<key>Open With</key>
+	<string>Способ открытия</string>
+	<key>Open in Safari</key>
+	<string>Открыть в Safari</string>
+	<key>Open with...</key>
+	<string>Способ открытия…</string>
+	<key>Operation Failed</key>
+	<string>Операция не удалась</string>
+	<key>Operation aborted.</key>
+	<string>Операция прервана.</string>
+	<key>Operation completed.</key>
+	<string>Операция завершена.</string>
+	<key>Operation failed (%d).</key>
+	<string>Операция не удалась (%d).</string>
+	<key>Operation succeed.</key>
+	<string>Операция успешна.</string>
+	<key>Original</key>
+	<string>Оригинал</string>
+	<key>Other</key>
+	<string>Другое</string>
+	<key>Others</key>
+	<string>Другое</string>
+	<key>Outdated</key>
+	<string>Истек срок действия</string>
+	<key>Output</key>
+	<string>Вывод</string>
+	<key>Overwrite</key>
+	<string>Запись поверх</string>
+	<key>Overwrite Confirm</key>
+	<string>Подтверждение записи поверх</string>
+	<key>Overwrite Failed</key>
+	<string>Неудача при записи поверх</string>
+	<key>Owner</key>
+	<string>Владелец</string>
+	<key>Package Operation</key>
+	<string>Операции с пакетом установки</string>
+	<key>Paste</key>
+	<string>Вставить</string>
+	<key>Paste %@ to "%@"</key>
+	<string>Вставить %@ в "%@"</string>
+	<key>Paste to "%@"</key>
+	<string>Вставить в "%@"</string>
+	<key>Pasteboard</key>
+	<string>Буфер обмена</string>
+	<key>Pasting process terminated: User interrupt occurred.</key>
+	<string>Процесс вставки прерван: пользователь завершил операцию.</string>
+	<key>Path has been copied to the pasteboard.</key>
+	<string>Путь скопирован в буфер обмена.</string>
+	<key>Paths</key>
+	<string>Пути</string>
+	<key>Permission</key>
+	<string>Разрешения</string>
+	<key>Photos Library</key>
+	<string>Галерея фотографий</string>
+	<key>Plain Text (*.txt)</key>
+	<string>Plain Text (*.txt)</string>
+	<key>Playback</key>
+	<string>Воспроизведение</string>
+	<key>Please confirm these information.
+
+The data source is provided by third party author. If you encounter a problem, please contact its author by the contact details under the previous page. Tap "Save" if you can make sure that the source is trusted.</key>
+	<string>Пожалуйста, подтвердите эти данные.
+
+Этот источник данных предоставлен сторонним автором. Если возникнут проблемы, свяжитесь с автором через контакты внизу предыдущей страницы. Если вы доверяете источнику, нажмите "Сохранить", чтобы продолжить.</string>
+	<key>Please download this image from iCloud.</key>
+	<string>Пожалуйста, скачайте этот изображение из iCloud.</string>
+	<key>Please enter "CLEAR".</key>
+	<string>Пожалуйста, введите «CLEAR».</string>
+	<key>Please enter a valid configuration file path.</key>
+	<string>Введите допустимый путь к файлу конфигурации.</string>
+	<key>Please enter a valid document directory.</key>
+	<string>Укажите допустимый каталог документов.</string>
+	<key>Please enter a valid positive integer.</key>
+	<string>Пожалуйста, введите допустимое положительное целое число.</string>
+	<key>Please read our "Terms Of Service" for more than 5 seconds, %ld seconds left.</key>
+	<string>Пожалуйста, внимательно прочитайте наши условия обслуживания в течение не менее 5 секунд. Осталось %ld секунд.</string>
+	<key>Please select a directory.</key>
+	<string>Пожалуйста, выберите каталог.</string>
+	<key>Please setup "Mail" to send mail feedback directly.</key>
+	<string>Пожалуйста, настройте клиент электронной почты для непосредственной отправки отзыва по электронной почте.</string>
+	<key>Pop-up Menu</key>
+	<string>Появляющийся меню</string>
+	<key>Popular</key>
+	<string>Популярные</string>
+	<key>Ports</key>
+	<string>Порты</string>
+	<key>Ports range from 10000 to 65535. Set discovery, file transfer or log ports to 0 to disable the service.</key>
+	<string>Можно указать порты от 10000 до 65535. Значение 0 для порта обнаружения, передачи файлов или журнала отключает соответствующую службу.</string>
+	<key>Position</key>
+	<string>Позиция</string>
+	<key>Position &amp; Color</key>
+	<string>Позиция и цвет</string>
+	<key>Power Button</key>
+	<string>Кнопка питания</string>
+	<key>Press "Home" button to quit.
+Tap to dismiss this notice.</key>
+	<string>Нажмите кнопку главного экрана, чтобы выйти.
+Нажмите, чтобы проигнорировать это уведомление.</string>
+	<key>Press "Volume +"</key>
+	<string>Нажать "Громкость +"</string>
+	<key>Press "Volume -"</key>
+	<string>Нажать "Громкость -"</string>
+	<key>Press &amp; Hold "Volume +"</key>
+	<string>Удерживать "Громкость +"</string>
+	<key>Press &amp; Hold "Volume -"</key>
+	<string>Удерживать "Громкость -"</string>
+	<key>Preview</key>
+	<string>Предварительный просмотр</string>
+	<key>Property</key>
+	<string>Атрибуты</string>
+	<key>Provider</key>
+	<string>Поставщик</string>
+	<key>QR Scan</key>
+	<string>Сканирование кода QR</string>
+	<key>QRCode</key>
+	<string>Код QR</string>
+	<key>QRCode Scan</key>
+	<string>Сканирование кода QR</string>
+	<key>Quit</key>
+	<string>Выход</string>
+	<key>Quit Confirm</key>
+	<string>Подтверждение выхода</string>
+	<key>Quit Now</key>
+	<string>Выйти немедленно</string>
+	<key>Ranking</key>
+	<string>Оценка</string>
+	<key>Read</key>
+	<string>Чтение</string>
+	<key>Read Only</key>
+	<string>Режим только для чтения</string>
+	<key>Reboot Device</key>
+	<string>Перезагрузка устройства</string>
+	<key>Reboot Now</key>
+	<string>Перезагрузить немедленно</string>
+	<key>Reboot this device? The connection may be lost after restarting.</key>
+	<string>Перезагрузить это устройство? После перезагрузки соединение может быть потеряно.</string>
+	<key>Recovery</key>
+	<string>Восстановление</string>
+	<key>Rectangle</key>
+	<string>Прямоугольник</string>
+	<key>Recursively</key>
+	<string>Рекурсия</string>
+	<key>Redirect Confirm</key>
+	<string>Подтверждение перехода</string>
+	<key>Regular Expression</key>
+	<string>Регулярные выражения</string>
+	<key>Regular File</key>
+	<string>Обычный файл</string>
+	<key>Regular Lua File</key>
+	<string>Обычный файл Lua</string>
+	<key>Regular Text File</key>
+	<string>Обычный текстовый файл</string>
+	<key>Remind me later</key>
+	<string>Напомнить позже</string>
+	<key>Remind me tomorrow</key>
+	<string>Напомнить мне завтра</string>
+	<key>Remote</key>
+	<string>Удаленный</string>
+	<key>Remote Access</key>
+	<string>Удалённый доступ</string>
+	<key>Remote address has been copied to the pasteboard.</key>
+	<string>Адрес удаленного сервера скопирован в буфер обмена.</string>
+	<key>Remove after installation</key>
+	<string>Удалить пакет установки после успешной установки</string>
+	<key>Remove all logs in "%@"?</key>
+	<string>Удалить все логи из "%@"?</string>
+	<key>Remove all text in "%@"?</key>
+	<string>Удалить всё текстовое содержимое из "%@"?</string>
+	<key>Removing process terminated: User interrupt occurred.</key>
+	<string>Процесс удаления завершён: пользователь прекратил действие.</string>
+	<key>Rename</key>
+	<string>Переименование</string>
+	<key>Repeat</key>
+	<string>Повторение</string>
+	<key>Repeat Times</key>
+	<string>Количество повторений</string>
+	<key>Replace</key>
+	<string>Замена</string>
+	<key>Replace All</key>
+	<string>Заменить всё</string>
+	<key>Replace Now</key>
+	<string>Заменить немедленно</string>
+	<key>Replace...</key>
+	<string>Замена...</string>
+	<key>Reset</key>
+	<string>Сброс</string>
+	<key>Reset Defaults</key>
+	<string>Восстановить начальные настройки</string>
+	<key>Respring</key>
+	<string>Выход</string>
+	<key>Respring Device</key>
+	<string>Выход с устройства</string>
+	<key>Respring Now</key>
+	<string>Выйти немедленно</string>
+	<key>Restart Daemon</key>
+	<string>Перезагрузка фонового процесса</string>
+	<key>Restart Device</key>
+	<string>Перезагрузка устройства</string>
+	<key>Restart Now</key>
+	<string>Перезапустить сейчас</string>
+	<key>Restart Required</key>
+	<string>Требуется перезапуск</string>
+	<key>Restart XXTouch to apply the new interface language.</key>
+	<string>Перезапустите XXTouch, чтобы применить новый язык интерфейса.</string>
+	<key>Restart daemon, please wait...</key>
+	<string>Перезагружается фоновый процесс, пожалуйста, подождите...</string>
+	<key>Restarting...</key>
+	<string>Происходит перезапуск...</string>
+	<key>Restore Default Ports</key>
+	<string>Восстановить порты по умолчанию</string>
+	<key>Restore to default.</key>
+	<string>Восстановить значения по умолчанию.</string>
+	<key>Retry</key>
+	<string>Попробовать снова</string>
+	<key>Retry Recovery</key>
+	<string>Повторить восстановление</string>
+	<key>Retrying the previous change.</key>
+	<string>Повторная попытка применить предыдущее изменение.</string>
+	<key>Return Key</key>
+	<string>Клавиша Enter</string>
+	<key>Root</key>
+	<string>Корень</string>
+	<key>Root Directory</key>
+	<string>Корневой каталог</string>
+	<key>RuanMao Cloud</key>
+	<string>Найти скрипт</string>
+	<key>Run</key>
+	<string>Запустить</string>
+	<key>Runtime data needs to be recovered before settings can be changed.</key>
+	<string>Перед изменением настроек необходимо восстановить данные среды выполнения.</string>
+	<key>Save</key>
+	<string>Сохранить</string>
+	<key>Save to Camera Roll</key>
+	<string>Сохранить в камеру</string>
+	<key>Scan</key>
+	<string>Сканировать</string>
+	<key>Scan Error</key>
+	<string>Ошибка сканирования</string>
+	<key>Scan result has been saved.</key>
+	<string>Результаты сканирования сохранены.</string>
+	<key>Script Log</key>
+	<string>Журнал скрипта</string>
+	<key>Script Running</key>
+	<string>Скрипт выполняется</string>
+	<key>Script Signature</key>
+	<string>Подпись скрипта</string>
+	<key>Scripts</key>
+	<string>Скрипты</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Before installing an older version that does not support device-specific directories, turn this switch off and finish moving the data back.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>После переноса скрипты или инструменты с фиксированными путями к каталогам могут потерять доступ к файлам. При необходимости обновите эти пути.
+
+Перед установкой старой версии, не поддерживающей отдельные каталоги устройств, выключите этот переключатель и дождитесь завершения обратного переноса данных.
+
+Перед переносом остановите выполняющиеся скрипты. В начале переноса приложение закроется и откроется снова после завершения, если оно находилось на переднем плане.</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Wait until the data has been moved back before installing an older version.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>После переноса скрипты или инструменты с фиксированными путями к каталогам могут потерять доступ к файлам. При необходимости обновите эти пути.
+
+Дождитесь завершения обратного переноса данных перед установкой старой версии.
+
+Перед переносом остановите выполняющиеся скрипты. В начале переноса приложение закроется и откроется снова после завершения, если оно находилось на переднем плане.</string>
+	<key>Search</key>
+	<string>Поиск</string>
+	<key>Search "%@"</key>
+	<string>Поиск "%@"</string>
+	<key>Search Application</key>
+	<string>Поиск приложений</string>
+	<key>Search Files</key>
+	<string>Поиск файлов</string>
+	<key>Search Log</key>
+	<string>Поиск логов</string>
+	<key>Search Results (%ld)</key>
+	<string>Результаты поиска (%ld)</string>
+	<key>Search RuanMao Cloud</key>
+	<string>Поиск SoftCat Cloud</string>
+	<key>Search Symbol</key>
+	<string>Поиск символов</string>
+	<key>Search User Defaults</key>
+	<string>Поиск настроек пользователя</string>
+	<key>Search...</key>
+	<string>Поиск...</string>
+	<key>Select</key>
+	<string>Выбор</string>
+	<key>Select Boot Script</key>
+	<string>Выберите пункт запуска при загрузке</string>
+	<key>Select Photos</key>
+	<string>Выберите фотографию</string>
+	<key>Select a color by tapping on image.</key>
+	<string>Нажмите, чтобы выбрать цвет в изображении.</string>
+	<key>Select a key event</key>
+	<string>Пожалуйста, выберите событие нажатия кнопки.</string>
+	<key>Select a location by dragging 📌</key>
+	<string>Перетащить, чтобы выбрать геолокацию 📌</string>
+	<key>Select a position by tapping on image.</key>
+	<string>Нажмите, чтобы выбрать любую точку на изображении.</string>
+	<key>Select a rectangle area by dragging its corners.</key>
+	<string>Перетащить вершины прямоугольника, чтобы выбрать область.</string>
+	<key>Select an application.</key>
+	<string>Выберите одно приложение.</string>
+	<key>Select an image from album.</key>
+	<string>Выбрать изображение из галереи</string>
+	<key>Select item from the left panel</key>
+	<string>Пожалуйста, выберите проект в левой панели.</string>
+	<key>Select several positions by tapping on image.</key>
+	<string>Нажмите, чтобы выбрать несколько точек на изображении.</string>
+	<key>Select some applications.</key>
+	<string>Выберите несколько приложений.</string>
+	<key>Selected</key>
+	<string>Выбрано</string>
+	<key>Selected Applications (%lu)</key>
+	<string>Выбранное приложение (%lu)</string>
+	<key>Serial Number</key>
+	<string>Серийный номер</string>
+	<key>Server message: %@.</key>
+	<string>Сообщение сервера: %@.</string>
+	<key>Service Port</key>
+	<string>Порт службы</string>
+	<key>Set GID</key>
+	<string>Установка GID</string>
+	<key>Set Permission</key>
+	<string>Настройка разрешений</string>
+	<key>Set UID</key>
+	<string>Установка UID</string>
+	<key>Settings</key>
+	<string>Настройки</string>
+	<key>Settings Saved</key>
+	<string>Настройки сохранены</string>
+	<key>Shift Left</key>
+	<string>Уменьшить отступы</string>
+	<key>Shift Right</key>
+	<string>Увеличить отступ</string>
+	<key>Shortcut Config</key>
+	<string>Настройка горячих клавиш</string>
+	<key>Show Invisible Characters</key>
+	<string>Отображение управляющих символов</string>
+	<key>Show/Hide Keyboard</key>
+	<string>Отображение/скрытие клавиатуры</string>
+	<key>Size</key>
+	<string>Размеры</string>
+	<key>Snippet Error</key>
+	<string>Ошибка фрагмента кода</string>
+	<key>Snippet Viewer</key>
+	<string>Просмотрер фрагментов кода</string>
+	<key>Soft Tabs</key>
+	<string>Мягкое введение отступов</string>
+	<key>Sort</key>
+	<string>Сортировка</string>
+	<key>Sort Field</key>
+	<string>Поле сортировки</string>
+	<key>Sort Order</key>
+	<string>Порядок сортировки</string>
+	<key>Sort by Modification Date Descend</key>
+	<string>Отсортировать по дате изменения (самая свежая внизу)</string>
+	<key>Sort by Name Ascend</key>
+	<string>Отсортировать по имени (алфавитный порядок)</string>
+	<key>Source URL</key>
+	<string>Исходный URL</string>
+	<key>Source URL has been copied to the pasteboard.</key>
+	<string>Исходный URL скопирован в буфер обмена.</string>
+	<key>Space Key</key>
+	<string>Клавиша пробела</string>
+	<key>Special</key>
+	<string>Особые</string>
+	<key>Speed</key>
+	<string>Скорость</string>
+	<key>Speed and Repeat Settings</key>
+	<string>Настройки скорости и циклов</string>
+	<key>Spell Checking</key>
+	<string>Проверка орфографии</string>
+	<key>Spotlight Key</key>
+	<string>Клавиша Spotlight</string>
+	<key>Start Migration</key>
+	<string>Начать перенос</string>
+	<key>Statistics</key>
+	<string>Статистика</string>
+	<key>Status</key>
+	<string>Статус</string>
+	<key>Sticky</key>
+	<string>Липкий</string>
+	<key>Stop</key>
+	<string>Остановить</string>
+	<key>Stop Current Script</key>
+	<string>Остановить текущий скрипт</string>
+	<key>Stop the running script before migrating directories.</key>
+	<string>Перед переносом каталогов остановите выполняющийся скрипт.</string>
+	<key>Style</key>
+	<string>Стиль</string>
+	<key>Successfully saved to "%@".</key>
+	<string>Успешно сохранено в "%@".</string>
+	<key>Suggested</key>
+	<string>Рекомендации</string>
+	<key>Switching directories failed. The previous directory has been restored.</key>
+	<string>Не удалось сменить каталог. Предыдущий каталог восстановлен.</string>
+	<key>Symbolic Link</key>
+	<string>Симлинк</string>
+	<key>Symbols</key>
+	<string>Таблица символов</string>
+	<key>Sync Failed</key>
+	<string>Не удалось синхронизировать</string>
+	<key>Syntax Definition</key>
+	<string>Определение синтаксиса</string>
+	<key>Syntax Highlight</key>
+	<string>Выделение синтаксиса</string>
+	<key>Syntax highlighting is disabled for files larger than %luMB.</key>
+	<string>Для файлов размером более %lu МБ отключена подсветка синтаксиса.</string>
+	<key>System</key>
+	<string>Система</string>
+	<key>System Applications</key>
+	<string>Приложения системы</string>
+	<key>TCP ports cannot be duplicated.</key>
+	<string>Порты TCP не должны повторяться.</string>
+	<key>TXT</key>
+	<string>TXT</string>
+	<key>Tab Key</key>
+	<string>Клавиша Tab</string>
+	<key>Tabs</key>
+	<string>Символ отступа</string>
+	<key>Tap "Install" to continue...</key>
+	<string>Нажмите «Установить», чтобы продолжить...</string>
+	<key>Tap "Respring" to continue...</key>
+	<string>Нажмите «Выход», чтобы продолжить...</string>
+	<key>Tap here to add a directory.</key>
+	<string>Нажмите, чтобы добавить каталог</string>
+	<key>Tap here to add a file.</key>
+	<string>Нажмите, чтобы добавить файл.</string>
+	<key>Tap here to setup configuration file in Safari.</key>
+	<string>Нажмите здесь, чтобы установить файл описания в Safari.</string>
+	<key>Tap to load more...</key>
+	<string>Нажмите, чтобы загрузить больше...</string>
+	<key>Target Path</key>
+	<string>Целевой путь</string>
+	<key>Target Path has been copied to the pasteboard.</key>
+	<string>Целевой путь скопирован в буфер обмена.</string>
+	<key>Temporarily XPP Bundle cleaned: "%@".</key>
+	<string>Удалены временные пакеты скриптов XPP: "%@".</string>
+	<key>Temporarily directory "%@" already exists.</key>
+	<string>Временный каталог "%@" уже существует.</string>
+	<key>Temporarily file "%@" already exists.</key>
+	<string>Временный файл "%@" уже существует.</string>
+	<key>Terms Of Service (XXTouch)</key>
+	<string>Соглашение обслуживания XXTouch</string>
+	<key>Test</key>
+	<string>Тестирование</string>
+	<key>Text</key>
+	<string>Текст</string>
+	<key>Text Content</key>
+	<string>Содержимое текста</string>
+	<key>Text Editor</key>
+	<string>Редактор текста</string>
+	<key>Text Viewer</key>
+	<string>Просмотрщик текста</string>
+	<key>The alias "%@" can't be opened because the original item can't be found.</key>
+	<string>Заместитель "%@" нельзя открыть, так как не найдено его исходное тело.</string>
+	<key>The content of log file "%@" is empty.</key>
+	<string>Содержимое файла журнала "%@" пусто.</string>
+	<key>The content of text file "%@" is empty.</key>
+	<string>Содержимое текстового файла "%@" пустое.</string>
+	<key>The current file could not be saved. Migration was not started.</key>
+	<string>Не удалось сохранить текущий файл. Перенос не начат.</string>
+	<key>The daemon has been restarted.</key>
+	<string>Перезапуск фонового процесса завершён.</string>
+	<key>The directory change failed.</key>
+	<string>Не удалось изменить каталог.</string>
+	<key>The directory operation has finished. Close and reopen the app to continue.</key>
+	<string>Операция с каталогами завершена. Закройте и снова откройте приложение, чтобы продолжить.</string>
+	<key>The information below is provided by the third party script author.</key>
+	<string>Информация предоставлена автором стороннего скрипта.</string>
+	<key>The information on this page is provided by RuanMao Cloud.</key>
+	<string>Информация на этой странице предоставлена SoftCat Cloud.</string>
+	<key>The language preference was saved. Close XXTouch and open it again to apply the change.</key>
+	<string>Настройки языка сохранены. Пожалуйста, закройте и снова откройте XXTouch, чтобы применить изменения.</string>
+	<key>The member type of "%@" should be "%@".</key>
+	<string>"%@" должен иметь тот же тип элементов, что и "%@".</string>
+	<key>The new ports are active.</key>
+	<string>Новые порты активны.</string>
+	<key>The previous change needs recovery before the runtime service can start.</key>
+	<string>Перед запуском службы выполнения необходимо восстановить предыдущее изменение.</string>
+	<key>The previous directory change must be recovered before settings can be changed.</key>
+	<string>Перед изменением настроек необходимо восстановить предыдущее изменение каталога.</string>
+	<key>The runtime service did not respond in time.</key>
+	<string>Служба выполнения не ответила вовремя. Повторите попытку позже.</string>
+	<key>The runtime service does not support this operation yet.</key>
+	<string>Служба выполнения пока не поддерживает эту операцию.</string>
+	<key>The server "%@" is using a self-signed or untrusted certificate.
+
+This connection may not be secure. Are you sure you want to continue?</key>
+	<string>Сервер "%@" использует самоподписанный или ненадёжный сертификат.
+
+Это соединение может быть небезопасным. Вы действительно хотите продолжить?</string>
+	<key>The service port must be between 10000 and 65535. Discovery, file transfer and log ports also accept 0 to disable the service.</key>
+	<string>Порт службы должен быть в диапазоне от 10000 до 65535. Для портов обнаружения, передачи файлов и журнала также можно указать 0, чтобы отключить соответствующую службу.</string>
+	<key>The size of "%@" and "%@" does not match.</key>
+	<string>"%@" и "%@" имеют разные размеры.</string>
+	<key>Theme</key>
+	<string>Тема</string>
+	<key>This XPP Bundle does not support the resolution of this device.
+You can find the supported resolutions in extended item properties.</key>
+	<string>Этот пакет скриптов не поддерживает разрешение текущего устройства.
+В свойствах расширения проекта можно узнать поддерживаемые разрешения.</string>
+	<key>This feature is not supported.</key>
+	<string>Эта функция в настоящее время не поддерживается в текущей системе</string>
+	<key>This feature requires iOS 8.0 or later.</key>
+	<string>Для этой функции требуется iOS 8.0 и новее.</string>
+	<key>This feature requires iOS 9.0 or later.</key>
+	<string>Для этой функции требуется iOS 9.0 и новее.</string>
+	<key>This operation will kill SpringBoard and all user applications.</key>
+	<string>Эта операция выйдет из учетной записи устройства и принудительно закроет все приложения.</string>
+	<key>This operation will kill all applications and reset icon caches, which may cause icons to disappear.</key>
+	<string>Эта операция принудительно закроет все приложения и сбросит кэш иконок, что может привести к их потере.</string>
+	<key>This operation will kill all user applications, and remove all the documents and caches of them.
+Please enter "CLEAR" to continue.</key>
+	<string>Эта операция принудительно закроет все приложения и удалит все документы и данные в них.
+Введите "CLEAR", чтобы продолжить очистку.</string>
+	<key>This operation will reset system location caches.</key>
+	<string>Эта операция сбросит кэш системных геолокаций.</string>
+	<key>This operation will restart daemon, and wait until it launched.</key>
+	<string>Эта операция перезагрузит демон-процесс и будет ждать завершения действия.</string>
+	<key>This operation will shut down the device and launch it again.</key>
+	<string>Эта операция выключит устройство и перезагрузит его.</string>
+	<key>This page is provided by the script producer.</key>
+	<string>Информация, отображаемая на этой странице, предоставлена разработчиком скриптов.</string>
+	<key>Thread terminated.</key>
+	<string>Прерывание потока</string>
+	<key>Title</key>
+	<string>Заголовок</string>
+	<key>Torch is not available.</key>
+	<string>Флеш-фонарь недоступен.</string>
+	<key>Trash</key>
+	<string>Удалить</string>
+	<key>Troubleshooting</key>
+	<string>Решение проблем</string>
+	<key>Try Again</key>
+	<string>Попробовать снова</string>
+	<key>Try it!</key>
+	<string>Попробуйте</string>
+	<key>Turn on the switch: 
+- Access the Web/WebDAV Server. 
+- Upload file(s) to device via Wi-Fi.</key>
+	<string>Включить удалённый доступ для: 
+- Подключение к сервису Web/WebDAV. 
+- Загрузка файлов на устройство через Wi‑Fi.</string>
+	<key>Turn to "Settings &gt; Privacy &gt; Camera" and enable %@ to use your camera.</key>
+	<string>Пожалуйста, перейдите в «Настройки &gt; Конфиденциальность &gt; Камера» и разрешите %@ использовать вашу камеру.</string>
+	<key>Type</key>
+	<string>Тип</string>
+	<key>Unable to Close</key>
+	<string>Не удалось закрыть</string>
+	<key>Unable to Restart</key>
+	<string>Невозможно перезапустить</string>
+	<key>Unable to connect to the runtime service.</key>
+	<string>Не удалось подключиться к службе выполнения.</string>
+	<key>Unable to find available ports.</key>
+	<string>Не удалось найти свободные порты.</string>
+	<key>Unable to save settings.</key>
+	<string>Не удалось сохранить настройки.</string>
+	<key>Unarchive</key>
+	<string>Распаковка архива</string>
+	<key>Unarchive "%@" to current directory?</key>
+	<string>Распаковка "%@" в текущую папку?</string>
+	<key>Unarchive Confirm</key>
+	<string>Подтверждение распаковки архива</string>
+	<key>Unarchiver</key>
+	<string>Распаковщик</string>
+	<key>Unarchiving "%@" to "%@"</key>
+	<string>Распаковка "%@" в "%@"</string>
+	<key>Unarchiving process terminated: User interrupt occurred.</key>
+	<string>Процесс распаковки архива завершён: пользователь прервал операцию</string>
+	<key>Undefined</key>
+	<string>Не определено</string>
+	<key>Unicode (UTF-8)</key>
+	<string>Unicode (UTF-8)</string>
+	<key>Unique ID</key>
+	<string>Уникальный идентификатор (UDID)</string>
+	<key>Unix (LF)</key>
+	<string>Unix (LF)</string>
+	<key>Unknown</key>
+	<string>Неизвестно</string>
+	<key>Unknown server response (%@).</key>
+	<string>Неизвестный ответ сервера (%@).</string>
+	<key>Unknown server response type (%@).</key>
+	<string>Тип неизвестного ответа сервера (%@).</string>
+	<key>Unlimited</key>
+	<string>Без ограничений</string>
+	<key>Unselected Applications (%lu)</key>
+	<string>Не выбрано приложение (%lu)</string>
+	<key>Unsupported Pasteboard URL: "%@".</key>
+	<string>Ссылка из буфера обмена недопустима: "%@".</string>
+	<key>Unsupported package format.
+Supported formats are: deb, ipa.</key>
+	<string>Формат пакета установки не поддерживается.
+Поддерживаемые форматы: deb, ipa.</string>
+	<key>Untitled</key>
+	<string>Без названия</string>
+	<key>Untrusted Certificate</key>
+	<string>Недостоверный сертификат</string>
+	<key>Use Device-specific Directory</key>
+	<string>Использовать отдельный каталог устройства</string>
+	<key>Use this viewer to open all documents like this one.</key>
+	<string>Использовать этот просмотрщик для просмотра всех документов данного типа.</string>
+	<key>User Applications</key>
+	<string>Приложения пользователя</string>
+	<key>User Defaults</key>
+	<string>Предпочтения пользователя</string>
+	<key>Value</key>
+	<string>Значение</string>
+	<key>Version</key>
+	<string>Версия</string>
+	<key>View History</key>
+	<string>История</string>
+	<key>Volume +</key>
+	<string>Громкость +</string>
+	<key>Volume -</key>
+	<string>Громкость –</string>
+	<key>Warning</key>
+	<string>Предупреждение</string>
+	<key>Warning: Bootscript could leave system at a unpredictable state. You can hold "Volume +" before booting to stop vulnerable script from being launched.</key>
+	<string>Предупреждение: элементы, запускаемые при загрузке системы, могут привести к непредсказуемому поведению системы. Чтобы предотвратить загрузку вредоносных скриптов, удерживайте кнопку "Громкость +" перед запуском системы.</string>
+	<key>Web Browser</key>
+	<string>Веб-браузер</string>
+	<key>Where</key>
+	<string>Позиция</string>
+	<key>Width</key>
+	<string>Ширина</string>
+	<key>Will open url: 
+"%@", continue?</key>
+	<string>Скоро откроется URL: 
+"%@", Продолжить?</string>
+	<key>Windows (CRLF)</key>
+	<string>Windows (CRLF)</string>
+	<key>Word Column</key>
+	<string>Ширина строки</string>
+	<key>Word Count</key>
+	<string>Количество слов</string>
+	<key>Word Wrap</key>
+	<string>Разбить на строки</string>
+	<key>Workspace</key>
+	<string>Рабочая область</string>
+	<key>Write</key>
+	<string>Записать</string>
+	<key>XUI Error</key>
+	<string>Ошибка XUI</string>
+	<key>XXTouch could not restart automatically. Please open it manually.</key>
+	<string>Не удалось автоматически перезапустить XXTouch. Откройте приложение вручную.</string>
+	<key>Yes</key>
+	<string>Да</string>
+	<key>You cannot share directory.</key>
+	<string>Разделы нельзя делиться</string>
+	<key>You have unsaved changes.</key>
+	<string>Есть несохранённые изменения.</string>
+	<key>You should respring your device to continue using this application.</key>
+	<string>Выйти с этого устройства, чтобы продолжить использование приложения.</string>
+	<key>You will be redirected to "Safari" and "Preferences".
+Follow the instruction to finish configuration.</key>
+	<string>Скоро перейдётся в приложения "Safari" и "Настройки".
+Эти инструкции помогут вам настроить всё.</string>
+	<key>You will be redirected to the ordering page.
+Follow that page to finish your order.</key>
+	<string>Скоро перейдётся на стороннюю страницу оплаты.
+На этой странице вас проведут через процесс покупки.</string>
+	<key>You will be redirected to the page hosted by RuanMao Cloud.
+Follow that page to finish your order.</key>
+	<string>Скоро перейдётся на страницу, предоставленную SoftCat Cloud.
+На этой странице вас проведут через процесс покупки.</string>
+	<key>Your version v%@ is up-to-date with remote.</key>
+	<string>Эта версия приложения v%@ является самой последней.</string>
+	<key>[%@]
+Path "%@" (treated as "NSArray") is empty.</key>
+	<string>[%@]
+Путь "%@" (как "NSArray") пуст.</string>
+	<key>[%@]
+Path "%@" is missing.</key>
+	<string>[%@]
+Путь "%@" отсутствует.</string>
+	<key>[%@]
+Path "%@" should be "%@".</key>
+	<string>[%@]
+Путь "%@" должен быть "%@".</string>
+	<key>[%@]
+Path "items[%lu]", %@</key>
+	<string>[%@]
+Путь "items[%lu]", %@</string>
+	<key>[%@]
+The key of path "%@" is undefined.</key>
+	<string>[%@]
+Ключ пути "%@" не определён.</string>
+	<key>[%@]
+The selector "%@" is unknown.</key>
+	<string>[%@]
+Селектор "%@" недействителен.</string>
+	<key>[%@]
+The value of path "%@" ("%@") is invalid.</key>
+	<string>[%@]
+Значение пути "%@" ("%@") некорректно.</string>
+	<key>[ERROR] %@</key>
+	<string>[Ошибка] %@</string>
+	<key>[FAILED] %@</key>
+	<string>[Ошибка] %@</string>
+	<key>iOS Version</key>
+	<string>Версия iOS</string>
+	<key>key "%@" ("%@") is invalid.</key>
+	<string>Значение ключа "%@" ("%@") недопустимо.</string>
+	<key>key "%@", should be "%@".</key>
+	<string>Для ключа "%@" должно быть значение "%@".</string>
+	<key>local play_speed = %@  -- Speed</key>
+	<string>local play_speed = %@  -- скорость (Speed)</string>
+	<key>local play_times = %@  -- Repeat Times</key>
+	<string>local play_times = %@  -- количество повторов (Repeat Times)</string>
+	<key>of</key>
+	<string>/</string>
+	<key>photo</key>
+	<string>Добавить фото</string>
+	<key>photos</key>
+	<string>Добавить фото</string>
+	<key>pt</key>
+	<string>pt</string>
+	<key>the value "%@" of key "%@" is invalid.</key>
+	<string>Значение "%@" и ключ "%@" недействительны.</string>
+	<key>v1.0</key>
+	<string>v1.0</string>
+</dict>
+</plist>

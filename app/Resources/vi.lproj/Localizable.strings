@@ -1,0 +1,1638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>
+
+Test finished.
+</key>
+	<string>
+
+Đã kết thúc việc gỡ lỗi.
+</string>
+	<key>
+Ready.
+</key>
+	<string>
+Sẵn sàng.
+</string>
+	<key>
+Syntax check passed, testing...
+
+</key>
+	<string>
+Kiểm tra ngữ pháp đã hoàn tất, đang gỡ lỗi...
+
+</string>
+	<key>
+Testing %@...
+</key>
+	<string>
+Gỡ lỗi %@...
+</string>
+	<key>"%@"</key>
+	<string>"%@"</string>
+	<key>"Home Entries" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>“Thư mục chính” đã bị tắt. Bạn có thể bật lại nó trong “Thêm &gt; Cài đặt người dùng”.</string>
+	<key>"RSS Feed" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>Chức năng “Đăng ký RSS” đã bị tắt. Bạn có thể bật lại nó trong mục “Thêm &gt; Cài đặt người dùng”.</string>
+	<key>%@
+
+Created at: %@
+Modified at: %@</key>
+	<string>%@
+
+Được tạo vào %@
+Đã sửa vào %@</string>
+	<key>%@
+%@</key>
+	<string>%@
+%@</string>
+	<key>%@
+%@: %@</key>
+	<string>%@
+%@: %@</string>
+	<key>%@
+(%@ on disk)</key>
+	<string>%@
+(%@ on disk)</string>
+	<key>%@ stored.</key>
+	<string>%@ đã được lưu.</string>
+	<key>%@, %@ free</key>
+	<string>%@ và %@ có sẵn</string>
+	<key>%d Day </key>
+	<string>%d Ngày</string>
+	<key>%d Days </key>
+	<string>%d Ngày</string>
+	<key>%d Hour </key>
+	<string>%d Giờ</string>
+	<key>%d Hours </key>
+	<string>%d Giờ</string>
+	<key>%d items</key>
+	<string>Mục %d</string>
+	<key>%lu Application(s) selected.</key>
+	<string>Ứng dụng %lu đã được chọn.</string>
+	<key>%lu Selected</key>
+	<string>%lu đã được chọn.</string>
+	<key>%lu items</key>
+	<string>%lu Số mục</string>
+	<key>%lu tables</key>
+	<string>Bảng dữ liệu của %lu.</string>
+	<key>%lu/%lu</key>
+	<string>%lu/%lu</string>
+	<key>(0)</key>
+	<string>(0)</string>
+	<key>(0/%d)</key>
+	<string>(0/%d)</string>
+	<key>(Un)Comment</key>
+	<string>Chuyển đổi chú thích</string>
+	<key>...</key>
+	<string>...</string>
+	<key>/private/var/mobile</key>
+	<string>/private/var/mobile</string>
+	<key>0/0</key>
+	<string>0/0</string>
+	<key>1 item</key>
+	<string>1 mục</string>
+	<key>3+2 touches to enter/exit fullscreen.</key>
+	<string>Nhấp đúp bằng ba ngón tay để chuyển sang/chuyển ra chế độ toàn màn hình.</string>
+	<key>A directory with nothing inside.</key>
+	<string>Thư mục trống.</string>
+	<key>A regular lua file from template. (text/lua)</key>
+	<string>Tạo tập tin Lua thông thường từ mẫu. (text/lua)</string>
+	<key>A soft reboot is used by default.</key>
+	<string>Mặc định sử dụng khởi động lại mềm.</string>
+	<key>About</key>
+	<string>Về</string>
+	<key>Access Denied</key>
+	<string>Truy cập bị từ chối</string>
+	<key>Access Restricted</key>
+	<string>Truy cập bị hạn chế</string>
+	<key>Access denied.</key>
+	<string>Truy cập bị từ chối.</string>
+	<key>Accessory Keyboard</key>
+	<string>Bàn phím phụ trợ</string>
+	<key>Actions</key>
+	<string>Thao tác</string>
+	<key>Agree</key>
+	<string>Đồng ý</string>
+	<key>Album</key>
+	<string>Album ảnh</string>
+	<key>Aliyun gateway error: %@</key>
+	<string>Lỗi ở cổng mạng Aliyun: %@.</string>
+	<key>All user defaults will be removed, but your file will not be deleted.
+This operation cannot be revoked.</key>
+	<string>Tất cả cài đặt ứng dụng sẽ được đặt lại, nhưng tài liệu hướng dẫn người dùng và dữ liệu sẽ không bị xóa.
+Thao tác này không thể hủy bỏ.</string>
+	<key>Allowed file extensions: %@.</key>
+	<string>Các phần mở rộng tập tin được chấp nhận: %@.</string>
+	<key>An empty regular file.</key>
+	<string>Tập tin trống thông thường.</string>
+	<key>An empty regular text file. (text/plain)</key>
+	<string>Tập tin văn bản thông thường trống. (text/plain)</string>
+	<key>Application</key>
+	<string>Ứng dụng</string>
+	<key>Application List</key>
+	<string>Danh sách ứng dụng</string>
+	<key>Applications</key>
+	<string>Ứng dụng</string>
+	<key>Apply Recursively</key>
+	<string>Áp dụng một cách lồng nhau</string>
+	<key>Applying changes. This may take a while.</key>
+	<string>Đang áp dụng thay đổi. Việc này có thể mất một lúc.</string>
+	<key>Archive</key>
+	<string>Lưu trữ</string>
+	<key>Archive %@ to "%@"</key>
+	<string>Lưu trữ %@ thành %@.</string>
+	<key>Archive %@?</key>
+	<string>Lưu trữ %@?</string>
+	<key>Archive Confirm</key>
+	<string>Xác nhận lưu trữ</string>
+	<key>Archiving process terminated: User interrupt occurred.</key>
+	<string>Quá trình lưu trữ đã kết thúc: Người dùng đã chấm dứt thao tác.</string>
+	<key>Ask you for a choice.</key>
+	<string>Hỏi người dùng chọn lựa.</string>
+	<key>Author</key>
+	<string>Tác giả</string>
+	<key>Author: %@</key>
+	<string>Tác giả: %@</string>
+	<key>Auto Capitalization</key>
+	<string>Chuyển sang chữ in hoa tự động</string>
+	<key>Auto Correction</key>
+	<string>Sửa lỗi tự động</string>
+	<key>Auto Fullscreen</key>
+	<string>Chế độ toàn màn hình tự động</string>
+	<key>Auto Indent</key>
+	<string>Dấu nháy tự động</string>
+	<key>Auto Insert Brackets</key>
+	<string>Điền khung đóng tự động</string>
+	<key>Auto Word Wrap</key>
+	<string>Đổi dòng tự động</string>
+	<key>Background services could not be stopped. Try again shortly.</key>
+	<string>Chưa thể dừng các dịch vụ nền. Vui lòng thử lại sau.</string>
+	<key>Backspace Key</key>
+	<string>Phím Backspace</string>
+	<key>Basic</key>
+	<string>Cơ bản</string>
+	<key>Boot Script</key>
+	<string>Các mục khởi động khi máy tính bật lên</string>
+	<key>Boot script path has been copied to the pasteboard.</key>
+	<string>Đường dẫn của mục khởi động đã được sao chép vào bảng điều khiển.</string>
+	<key>Bright +</key>
+	<string>Độ sáng +</string>
+	<key>Bright -</key>
+	<string>Độ sáng -</string>
+	<key>Builtin Lua</key>
+	<string>Lua tích hợp</string>
+	<key>Bundle ID</key>
+	<string>Mã định danh Bundle</string>
+	<key>Bundle Path</key>
+	<string>Đường dẫn tệp Bundle</string>
+	<key>Buy</key>
+	<string>Mua hàng</string>
+	<key>Calculating...
+</key>
+	<string>Đang tính toán...
+</string>
+	<key>Cancel</key>
+	<string>Hủy bỏ</string>
+	<key>Cannot check update: %@</key>
+	<string>Không thể kiểm tra cập nhật: %@</string>
+	<key>Cannot clean temporarily XPP Bundle: "%@", reason: %@.</key>
+	<string>Không thể xóa các tập tin tạm thời của XPP: %@. Lý do lỗi: %@.</string>
+	<key>Cannot connect to video device.</key>
+	<string>Không thể kết nối với thiết bị video.</string>
+	<key>Cannot create archive file "%@".</key>
+	<string>Không thể tạo tập tin nén "%@".</string>
+	<key>Cannot create destination directory "%@".</key>
+	<string>Không thể tạo thư mục đích "%@".</string>
+	<key>Cannot create file "%@".</key>
+	<string>Không thể tạo tập tin %@.</string>
+	<key>Cannot create file "%@": %@.</key>
+	<string>Không thể tạo tệp “%@”: %@.</string>
+	<key>Cannot create temporarily directory "%@".</key>
+	<string>Không thể tạo thư mục tạm thời "%@".</string>
+	<key>Cannot create temporarily file "%@".
+%@</key>
+	<string>Không thể tạo tập tin tạm thời "%@".
+%@</string>
+	<key>Cannot decompress data.</key>
+	<string>Không thể giải nén dữ liệu.</string>
+	<key>Cannot decompress raw data.</key>
+	<string>Không thể giải nén dữ liệu gốc.</string>
+	<key>Cannot download from url "%@".
+%@</key>
+	<string>Không thể tải xuống từ URL "%@".
+%@</string>
+	<key>Cannot encrypt: %@</key>
+	<string>Không thể mã hóa: %@</string>
+	<key>Cannot extract package, which may be a corrupted archive.</key>
+	<string>Không thể giải nén gói cài đặt; có lẽ gói đó đã bị hỏng.</string>
+	<key>Cannot find QR Code in the image.</key>
+	<string>Không tìm thấy mã QR trong hình ảnh.</string>
+	<key>Cannot find control file "%@".</key>
+	<string>Không tìm thấy tệp thông tin kiểm soát “%@”.</string>
+	<key>Cannot find log file "%@".</key>
+	<string>Không tìm thấy tập tin nhật ký "%@".</string>
+	<key>Cannot find top-level XPP from "%@".</key>
+	<string>Không thể tải lên dự án XPP ở cấp độ cao nhất: “%@”.</string>
+	<key>Cannot generate code snippet because template table field "output" is undefined or empty.</key>
+	<string>Không thể tạo ra đoạn mã nguồn, vì trường “output” trong mẫu chưa được định nghĩa hoặc trống.</string>
+	<key>Cannot generate code snippet: unknown error.</key>
+	<string>Không thể tạo ra đoạn mã nguồn: Lỗi không rõ nguyên nhân. Có lẽ tập tin đó không phải là mẫu đoạn mã nguồn hợp lệ.</string>
+	<key>Cannot launch inspector process.</key>
+	<string>Không thể khởi động quy trình chiếm quyền truy cập.</string>
+	<key>Cannot launch installer process.</key>
+	<string>Không thể khởi động quá trình cài đặt.</string>
+	<key>Cannot launch script: %@</key>
+	<string>Không thể khởi chạy script: %@</string>
+	<key>Cannot load image from cache: %@</key>
+	<string>Không thể tải hình ảnh từ bộ nhớ đệm: %@</string>
+	<key>Cannot load movie "%@": %@</key>
+	<string>Không thể tải video "%@": %@.</string>
+	<key>Cannot move temporarily file "%@" to "%@".
+%@</key>
+	<string>Không thể di chuyển tập tin tạm thời "%@" đến "%@".
+%@</string>
+	<key>Cannot open "%@".</key>
+	<string>Không thể mở "%@".</string>
+	<key>Cannot open archive file "%@".</key>
+	<string>Không thể mở tập tin nén "%@".</string>
+	<key>Cannot open control file "%@".</key>
+	<string>Không thể mở tập tin thông tin kiểm soát “%@”.</string>
+	<key>Cannot open file "%@" for writing.</key>
+	<string>Không thể mở tệp để ghi dữ liệu vào “%@”.</string>
+	<key>Cannot open log file "%@".</key>
+	<string>Không thể mở tập tin nhật ký "%@".</string>
+	<key>Cannot open url "%@".</key>
+	<string>Không thể mở URL "%@".</string>
+	<key>Cannot open: "%@"</key>
+	<string>Không thể mở: "%@"</string>
+	<key>Cannot overwrite file "%@".
+%@</key>
+	<string>Không thể ghi đè lên tập tin "%@".
+%@</string>
+	<key>Cannot parse and override specific script: "%@".</key>
+	<string>Không thể phân tích và thay thế tập tin script được chỉ định: “%@”.</string>
+	<key>Cannot parse log with UTF-8 encoding: "%@".</key>
+	<string>Không thể phân tích log dưới dạng mã UTF-8: “%@”.</string>
+	<key>Cannot parse text with UTF-8 encoding: "%@".</key>
+	<string>Không thể phân tích văn bản dưới dạng mã UTF-8: “%@”.</string>
+	<key>Cannot perform operation "%@" on Pasteboard URL "%@".</key>
+	<string>Không thể thực hiện thao tác “%@”: Liên kết clipboard “%@”.</string>
+	<key>Cannot process archive file "%@" (0x%02x).</key>
+	<string>Không thể xử lý tập tin nén “%@” (0x%02x).</string>
+	<key>Cannot read "%@" (error: %@).</key>
+	<string>Không thể đọc “%@” (Lỗi: %@).</string>
+	<key>Cannot read "%@" from inspector process.</key>
+	<string>Không thể đọc “%@” từ quá trình có quyền truy cập.</string>
+	<key>Cannot read archive file "%@".</key>
+	<string>Không thể đọc tập tin nén "%@".</string>
+	<key>Cannot read archive file "%@": Password protected archive is not supported.</key>
+	<string>Không thể đọc tập tin nén “%@”: Không hỗ trợ việc bảo vệ tập tin bằng mật khẩu.</string>
+	<key>Cannot read image data, invalid image?</key>
+	<string>Không thể đọc được hình ảnh; vui lòng kiểm tra xem hình ảnh có hợp lệ hay không.</string>
+	<key>Cannot read or parse specific script: "%@".</key>
+	<string>Không thể đọc hoặc phân tích tập tin script được chỉ định: “%@”.</string>
+	<key>Cannot read template "%@".</key>
+	<string>Không thể đọc mẫu %@.</string>
+	<key>Cannot recognize the format of archive file "%@".</key>
+	<string>Không thể nhận diện định dạng tệp lưu trữ “%@”.</string>
+	<key>Cannot resolve selected group.</key>
+	<string>Không thể phân tích nhóm người dùng được chọn.</string>
+	<key>Cannot resolve selected owner.</key>
+	<string>Không thể phân tích chủ sở hữu được chọn.</string>
+	<key>Cannot restart daemon: %@</key>
+	<string>Không thể khởi động lại tiến trình chạy nền: %@.</string>
+	<key>Cannot save changes: %@</key>
+	<string>Không thể lưu các thay đổi: %@</string>
+	<key>Cannot save the interface language.</key>
+	<string>Không thể lưu ngôn ngữ giao diện.</string>
+	<key>Cannot select more points.</key>
+	<string>Không thể chọn thêm các mục nữa.</string>
+	<key>Cannot select script: %@</key>
+	<string>Không thể chọn script: %@</string>
+	<key>Cannot stop script: %@</key>
+	<string>Không thể dừng script: %@</string>
+	<key>Cannot sync with daemon: %@</key>
+	<string>Không thể đồng bộ hóa với tiến trình nền: %@</string>
+	<key>Canvas locked, it cannot be moved or zoomed.</key>
+	<string>Bảng vẽ đã bị khóa, không thể di chuyển hoặc thay đổi kích thước.</string>
+	<key>Canvas reset.</key>
+	<string>Bảng vẽ đã được đặt lại.</string>
+	<key>Canvas unlocked.</key>
+	<string>Bảng vẽ đã được mở khóa.</string>
+	<key>Case Sensitive</key>
+	<string>Phân biệt chữ hoa và chữ thường</string>
+	<key>Centralized gestures and button management for iOS.</key>
+	<string>Tiện ích quản lý các cử chỉ và thao tác nút trên iOS.</string>
+	<key>Character Count</key>
+	<string>Số ký tự</string>
+	<key>Check Update</key>
+	<string>Kiểm tra cập nhật</string>
+	<key>Choose an package operation for "%@".</key>
+	<string>Vui lòng chọn một phương thức cài đặt cho “%@”.</string>
+	<key>Clean All</key>
+	<string>Xóa toàn bộ thiết bị</string>
+	<key>Clean Application Data</key>
+	<string>Xóa dữ liệu ứng dụng</string>
+	<key>Clean GPS Caches</key>
+	<string>Đang xóa bộ nhớ đệm GPS</string>
+	<key>Clean Now</key>
+	<string>Dọn dẹp ngay lập tức</string>
+	<key>Clean UI Caches</key>
+	<string>Xóa bộ nhớ đệm UI</string>
+	<key>Clean all the data of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>Xóa toàn bộ dữ liệu của ứng dụng "%@"?
+Thao tác này không thể hủy bỏ.</string>
+	<key>Clean failed: %@</key>
+	<string>Thao tác xóa thất bại: %@</string>
+	<key>Clean succeed: %@</key>
+	<string>Thao tác xóa thành công: %@</string>
+	<key>Clean the GPS caches of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>Xóa toàn bộ bộ nhớ đệm vị trí địa lý của ứng dụng "%@"?
+Thao tác này không thể hủy bỏ.</string>
+	<key>Clear</key>
+	<string>Xóa sạch</string>
+	<key>Clear Confirm</key>
+	<string>Xóa xác nhận</string>
+	<key>Clear Now</key>
+	<string>Xóa ngay lập tức</string>
+	<key>Clear Pasteboard</key>
+	<string>Xóa nội dung trong bảng cắt dán</string>
+	<key>Clear all history?
+This operation cannot be revoked.</key>
+	<string>Xóa toàn bộ lịch sử?
+Thao tác này không thể hủy bỏ.</string>
+	<key>Close</key>
+	<string>Đóng</string>
+	<key>Close Remote Access</key>
+	<string>Đóng điều khiển từ xa</string>
+	<key>Close the app from the app switcher and open it again to continue.</key>
+	<string>Đóng ứng dụng từ trình chuyển đổi ứng dụng, rồi mở lại để tiếp tục.</string>
+	<key>Code Snippets</key>
+	<string>Đoạn mã nguồn</string>
+	<key>Code Viewer</key>
+	<string>Trình xem mã nguồn</string>
+	<key>Color</key>
+	<string>Màu sắc</string>
+	<key>Command exit with code: %@</key>
+	<string>Lệnh đã kết thúc: %@</string>
+	<key>Complie and encrypt "%@"?
+Encrypted script will be saved to current directory.</key>
+	<string>Biên dịch và mã hóa "%@"?
+Script mã hóa sẽ được lưu trong thư mục hiện tại.</string>
+	<key>Configure</key>
+	<string>Cấu hình</string>
+	<key>Configure this XPP Bundle requires XXT version greater than or equal to %@, not %@.
+You can upgrade to the latest release in "More" &gt; "About" &gt; "Check Update".</key>
+	<string>Để cấu hình gói script này, phiên bản XXT cần ít nhất là %@; giá trị %@ hiện tại không được hỗ trợ.
+Bạn có thể thử cập nhật lên phiên bản mới nhất tại “Thêm” &gt; “Về” &gt; “Kiểm tra cập nhật”.</string>
+	<key>Configure this XPP Bundle requires iOS version between (%@, %@), not %@.
+You can find the required iOS version in extended item properties.</key>
+	<string>Để cấu hình gói script này cần phiên bản iOS (%@, %@), không hỗ trợ giá trị hiện tại %@.
+Bạn có thể kiểm tra phiên bản iOS bắt buộc trong thuộc tính mở rộng của dự án.</string>
+	<key>Confirm</key>
+	<string>Xác nhận</string>
+	<key>Confirm Again</key>
+	<string>Xác nhận lại</string>
+	<key>Connect to Wi-fi network.</key>
+	<string>Vui lòng kết nối với mạng Wi-Fi.</string>
+	<key>Connect to the update server...</key>
+	<string>Kết nối với máy chủ cập nhật...</string>
+	<key>Connecting...</key>
+	<string>Đang kết nối...</string>
+	<key>Console</key>
+	<string>Màn hình đầu cuối</string>
+	<key>Contact</key>
+	<string>Liên hệ</string>
+	<key>Container Path</key>
+	<string>Đường dẫn container</string>
+	<key>Contents</key>
+	<string>Nội dung</string>
+	<key>Continue</key>
+	<string>Tiếp tục</string>
+	<key>Continue Anyway</key>
+	<string>Tiếp tục</string>
+	<key>Continue as Archive</key>
+	<string>Tiếp tục như một tập tin nén</string>
+	<key>Continue in Safari</key>
+	<string>Tiếp tục sử dụng trong Safari.</string>
+	<key>Copied to the pasteboard.</key>
+	<string>Đã sao chép vào bảng clipboard.</string>
+	<key>Copy</key>
+	<string>Sao chép</string>
+	<key>Copy %@</key>
+	<string>Sao chép %@</string>
+	<key>Copy Path</key>
+	<string>Sao chép đường dẫn</string>
+	<key>Copyright</key>
+	<string>Bản quyền</string>
+	<key>Could not connect to the daemon.</key>
+	<string>Không thể kết nối với tiến trình nền.</string>
+	<key>Could not connect to the daemon: %@</key>
+	<string>Không thể kết nối với tiến trình nền: %@</string>
+	<key>Counting</key>
+	<string>Đếm số lần</string>
+	<key>Create Failed</key>
+	<string>Tạo thất bại</string>
+	<key>Create Item</key>
+	<string>Tạo mục</string>
+	<key>Create Link at "%@"</key>
+	<string>Tạo liên kết đến "%@"</string>
+	<key>Create Package</key>
+	<string>Tạo gói cài đặt</string>
+	<key>Create Snippet</key>
+	<string>Tạo đoạn mã nguồn</string>
+	<key>Created At</key>
+	<string>Được tạo vào</string>
+	<key>Created at %@.</key>
+	<string>Được tạo vào %@.</string>
+	<key>Creation Failed</key>
+	<string>Tạo thất bại</string>
+	<key>Current</key>
+	<string>Hiện tại</string>
+	<key>Current Configuration File</key>
+	<string>Tệp cấu hình hiện tại</string>
+	<key>Current Document Directory</key>
+	<string>Thư mục tài liệu hiện tại</string>
+	<key>Current Script</key>
+	<string>Script hiện tại</string>
+	<key>Current path has been copied to the pasteboard.</key>
+	<string>Đường dẫn hiện tại đã được sao chép vào bảng nhớ tạm.</string>
+	<key>DIR</key>
+	<string>DIR</string>
+	<key>Daemon</key>
+	<string>daemon</string>
+	<key>Daemon Restarted</key>
+	<string>Tiến trình chạy nền đã được khởi động lại</string>
+	<key>Daemon Running</key>
+	<string>daemon đang chạy</string>
+	<key>Daemon Unreachable</key>
+	<string>daemon không phản hồi</string>
+	<key>Database Viewer</key>
+	<string>Trình xem cơ sở dữ liệu</string>
+	<key>Debugger</key>
+	<string>Trình gỡ lỗi</string>
+	<key>Decompressing terminated unexpectedly.</key>
+	<string>Quá trình giải nén bị ngắt kết thúc.</string>
+	<key>Delete</key>
+	<string>Xóa</string>
+	<key>Delete "%@"?
+This operation cannot be revoked.</key>
+	<string>Xóa "%@"?
+Thao tác này không thể hủy bỏ.</string>
+	<key>Delete %@?
+This operation cannot be revoked.</key>
+	<string>Xóa %@?
+Thao tác này không thể hủy.</string>
+	<key>Delete Confirm</key>
+	<string>Xác nhận xóa</string>
+	<key>Deleting "%@"</key>
+	<string>Xóa "%@"</string>
+	<key>Deleting %@</key>
+	<string>Xóa %@</string>
+	<key>Description</key>
+	<string>Mô tả</string>
+	<key>Detail</key>
+	<string>Chi tiết</string>
+	<key>Device</key>
+	<string>Thiết bị</string>
+	<key>Device Info</key>
+	<string>Thông tin thiết bị</string>
+	<key>Device Model</key>
+	<string>Mô hình</string>
+	<key>Device Name</key>
+	<string>Tên thiết bị</string>
+	<key>Device Type</key>
+	<string>Loại thiết bị</string>
+	<key>Device-specific Directory</key>
+	<string>Thư mục riêng cho thiết bị</string>
+	<key>Directories and Ports</key>
+	<string>Thư mục và cổng</string>
+	<key>Directories are being migrated. Please wait.</key>
+	<string>Đang di chuyển thư mục. Vui lòng chờ.</string>
+	<key>Directories are being migrated. Try again after migration finishes.</key>
+	<string>Đang di chuyển thư mục. Hãy thử lại sau khi hoàn tất.</string>
+	<key>Directory</key>
+	<string>Thư mục</string>
+	<key>Disable this feature to ignore all shortcut events that can launch or stop selected script.</key>
+	<string>Việc tắt các chức năng trên sẽ khiến tất cả các phím tắt tích hợp và các sự kiện liên quan đến Activator bị bỏ qua.</string>
+	<key>Discard all changes and reset the canvas?</key>
+	<string>Hủy bỏ tất cả các thay đổi và khôi phục lại bảng vẽ?</string>
+	<key>Discovery Port</key>
+	<string>Cổng phát hiện</string>
+	<key>Dismiss</key>
+	<string>Bỏ qua</string>
+	<key>Do you want to quit XXTouch? 
+If you do not agree to our "Terms Of Service", you cannot continue using our application.</key>
+	<string>Bạn có chắc chắn muốn rời khỏi XXTouch không?
+Nếu bạn không đồng ý với thỏa thuận dịch vụ của chúng tôi, bạn sẽ không thể tiếp tục sử dụng ứng dụng của chúng tôi.</string>
+	<key>Documents</key>
+	<string>Tài liệu</string>
+	<key>Done</key>
+	<string>Hoàn tất</string>
+	<key>Download</key>
+	<string>Tải xuống</string>
+	<key>Download "%@" from "%@".</key>
+	<string>Tải xuống “%@” từ “%@”.</string>
+	<key>Download Failed</key>
+	<string>Tải xuống thất bại</string>
+	<key>Download Finished</key>
+	<string>Tải xuống hoàn tất</string>
+	<key>Download Times</key>
+	<string>Số lần tải xuống</string>
+	<key>Download Times: %lu</key>
+	<string>Số lần tải về: %lu</string>
+	<key>Download cancelled: Certificate not trusted.</key>
+	<string>Việc tải về đã bị hủy: Chứng chỉ không đáng tin cậy.</string>
+	<key>Download terminated, unsupported server response: %@ (%ld).</key>
+	<string>Việc tải xuống bị ngắt kết nối; phản hồi từ máy chủ không được hỗ trợ: %@ (%ld).</string>
+	<key>Download terminated: User interrupt occurred.</key>
+	<string>Việc tải xuống đã bị dừng: Người dùng đã chấm dứt thao tác.</string>
+	<key>Drag &amp; Drop 📌</key>
+	<string>Dời vị trí bằng cách kéo 📌</string>
+	<key>Drop to parent directory</key>
+	<string>Di chuyển lên thư mục cấp trên</string>
+	<key>Edit</key>
+	<string>Chỉnh sửa</string>
+	<key>Edit Upon Creating</key>
+	<string>Sửa đổi sau khi tạo dự án</string>
+	<key>Editing any properties in this section is not supported.</key>
+	<string>Hiện tại chưa hỗ trợ thay đổi bất kỳ thuộc tính nào trong khu vực này.</string>
+	<key>Empty response.</key>
+	<string>Dữ liệu phản hồi là trống.</string>
+	<key>Empty server response (%@).</key>
+	<string>Dữ liệu phản hồi từ máy chủ trống rỗng (%@).</string>
+	<key>Enable "Soft Tabs" to insert spaces instead of a tab character when you press the Tab key.</key>
+	<string>Kích hoạt chức năng “Giang dòng mềm”: Khi nhấn phím Tab, sẽ có một số khoảng trắng được chèn vào thay vì dấu giang dòng (\t).</string>
+	<key>Enable Boot Script</key>
+	<string>Kích hoạt chức năng khởi động tự động khi máy tính khởi động</string>
+	<key>Enable Shortcut</key>
+	<string>Kích hoạt phím tắt</string>
+	<key>Encoding</key>
+	<string>Mã hóa</string>
+	<key>Encrypt</key>
+	<string>Mã hóa</string>
+	<key>Encrypt "%@" to "%@"</key>
+	<string>Mã hóa “%@” thành “%@”</string>
+	<key>Encrypt Confirm</key>
+	<string>Xác nhận mã hóa</string>
+	<key>Enter a directory, and tap the "Select" button.</key>
+	<string>Đi vào thư mục, sau đó nhấn nút “Chọn”.</string>
+	<key>Error</key>
+	<string>Lỗi</string>
+	<key>Error Log</key>
+	<string>Nhật ký lỗi</string>
+	<key>Error code: %d</key>
+	<string>Mã lỗi: %d</string>
+	<key>Esc Key</key>
+	<string>Phím Esc</string>
+	<key>Everyone</key>
+	<string>Bất kỳ ai</string>
+	<key>Execute</key>
+	<string>Thực thi</string>
+	<key>Expired At</key>
+	<string>Hết hạn</string>
+	<key>Extended</key>
+	<string>Mở rộng</string>
+	<key>External Installer</key>
+	<string>Trình cài đặt từ bên ngoài</string>
+	<key>FIL</key>
+	<string>FIL</string>
+	<key>FLEX</key>
+	<string>FLEX</string>
+	<key>Failed to clean: %@</key>
+	<string>Không thể xóa dữ liệu: %@</string>
+	<key>Feedback</key>
+	<string>Phản hồi</string>
+	<key>File "%@" already exists.</key>
+	<string>Tập tin "%@" đã tồn tại.</string>
+	<key>File "%@" can't be configured because its configuration file can't be found or loaded.</key>
+	<string>Tập tin %@ không thể được cấu hình, vì không thể tìm thấy và tải tập tin cấu hình của nó.</string>
+	<key>File "%@" can't be configured because its configurator can't be found.</key>
+	<string>Tập tin “%@” không thể được cấu hình, vì không tìm thấy công cụ cấu hình cho nó.</string>
+	<key>File "%@" can't be edited because its editor can't be found.</key>
+	<string>Tập tin “%@” không thể được chỉnh sửa, vì không tìm thấy công cụ chỉnh sửa cho nó.</string>
+	<key>File "%@" exists, overwrite or rename it?</key>
+	<string>Tập tin “%@” tồn tại; có muốn thay thế hay đổi tên nó không?</string>
+	<key>File "%@" saved.</key>
+	<string>Tập tin %@ đã được lưu.</string>
+	<key>File Explorer</key>
+	<string>Trình duyệt tệp</string>
+	<key>File System</key>
+	<string>Hệ thống tập tin</string>
+	<key>File Transfer Port</key>
+	<string>Cổng truyền tệp</string>
+	<key>File transfers are still in progress. Try again shortly.</key>
+	<string>Quá trình truyền tệp chưa kết thúc. Vui lòng thử lại sau.</string>
+	<key>Filename</key>
+	<string>Tên tệp</string>
+	<key>Files</key>
+	<string>Tệp</string>
+	<key>Files left in the old directory will be merged into the current directory.</key>
+	<string>Các tệp còn lại trong thư mục cũ sẽ được hợp nhất vào thư mục hiện tại.</string>
+	<key>Find</key>
+	<string>Tìm kiếm</string>
+	<key>Font</key>
+	<string>Phông chữ</string>
+	<key>Font Family</key>
+	<string>Phông chữ</string>
+	<key>Font Size</key>
+	<string>Kích thước phông chữ</string>
+	<key>Format</key>
+	<string>Định dạng</string>
+	<key>From "%@"</key>
+	<string>Đến từ "%@"</string>
+	<key>General</key>
+	<string>Chung</string>
+	<key>Generate Available Ports</key>
+	<string>Tạo các cổng khả dụng</string>
+	<key>Generated code snippet has been saved to "%@".</key>
+	<string>Đoạn mã được tạo ra đã được lưu vào “%@”.</string>
+	<key>Group</key>
+	<string>Nhóm</string>
+	<key>Hard Reboot</key>
+	<string>Khởi động lại toàn bộ</string>
+	<key>Hardware Keys</key>
+	<string>Các phím phần cứng</string>
+	<key>Help</key>
+	<string>Hỗ trợ</string>
+	<key>Here is our new script market.</key>
+	<string>Chào mừng bạn ghé thăm cửa hàng script mới của chúng tôi.</string>
+	<key>Hide</key>
+	<string>Ẩn</string>
+	<key>Hide Common Extensions</key>
+	<string>Ẩn phần mở rộng phổ biến</string>
+	<key>Hide Dot Files</key>
+	<string>Ẩn tệp ẩn</string>
+	<key>Home</key>
+	<string>Trang chủ</string>
+	<key>Home Button</key>
+	<string>Phím Home</string>
+	<key>I Agree</key>
+	<string>Tôi đồng ý</string>
+	<key>I Agree To "Terms Of Service (XXTouch)".</key>
+	<string>Tôi đồng ý với “Thỏa thuận dịch vụ XXTouch”.</string>
+	<key>If "Infinite Repeat" is enabled, "Repeat Times" will make no sense.</key>
+	<string>Nếu chế độ “vòng lặp vô hạn” được kích hoạt, thì thông số “số lần lặp” sẽ không có tác dụng.</string>
+	<key>Ignore this version</key>
+	<string>Bỏ qua phiên bản này</string>
+	<key>Image Viewer</key>
+	<string>Trình xem ảnh</string>
+	<key>Image(s) imported, %lu succeed, %lu failed.</key>
+	<string>Hình ảnh đã được nhập vào; %lu hình ảnh thành công, %lu hình ảnh thất bại.</string>
+	<key>Indent Wrapped Lines</key>
+	<string>Định dạng dòng và khoảng trắng</string>
+	<key>Infinite Repeat</key>
+	<string>Vòng lặp vô hạn</string>
+	<key>Information</key>
+	<string>Thông tin</string>
+	<key>Install</key>
+	<string>Cài đặt</string>
+	<key>Install via %@</key>
+	<string>Cài đặt thông qua %@</string>
+	<key>Installer</key>
+	<string>Chương trình cài đặt</string>
+	<key>Installer process returned non-zero code (%d).</key>
+	<string>Quá trình cài đặt trả về mã lỗi (%d).</string>
+	<key>Instant View / Run</key>
+	<string>Xem ngay lập tức</string>
+	<key>Integer (1 ~ %ld)</key>
+	<string>Số nguyên (1 ~ %ld).</string>
+	<key>Interface Viewer</key>
+	<string>Trình xem giao diện</string>
+	<key>Internal Shortcut</key>
+	<string>Các phím tắt tích hợp</string>
+	<key>Internal server error (%@).</key>
+	<string>Lỗi từ máy chủ nội bộ (%@).</string>
+	<key>Invalid RAW Data.</key>
+	<string>Dữ liệu gốc không hợp lệ.</string>
+	<key>Invalid XPP Bundle: "%@".</key>
+	<string>Gói script XPP không hợp lệ: “%@”.</string>
+	<key>Invalid package data.</key>
+	<string>Dữ liệu trong danh sách không hợp lệ.</string>
+	<key>Invalid url parameters.</key>
+	<string>Tham số URL không hợp lệ.</string>
+	<key>Issued to Devices</key>
+	<string>Thiết bị có quyền truy cập</string>
+	<key>Item %lu</key>
+	<string>Dự án %lu</string>
+	<key>Item Detail</key>
+	<string>Chi tiết về mục</string>
+	<key>Key Event</key>
+	<string>Sự kiện phím nhấn</string>
+	<key>Keyboard</key>
+	<string>Bàn phím</string>
+	<key>Keyboard Keys</key>
+	<string>Các phím trên bàn phím</string>
+	<key>Kind</key>
+	<string>Loại</string>
+	<key>LUA</key>
+	<string>LUA</string>
+	<key>Later</key>
+	<string>Sau này</string>
+	<key>Latest</key>
+	<string>Mới nhất</string>
+	<key>Latest Version</key>
+	<string>Phiên bản mới nhất</string>
+	<key>Launch</key>
+	<string>Khởi động</string>
+	<key>Launch / Stop Selected Script</key>
+	<string>Khởi động/đình chỉ script được chọn.</string>
+	<key>Launch Application</key>
+	<string>Khởi động ứng dụng</string>
+	<key>Launch Selected Script</key>
+	<string>Khởi chạy script được chọn</string>
+	<key>Launch or stop the selected script directly.</key>
+	<string>Khởi động hoặc dừng script đang được chọn.</string>
+	<key>Launcher</key>
+	<string>Chương trình khởi động</string>
+	<key>Layout</key>
+	<string>Bố cục</string>
+	<key>License Unlocked</key>
+	<string>Đã mở khóa (không giới hạn giấy phép)</string>
+	<key>Line Count</key>
+	<string>Tổng số dòng</string>
+	<key>Line Endings</key>
+	<string>Dấu chuyển dòng</string>
+	<key>Line Numbers</key>
+	<string>Số dòng</string>
+	<key>Link</key>
+	<string>Liên kết</string>
+	<key>Link %@ to "%@"</key>
+	<string>Kết nối %@ với "%@"</string>
+	<key>Linking process terminated: User interrupt occurred.</key>
+	<string>Quá trình kết nối đã chấm dứt: Người dùng đã chấm dứt thao tác.</string>
+	<key>Loading...</key>
+	<string>Đang tải dữ liệu...</string>
+	<key>Local Debugger</key>
+	<string>Trình gỡ lỗi cục bộ</string>
+	<key>Local time is not accurate.</key>
+	<string>Thời gian trên thiết bị bị lệch. Vui lòng vào “Cài đặt &gt; Chung &gt; Ngày và giờ” để điều chỉnh thời gian trên thiết bị.</string>
+	<key>Location</key>
+	<string>Vị trí</string>
+	<key>Location Select</key>
+	<string>Chọn vị trí địa lý</string>
+	<key>Log</key>
+	<string>Nhật ký</string>
+	<key>Log Port</key>
+	<string>Cổng nhật ký</string>
+	<key>Log Viewer</key>
+	<string>Trình xem nhật ký</string>
+	<key>Lua (*.lua)</key>
+	<string>Lua (*.lua, *.xui)</string>
+	<key>MAC Address</key>
+	<string>Địa chỉ MAC</string>
+	<key>Mac (CR)</key>
+	<string>Mac (CR)</string>
+	<key>Mac Classic</key>
+	<string>Mac Classic</string>
+	<key>Media Forward 2 Key</key>
+	<string>Bài hát tiếp theo trong phần multimedia 2</string>
+	<key>Media Forward Key</key>
+	<string>Bài hát trước trong phần đa phương tiện</string>
+	<key>Media Keys</key>
+	<string>Các nút điều khiển đa phương tiện</string>
+	<key>Media Play/Pause Key</key>
+	<string>Tạm dừng đa phương tiện</string>
+	<key>Media Rewind 2 Key</key>
+	<string>Bài hát trước trong phần multimedia 2</string>
+	<key>Media Rewind Key</key>
+	<string>Bài hát tiếp theo trong phần đa phương tiện</string>
+	<key>Merge Old Data</key>
+	<string>Hợp nhất dữ liệu cũ</string>
+	<key>Merging old data failed. Existing data has been restored.</key>
+	<string>Không thể hợp nhất dữ liệu cũ. Dữ liệu hiện có đã được khôi phục.</string>
+	<key>Mobile Configurator</key>
+	<string>Bộ cấu hình</string>
+	<key>Modified At</key>
+	<string>Được chỉnh sửa vào</string>
+	<key>More</key>
+	<string>Thêm</string>
+	<key>More...</key>
+	<string>Thêm nữa...</string>
+	<key>Move</key>
+	<string>Di chuyển</string>
+	<key>Move %@ to "%@"</key>
+	<string>Di chuyển %@ sang "%@"</string>
+	<key>Move Back to Legacy Directory</key>
+	<string>Chuyển về thư mục cũ</string>
+	<key>Move Failed</key>
+	<string>Thất bại khi di chuyển</string>
+	<key>Move to "%@"</key>
+	<string>Chuyển sang “%@”</string>
+	<key>Movie Player</key>
+	<string>Trình phát video</string>
+	<key>Moving back failed. The device-specific directory has been restored.</key>
+	<string>Không thể chuyển về thư mục cũ. Thư mục riêng cho thiết bị đã được khôi phục.</string>
+	<key>Moving process terminated: User interrupt occurred.</key>
+	<string>Quá trình di chuyển đã kết thúc: Người dùng đã chấm dứt thao tác.</string>
+	<key>Mute Button</key>
+	<string>Tắt tiếng</string>
+	<key>My Scripts</key>
+	<string>Các script của tôi</string>
+	<key>N/A</key>
+	<string>Không áp dụng</string>
+	<key>N/A
+(Not Available)</key>
+	<string>Không có
+(Không sử dụng được)</string>
+	<key>Name</key>
+	<string>Tên</string>
+	<key>Native Open</key>
+	<string>Mở trong nội bộ</string>
+	<key>Needs Respring</key>
+	<string>Cần đăng xuất</string>
+	<key>New Item</key>
+	<string>Dự án mới</string>
+	<key>New Version: %@</key>
+	<string>Phiên bản mới: %@</string>
+	<key>New version found: v%@
+Current version: v%@</key>
+	<string>Phát hiện phiên bản mới: v%@
+Phiên bản hiện tại: v%@</string>
+	<key>Next</key>
+	<string>Tiếp theo</string>
+	<key>No</key>
+	<string>Không</string>
+	<key>No Action</key>
+	<string>Không có hành động nào</string>
+	<key>No Result</key>
+	<string>Không có kết quả</string>
+	<key>No Scripts</key>
+	<string>Không có kịch bản</string>
+	<key>No action</key>
+	<string>Không có hành động nào</string>
+	<key>No description.</key>
+	<string>Chưa có mô tả.</string>
+	<key>No file can be found.
+Import file via File Sharing or iTunes.</key>
+	<string>Bạn vẫn chưa có tệp nào cả.
+Chia sẻ tập tin hoặc iTunes nhập tập tin.</string>
+	<key>No image
+Tap here to add</key>
+	<string>Không có hình ảnh
+Nhấp nhẹ vào đây để thêm</string>
+	<key>No item</key>
+	<string>Không có dự án nào</string>
+	<key>No script can be found.</key>
+	<string>Bạn chưa có bất kỳ script nào.</string>
+	<key>No symbol definition found for this language.</key>
+	<string>Không tìm thấy định nghĩa ký hiệu của ngôn ngữ hiện tại.</string>
+	<key>None</key>
+	<string>Không có</string>
+	<key>Not After</key>
+	<string>Thời hạn hết hiệu lực</string>
+	<key>Not Before</key>
+	<string>Thời điểm có hiệu lực</string>
+	<key>Nothing will be performed.</key>
+	<string>Không có gì xảy ra cả.</string>
+	<key>OK</key>
+	<string>Được</string>
+	<key>Object Viewer</key>
+	<string>Trình xem đối tượng</string>
+	<key>Off</key>
+	<string>Đóng</string>
+	<key>Old data has been merged.</key>
+	<string>Dữ liệu cũ đã được hợp nhất.</string>
+	<key>On</key>
+	<string>Kích hoạt</string>
+	<key>Online Documents</key>
+	<string>Tài liệu trực tuyến</string>
+	<key>Only regular file, directory and symbolic link are supported.</key>
+	<string>Chỉ hỗ trợ các tệp thông thường, thư mục và liên kết ký hiệu.</string>
+	<key>Open Remote Access</key>
+	<string>Mở điều khiển từ xa</string>
+	<key>Open URL</key>
+	<string>Mở URL</string>
+	<key>Open With</key>
+	<string>Cách mở tập tin</string>
+	<key>Open in Safari</key>
+	<string>Mở trong Safari.</string>
+	<key>Open with...</key>
+	<string>Cách mở tập tin...</string>
+	<key>Operation Failed</key>
+	<string>Thao tác thất bại</string>
+	<key>Operation aborted.</key>
+	<string>Thao tác đã kết thúc.</string>
+	<key>Operation completed.</key>
+	<string>Thao tác đã hoàn tất.</string>
+	<key>Operation failed (%d).</key>
+	<string>Thao tác thất bại (%d).</string>
+	<key>Operation succeed.</key>
+	<string>Thao tác thành công.</string>
+	<key>Original</key>
+	<string>Phiên bản gốc</string>
+	<key>Other</key>
+	<string>Khác</string>
+	<key>Others</key>
+	<string>Khác</string>
+	<key>Outdated</key>
+	<string>Đã hết hạn</string>
+	<key>Output</key>
+	<string>Kết quả</string>
+	<key>Overwrite</key>
+	<string>Đè lên</string>
+	<key>Overwrite Confirm</key>
+	<string>Xác nhận ghi đè</string>
+	<key>Overwrite Failed</key>
+	<string>Thất bại khi ghi đè</string>
+	<key>Owner</key>
+	<string>Chủ sở hữu</string>
+	<key>Package Operation</key>
+	<string>Thao tác với gói cài đặt</string>
+	<key>Paste</key>
+	<string>Dán</string>
+	<key>Paste %@ to "%@"</key>
+	<string>Dán %@ vào "%@"</string>
+	<key>Paste to "%@"</key>
+	<string>Dán nội dung vào “%@”</string>
+	<key>Pasteboard</key>
+	<string>Bảng nhớ tạm</string>
+	<key>Pasting process terminated: User interrupt occurred.</key>
+	<string>Quá trình dán đã kết thúc: Người dùng đã chấm dứt thao tác.</string>
+	<key>Path has been copied to the pasteboard.</key>
+	<string>Đường dẫn đã được sao chép vào bảng nhớ tạm.</string>
+	<key>Paths</key>
+	<string>Đường dẫn</string>
+	<key>Permission</key>
+	<string>Quyền hạn</string>
+	<key>Photos Library</key>
+	<string>Thư viện ảnh</string>
+	<key>Plain Text (*.txt)</key>
+	<string>Văn bản thông thường (*.txt)</string>
+	<key>Playback</key>
+	<string>Phát</string>
+	<key>Please confirm these information.
+
+The data source is provided by third party author. If you encounter a problem, please contact its author by the contact details under the previous page. Tap "Save" if you can make sure that the source is trusted.</key>
+	<string>Vui lòng xác nhận thông tin này.
+
+Nguồn dữ liệu này được cung cấp bởi tác giả bên thứ ba. Nếu bạn gặp bất kỳ vấn đề nào, vui lòng liên hệ với tác giả thông qua thông tin liên hệ ở phía dưới trang trước để giải quyết. Nếu bạn tin tưởng vào nguồn dữ liệu này, hãy nhấn “Lưu” để tiếp tục.</string>
+	<key>Please download this image from iCloud.</key>
+	<string>Vui lòng tải hình ảnh từ iCloud.</string>
+	<key>Please enter "CLEAR".</key>
+	<string>Vui lòng nhập “CLEAR”.</string>
+	<key>Please enter a valid configuration file path.</key>
+	<string>Vui lòng nhập đường dẫn tệp cấu hình hợp lệ.</string>
+	<key>Please enter a valid document directory.</key>
+	<string>Vui lòng nhập thư mục tài liệu hợp lệ.</string>
+	<key>Please enter a valid positive integer.</key>
+	<string>Vui lòng nhập một số nguyên dương hợp lệ.</string>
+	<key>Please read our "Terms Of Service" for more than 5 seconds, %ld seconds left.</key>
+	<string>Vui lòng đọc kỹ Thỏa thuận Dịch vụ của chúng tôi, ít nhất 5 giây. Còn %ld giây nữa.</string>
+	<key>Please select a directory.</key>
+	<string>Vui lòng chọn một thư mục.</string>
+	<key>Please setup "Mail" to send mail feedback directly.</key>
+	<string>Vui lòng cài đặt client email để gửi phản hồi trực tiếp.</string>
+	<key>Pop-up Menu</key>
+	<string>Menu hiện ra</string>
+	<key>Popular</key>
+	<string>Phổ biến</string>
+	<key>Ports</key>
+	<string>Cổng</string>
+	<key>Ports range from 10000 to 65535. Set discovery, file transfer or log ports to 0 to disable the service.</key>
+	<string>Cổng có thể nằm trong khoảng 10000 đến 65535. Đặt cổng phát hiện, truyền tệp hoặc nhật ký thành 0 để tắt dịch vụ tương ứng.</string>
+	<key>Position</key>
+	<string>Vị trí</string>
+	<key>Position &amp; Color</key>
+	<string>Vị trí và màu sắc</string>
+	<key>Power Button</key>
+	<string>Nút nguồn</string>
+	<key>Press "Home" button to quit.
+Tap to dismiss this notice.</key>
+	<string>Hãy nhấn nút trên màn hình chính để thoát ra.
+Nhấn nhẹ để bỏ qua thông báo này.</string>
+	<key>Press "Volume +"</key>
+	<string>Nhấn “Volume +”</string>
+	<key>Press "Volume -"</key>
+	<string>Nhấn “Volume -”</string>
+	<key>Press &amp; Hold "Volume +"</key>
+	<string>Nhấn giữ “Volume +”</string>
+	<key>Press &amp; Hold "Volume -"</key>
+	<string>Nhấn giữ “Volume -”</string>
+	<key>Preview</key>
+	<string>Xem trước</string>
+	<key>Property</key>
+	<string>Thuộc tính</string>
+	<key>Provider</key>
+	<string>Người cung cấp</string>
+	<key>QR Scan</key>
+	<string>Quét mã QR</string>
+	<key>QRCode</key>
+	<string>Mã QR</string>
+	<key>QRCode Scan</key>
+	<string>Quét mã QR</string>
+	<key>Quit</key>
+	<string>Rời khỏi</string>
+	<key>Quit Confirm</key>
+	<string>Xác nhận thoát</string>
+	<key>Quit Now</key>
+	<string>Rời khỏi ngay lập tức</string>
+	<key>Ranking</key>
+	<string>Điểm số</string>
+	<key>Read</key>
+	<string>Đọc</string>
+	<key>Read Only</key>
+	<string>Chế độ chỉ đọc</string>
+	<key>Reboot Device</key>
+	<string>Khởi động lại thiết bị</string>
+	<key>Reboot Now</key>
+	<string>Khởi động lại ngay lập tức</string>
+	<key>Reboot this device? The connection may be lost after restarting.</key>
+	<string>Khởi động lại thiết bị này? Kết nối có thể bị mất sau khi khởi động lại.</string>
+	<key>Recovery</key>
+	<string>Khôi phục</string>
+	<key>Rectangle</key>
+	<string>Hình chữ nhật</string>
+	<key>Recursively</key>
+	<string>Đệ quy</string>
+	<key>Redirect Confirm</key>
+	<string>Xác nhận chuyển hướng</string>
+	<key>Regular Expression</key>
+	<string>Biểu thức chính quy</string>
+	<key>Regular File</key>
+	<string>Tập tin thông thường</string>
+	<key>Regular Lua File</key>
+	<string>Tệp Lua thông thường</string>
+	<key>Regular Text File</key>
+	<string>Tệp văn bản thông thường</string>
+	<key>Remind me later</key>
+	<string>Nhắc tôi sau</string>
+	<key>Remind me tomorrow</key>
+	<string>Nhắc tôi vào ngày mai</string>
+	<key>Remote</key>
+	<string>Từ xa</string>
+	<key>Remote Access</key>
+	<string>Điều khiển từ xa</string>
+	<key>Remote address has been copied to the pasteboard.</key>
+	<string>Địa chỉ từ xa đã được sao chép vào bảng clipboard.</string>
+	<key>Remove after installation</key>
+	<string>Xóa gói cài đặt sau khi cài đặt thành công</string>
+	<key>Remove all logs in "%@"?</key>
+	<string>Xóa toàn bộ nhật ký trong “%@” chứ?</string>
+	<key>Remove all text in "%@"?</key>
+	<string>Xóa toàn bộ văn bản trong “%@” chứ?</string>
+	<key>Removing process terminated: User interrupt occurred.</key>
+	<string>Quá trình bị chấm dứt do người dùng chấm dứt thao tác.</string>
+	<key>Rename</key>
+	<string>Đổi tên</string>
+	<key>Repeat</key>
+	<string>Lặp lại</string>
+	<key>Repeat Times</key>
+	<string>Số lần lặp</string>
+	<key>Replace</key>
+	<string>Thay thế</string>
+	<key>Replace All</key>
+	<string>Thay thế tất cả</string>
+	<key>Replace Now</key>
+	<string>Thay thế ngay lập tức</string>
+	<key>Replace...</key>
+	<string>Thay thế…</string>
+	<key>Reset</key>
+	<string>Đặt lại</string>
+	<key>Reset Defaults</key>
+	<string>Khôi phục cài đặt ban đầu</string>
+	<key>Respring</key>
+	<string>Đăng xuất</string>
+	<key>Respring Device</key>
+	<string>Hủy đăng nhập thiết bị</string>
+	<key>Respring Now</key>
+	<string>Hủy đăng nhập ngay lập tức</string>
+	<key>Restart Daemon</key>
+	<string>Khởi động lại tiến trình bảo vệ</string>
+	<key>Restart Device</key>
+	<string>Khởi động lại thiết bị</string>
+	<key>Restart Now</key>
+	<string>Khởi động lại ngay lập tức</string>
+	<key>Restart Required</key>
+	<string>Cần khởi động lại.</string>
+	<key>Restart XXTouch to apply the new interface language.</key>
+	<string>Khởi động lại XXTouch để áp dụng ngôn ngữ giao diện mới.</string>
+	<key>Restart daemon, please wait...</key>
+	<string>Đang khởi động lại quá trình chạy nền, vui lòng chờ một chút…</string>
+	<key>Restarting...</key>
+	<string>Đang khởi động lại…</string>
+	<key>Restore Default Ports</key>
+	<string>Khôi phục cổng mặc định</string>
+	<key>Restore to default.</key>
+	<string>Khôi phục giá trị mặc định.</string>
+	<key>Retry</key>
+	<string>Thử lại</string>
+	<key>Retry Recovery</key>
+	<string>Thử khôi phục lại</string>
+	<key>Retrying the previous change.</key>
+	<string>Đang thử lại thay đổi trước đó.</string>
+	<key>Return Key</key>
+	<string>Phím Enter</string>
+	<key>Root</key>
+	<string>Gốc</string>
+	<key>Root Directory</key>
+	<string>Thư mục gốc</string>
+	<key>RuanMao Cloud</key>
+	<string>Tìm script</string>
+	<key>Run</key>
+	<string>Chạy</string>
+	<key>Runtime data needs to be recovered before settings can be changed.</key>
+	<string>Cần khôi phục dữ liệu môi trường chạy trước khi có thể thay đổi cài đặt.</string>
+	<key>Save</key>
+	<string>Lưu</string>
+	<key>Save to Camera Roll</key>
+	<string>Lưu vào băng từ máy ảnh</string>
+	<key>Scan</key>
+	<string>Quét</string>
+	<key>Scan Error</key>
+	<string>Lỗi khi quét</string>
+	<key>Scan result has been saved.</key>
+	<string>Kết quả quét đã được lưu.</string>
+	<key>Script Log</key>
+	<string>Nhật ký script</string>
+	<key>Script Running</key>
+	<string>Kịch bản đang chạy</string>
+	<key>Script Signature</key>
+	<string>Chữ ký script</string>
+	<key>Scripts</key>
+	<string>Kịch bản</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Before installing an older version that does not support device-specific directories, turn this switch off and finish moving the data back.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>Sau khi di chuyển, các tập lệnh hoặc công cụ sử dụng đường dẫn thư mục cố định có thể không truy cập được tệp. Hãy cập nhật các đường dẫn đó nếu cần.
+
+Trước khi cài đặt phiên bản cũ không hỗ trợ thư mục riêng cho thiết bị, hãy tắt công tắc này và chờ quá trình chuyển dữ liệu về hoàn tất.
+
+Hãy dừng các tập lệnh đang chạy trước khi di chuyển. Ứng dụng sẽ đóng khi bắt đầu; nếu lúc đó đang hiển thị trên màn hình, ứng dụng sẽ tự mở lại sau khi hoàn tất.</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Wait until the data has been moved back before installing an older version.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>Sau khi di chuyển, các tập lệnh hoặc công cụ sử dụng đường dẫn thư mục cố định có thể không truy cập được tệp. Hãy cập nhật các đường dẫn đó nếu cần.
+
+Hãy chờ dữ liệu được chuyển về hoàn tất trước khi cài đặt phiên bản cũ.
+
+Hãy dừng các tập lệnh đang chạy trước khi di chuyển. Ứng dụng sẽ đóng khi bắt đầu; nếu lúc đó đang hiển thị trên màn hình, ứng dụng sẽ tự mở lại sau khi hoàn tất.</string>
+	<key>Search</key>
+	<string>Tìm kiếm</string>
+	<key>Search "%@"</key>
+	<string>Tìm kiếm "%@"</string>
+	<key>Search Application</key>
+	<string>Tìm kiếm ứng dụng</string>
+	<key>Search Files</key>
+	<string>Tìm kiếm tệp</string>
+	<key>Search Log</key>
+	<string>Nhật ký tìm kiếm</string>
+	<key>Search Results (%ld)</key>
+	<string>Kết quả tìm kiếm (%ld)</string>
+	<key>Search RuanMao Cloud</key>
+	<string>Tìm kiếm RuanMao Cloud</string>
+	<key>Search Symbol</key>
+	<string>Ký hiệu tìm kiếm</string>
+	<key>Search User Defaults</key>
+	<string>Tìm kiếm các thiết lập sở thích của người dùng</string>
+	<key>Search...</key>
+	<string>Tìm kiếm...</string>
+	<key>Select</key>
+	<string>Chọn lựa</string>
+	<key>Select Boot Script</key>
+	<string>Chọn mục sẽ được khởi động cùng hệ thống</string>
+	<key>Select Photos</key>
+	<string>Chọn ảnh</string>
+	<key>Select a color by tapping on image.</key>
+	<string>Nhấp nhẹ để chọn màu sắc tại bất kỳ vị trí nào trên hình ảnh.</string>
+	<key>Select a key event</key>
+	<string>Vui lòng chọn một sự kiện nút bấm</string>
+	<key>Select a location by dragging 📌</key>
+	<string>Kéo để chọn vị trí địa lý 📌</string>
+	<key>Select a position by tapping on image.</key>
+	<string>Nhấn nhẹ để chọn bất kỳ vị trí nào trên hình ảnh.</string>
+	<key>Select a rectangle area by dragging its corners.</key>
+	<string>Kéo các điểm góc của hình chữ nhật để chọn vùng cần xử lý.</string>
+	<key>Select an application.</key>
+	<string>Chọn một ứng dụng.</string>
+	<key>Select an image from album.</key>
+	<string>Chọn một hình ảnh từ album</string>
+	<key>Select item from the left panel</key>
+	<string>Vui lòng chọn mục từ bảng điều khiển bên trái.</string>
+	<key>Select several positions by tapping on image.</key>
+	<string>Nhấn nhẹ để chọn nhiều vị trí khác nhau trên hình ảnh.</string>
+	<key>Select some applications.</key>
+	<string>Chọn nhiều ứng dụng.</string>
+	<key>Selected</key>
+	<string>Đã được chọn</string>
+	<key>Selected Applications (%lu)</key>
+	<string>Ứng dụng được chọn là “%lu”</string>
+	<key>Serial Number</key>
+	<string>Số sê-ri</string>
+	<key>Server message: %@.</key>
+	<string>Tin nhắn từ máy chủ: %@.</string>
+	<key>Service Port</key>
+	<string>Cổng dịch vụ</string>
+	<key>Set GID</key>
+	<string>Thiết lập GID</string>
+	<key>Set Permission</key>
+	<string>Thiết lập quyền truy cập</string>
+	<key>Set UID</key>
+	<string>Thiết lập UID</string>
+	<key>Settings</key>
+	<string>Cài đặt</string>
+	<key>Settings Saved</key>
+	<string>Đã lưu cài đặt</string>
+	<key>Shift Left</key>
+	<string>Giảm độ nhảy vào trong</string>
+	<key>Shift Right</key>
+	<string>Tăng độ lùi dòng</string>
+	<key>Shortcut Config</key>
+	<string>Thiết lập phím tắt</string>
+	<key>Show Invisible Characters</key>
+	<string>Hiển thị các ký tự điều khiển</string>
+	<key>Show/Hide Keyboard</key>
+	<string>Hiển thị/ẩn bàn phím</string>
+	<key>Size</key>
+	<string>Kích thước</string>
+	<key>Snippet Error</key>
+	<string>Lỗi trong đoạn mã nguồn</string>
+	<key>Snippet Viewer</key>
+	<string>Trình xem đoạn mã nguồn</string>
+	<key>Soft Tabs</key>
+	<string>Đặt dấu nhảy vào trong</string>
+	<key>Sort</key>
+	<string>Sắp xếp</string>
+	<key>Sort Field</key>
+	<string>Trường sắp xếp</string>
+	<key>Sort Order</key>
+	<string>Thứ tự sắp xếp</string>
+	<key>Sort by Modification Date Descend</key>
+	<string>Sắp xếp theo thứ tự ngày sửa đổi, từ mới nhất đến cũ nhất</string>
+	<key>Sort by Name Ascend</key>
+	<string>Sắp xếp theo tên, từ A-Z</string>
+	<key>Source URL</key>
+	<string>URL nguồn</string>
+	<key>Source URL has been copied to the pasteboard.</key>
+	<string>Đường dẫn nguồn đã được sao chép vào bảng nhớ.</string>
+	<key>Space Key</key>
+	<string>Phím cách</string>
+	<key>Special</key>
+	<string>Đặc biệt</string>
+	<key>Speed</key>
+	<string>Tốc độ</string>
+	<key>Speed and Repeat Settings</key>
+	<string>Cài đặt tốc độ và chu kỳ hoạt động</string>
+	<key>Spell Checking</key>
+	<string>Kiểm tra chính tả</string>
+	<key>Spotlight Key</key>
+	<string>Phím Spotlight</string>
+	<key>Start Migration</key>
+	<string>Bắt đầu di chuyển</string>
+	<key>Statistics</key>
+	<string>Thống kê</string>
+	<key>Status</key>
+	<string>Trạng thái</string>
+	<key>Sticky</key>
+	<string>Dính</string>
+	<key>Stop</key>
+	<string>Dừng</string>
+	<key>Stop Current Script</key>
+	<string>Dừng script hiện tại</string>
+	<key>Stop the running script before migrating directories.</key>
+	<string>Hãy dừng tập lệnh đang chạy trước khi di chuyển thư mục.</string>
+	<key>Style</key>
+	<string>Kiểu</string>
+	<key>Successfully saved to "%@".</key>
+	<string>Lưu thành công vào %@.</string>
+	<key>Suggested</key>
+	<string>Gợi ý</string>
+	<key>Switching directories failed. The previous directory has been restored.</key>
+	<string>Không thể chuyển thư mục. Thư mục trước đó đã được khôi phục.</string>
+	<key>Symbolic Link</key>
+	<string>Liên kết biểu tượng</string>
+	<key>Symbols</key>
+	<string>Bảng ký hiệu</string>
+	<key>Sync Failed</key>
+	<string>Thất bại trong việc đồng bộ hóa</string>
+	<key>Syntax Definition</key>
+	<string>Định nghĩa cú pháp</string>
+	<key>Syntax Highlight</key>
+	<string>Nền màu cho cú pháp</string>
+	<key>Syntax highlighting is disabled for files larger than %luMB.</key>
+	<string>Các tập tin có kích thước lớn hơn %luMB sẽ không được hiển thị dưới dạng có đánh dấu màu.</string>
+	<key>System</key>
+	<string>Hệ thống</string>
+	<key>System Applications</key>
+	<string>Ứng dụng hệ thống</string>
+	<key>TCP ports cannot be duplicated.</key>
+	<string>Các cổng TCP không được trùng nhau.</string>
+	<key>TXT</key>
+	<string>TXT</string>
+	<key>Tab Key</key>
+	<string>Phím Tab</string>
+	<key>Tabs</key>
+	<string>Ký hiệu dấu thụt lề</string>
+	<key>Tap "Install" to continue...</key>
+	<string>Nhấn “Cài đặt” để tiếp tục...</string>
+	<key>Tap "Respring" to continue...</key>
+	<string>Nhấn “Đăng xuất” để tiếp tục...</string>
+	<key>Tap here to add a directory.</key>
+	<string>Nhấn nhẹ để thêm thư mục</string>
+	<key>Tap here to add a file.</key>
+	<string>Nhấn nhẹ để thêm tệp tin.</string>
+	<key>Tap here to setup configuration file in Safari.</key>
+	<string>Nhấn vào đây để cài đặt tập tin mô tả trong Safari.</string>
+	<key>Tap to load more...</key>
+	<string>Nhấn nhẹ để load thêm...</string>
+	<key>Target Path</key>
+	<string>Đường dẫn mục tiêu</string>
+	<key>Target Path has been copied to the pasteboard.</key>
+	<string>Đường dẫn mục tiêu đã được sao chép vào bảng nhớ tạm.</string>
+	<key>Temporarily XPP Bundle cleaned: "%@".</key>
+	<string>Các gói script XPP tạm thời đã được xóa: “%@”.</string>
+	<key>Temporarily directory "%@" already exists.</key>
+	<string>Thư mục tạm thời "%@" đã tồn tại.</string>
+	<key>Temporarily file "%@" already exists.</key>
+	<string>Tệp tạm thời “%@” đã tồn tại.</string>
+	<key>Terms Of Service (XXTouch)</key>
+	<string>Thỏa thuận dịch vụ XXTouch.</string>
+	<key>Test</key>
+	<string>Thử nghiệm</string>
+	<key>Text</key>
+	<string>Văn bản</string>
+	<key>Text Content</key>
+	<string>Nội dung văn bản</string>
+	<key>Text Editor</key>
+	<string>Trình soạn thảo văn bản</string>
+	<key>Text Viewer</key>
+	<string>Trình xem văn bản</string>
+	<key>The alias "%@" can't be opened because the original item can't be found.</key>
+	<string>Không thể mở tập tin thay thế “%@”, vì không tìm thấy tập tin gốc của nó.</string>
+	<key>The content of log file "%@" is empty.</key>
+	<string>Nội dung của tệp nhật ký “%@” là trống.</string>
+	<key>The content of text file "%@" is empty.</key>
+	<string>Nội dung của tệp văn bản “%@” là trống.</string>
+	<key>The current file could not be saved. Migration was not started.</key>
+	<string>Không thể lưu tệp hiện tại. Việc di chuyển chưa bắt đầu.</string>
+	<key>The daemon has been restarted.</key>
+	<string>Quá trình khởi động lại tiến trình giám sát đã hoàn tất.</string>
+	<key>The directory change failed.</key>
+	<string>Không thể thay đổi thư mục.</string>
+	<key>The directory operation has finished. Close and reopen the app to continue.</key>
+	<string>Thao tác thư mục đã hoàn tất. Hãy đóng và mở lại ứng dụng để tiếp tục.</string>
+	<key>The information below is provided by the third party script author.</key>
+	<string>Thông tin dưới đây được cung cấp bởi tác giả script bên thứ ba.</string>
+	<key>The information on this page is provided by RuanMao Cloud.</key>
+	<string>Thông tin trang này được cung cấp bởi RuanMao Cloud.</string>
+	<key>The language preference was saved. Close XXTouch and open it again to apply the change.</key>
+	<string>Cài đặt ngôn ngữ đã được lưu. Vui lòng đóng và mở lại XXTouch để áp dụng các thay đổi.</string>
+	<key>The member type of "%@" should be "%@".</key>
+	<string>Loại thành viên của “%@” nên giống như “%@”.</string>
+	<key>The new ports are active.</key>
+	<string>Các cổng mới đã có hiệu lực.</string>
+	<key>The previous change needs recovery before the runtime service can start.</key>
+	<string>Cần khôi phục thay đổi trước đó trước khi có thể khởi động dịch vụ chạy.</string>
+	<key>The previous directory change must be recovered before settings can be changed.</key>
+	<string>Cần khôi phục lần thay đổi thư mục trước đó trước khi có thể thay đổi cài đặt.</string>
+	<key>The runtime service did not respond in time.</key>
+	<string>Dịch vụ chạy không phản hồi kịp thời. Vui lòng thử lại sau.</string>
+	<key>The runtime service does not support this operation yet.</key>
+	<string>Dịch vụ chạy hiện chưa hỗ trợ thao tác này.</string>
+	<key>The server "%@" is using a self-signed or untrusted certificate.
+
+This connection may not be secure. Are you sure you want to continue?</key>
+	<string>Máy chủ "%@" sử dụng chứng chỉ tự ký hoặc chứng chỉ không đáng tin cậy.
+
+Kết nối này có thể không an toàn. Bạn có chắc muốn tiếp tục không?</string>
+	<key>The service port must be between 10000 and 65535. Discovery, file transfer and log ports also accept 0 to disable the service.</key>
+	<string>Cổng dịch vụ phải nằm trong khoảng 10000 đến 65535. Cổng phát hiện, truyền tệp và nhật ký cũng có thể đặt thành 0 để tắt dịch vụ tương ứng.</string>
+	<key>The size of "%@" and "%@" does not match.</key>
+	<string>Kích thước của “%@” không tương thích với “%@”.</string>
+	<key>Theme</key>
+	<string>Chủ đề</string>
+	<key>This XPP Bundle does not support the resolution of this device.
+You can find the supported resolutions in extended item properties.</key>
+	<string>Gói script này không hỗ trợ độ phân giải của thiết bị hiện tại.
+Bạn có thể kiểm tra độ phân giải được hỗ trợ trong thuộc tính mở rộng của dự án.</string>
+	<key>This feature is not supported.</key>
+	<string>Tính năng này hiện chưa được hỗ trợ trên hệ thống hiện tại.</string>
+	<key>This feature requires iOS 8.0 or later.</key>
+	<string>Tính năng này yêu cầu iOS 8.0 trở lên.</string>
+	<key>This feature requires iOS 9.0 or later.</key>
+	<string>Tính năng này yêu cầu iOS 9.0 trở lên.</string>
+	<key>This operation will kill SpringBoard and all user applications.</key>
+	<string>Thao tác này sẽ đăng xuất khỏi thiết bị và đóng tất cả các ứng dụng đang chạy.</string>
+	<key>This operation will kill all applications and reset icon caches, which may cause icons to disappear.</key>
+	<string>Thao tác này sẽ đóng cưỡng chế tất cả các ứng dụng và đặt lại bộ nhớ đệm biểu tượng, điều này có thể khiến biểu tượng bị mất.</string>
+	<key>This operation will kill all user applications, and remove all the documents and caches of them.
+Please enter "CLEAR" to continue.</key>
+	<string>Thao tác này sẽ đóng cưỡng chế tất cả các ứng dụng và xóa toàn bộ tài liệu cùng dữ liệu của chúng.
+Vui lòng nhập "CLEAR" để tiếp tục dọn dẹp.</string>
+	<key>This operation will reset system location caches.</key>
+	<string>Thao tác này sẽ đặt lại bộ nhớ địa lý của hệ thống.</string>
+	<key>This operation will restart daemon, and wait until it launched.</key>
+	<string>Thao tác này sẽ khởi động lại tiến trình nền, và chờ cho đến khi thao tác hoàn tất.</string>
+	<key>This operation will shut down the device and launch it again.</key>
+	<string>Thao tác này sẽ khiến thiết bị tắt nguồn và khởi động lại.</string>
+	<key>This page is provided by the script producer.</key>
+	<string>Nội dung hiển thị trên trang này được cung cấp bởi nhà phát triển script.</string>
+	<key>Thread terminated.</key>
+	<string>Kết thúc luồng</string>
+	<key>Title</key>
+	<string>Tiêu đề</string>
+	<key>Torch is not available.</key>
+	<string>Đèn flash không hoạt động được.</string>
+	<key>Trash</key>
+	<string>Xóa</string>
+	<key>Troubleshooting</key>
+	<string>Trả lời thắc mắc</string>
+	<key>Try Again</key>
+	<string>Thử lại</string>
+	<key>Try it!</key>
+	<string>Hãy thử xem</string>
+	<key>Turn on the switch: 
+- Access the Web/WebDAV Server. 
+- Upload file(s) to device via Wi-Fi.</key>
+	<string>Kích hoạt truy cập từ xa để:
+- Truy cập dịch vụ Web/WebDAV.
+- Tải lên tập tin cho thiết bị qua mạng LAN không dây.</string>
+	<key>Turn to "Settings &gt; Privacy &gt; Camera" and enable %@ to use your camera.</key>
+	<string>Vui lòng vào “Cài đặt &gt; Quyền riêng tư &gt; Máy ảnh”, và cho phép %@ sử dụng máy ảnh của bạn.</string>
+	<key>Type</key>
+	<string>Loại</string>
+	<key>Unable to Close</key>
+	<string>Không thể đóng</string>
+	<key>Unable to Restart</key>
+	<string>Không thể khởi động lại</string>
+	<key>Unable to connect to the runtime service.</key>
+	<string>Không thể kết nối với dịch vụ chạy.</string>
+	<key>Unable to find available ports.</key>
+	<string>Không tìm thấy cổng khả dụng.</string>
+	<key>Unable to save settings.</key>
+	<string>Không thể lưu cài đặt.</string>
+	<key>Unarchive</key>
+	<string>Giải nén tập tin</string>
+	<key>Unarchive "%@" to current directory?</key>
+	<string>Giải nén "%@" vào thư mục hiện tại?</string>
+	<key>Unarchive Confirm</key>
+	<string>Xác nhận giải nén</string>
+	<key>Unarchiver</key>
+	<string>Công cụ giải nén</string>
+	<key>Unarchiving "%@" to "%@"</key>
+	<string>Giải nén "%@" vào "%@".</string>
+	<key>Unarchiving process terminated: User interrupt occurred.</key>
+	<string>Quá trình giải nén đã chấm dứt: Người dùng đã chấm dứt thao tác.</string>
+	<key>Undefined</key>
+	<string>Chưa được định nghĩa</string>
+	<key>Unicode (UTF-8)</key>
+	<string>Unicode (UTF-8).</string>
+	<key>Unique ID</key>
+	<string>Mã định danh duy nhất (UDID).</string>
+	<key>Unix (LF)</key>
+	<string>Unix (LF)</string>
+	<key>Unknown</key>
+	<string>Chưa biết</string>
+	<key>Unknown server response (%@).</key>
+	<string>Phản hồi từ máy chủ không rõ ràng (%@).</string>
+	<key>Unknown server response type (%@).</key>
+	<string>Loại phản hồi từ máy chủ chưa được xác định (%@).</string>
+	<key>Unlimited</key>
+	<string>Không có giới hạn</string>
+	<key>Unselected Applications (%lu)</key>
+	<string>Chưa chọn ứng dụng nào (%lu).</string>
+	<key>Unsupported Pasteboard URL: "%@".</key>
+	<string>Liên kết từ bảng điều khiển không được hỗ trợ: “%@”.</string>
+	<key>Unsupported package format.
+Supported formats are: deb, ipa.</key>
+	<string>Định dạng gói cài đặt không được hỗ trợ.
+Các định dạng được hỗ trợ gồm: deb, ipa.</string>
+	<key>Untitled</key>
+	<string>Chưa đặt tên</string>
+	<key>Untrusted Certificate</key>
+	<string>Chứng chỉ không đáng tin cậy.</string>
+	<key>Use Device-specific Directory</key>
+	<string>Sử dụng thư mục riêng cho thiết bị</string>
+	<key>Use this viewer to open all documents like this one.</key>
+	<string>Sử dụng trình xem này để xem tất cả các tài liệu loại này.</string>
+	<key>User Applications</key>
+	<string>Ứng dụng của người dùng</string>
+	<key>User Defaults</key>
+	<string>Cài đặt sở thích người dùng</string>
+	<key>Value</key>
+	<string>Giá trị</string>
+	<key>Version</key>
+	<string>Phiên bản</string>
+	<key>View History</key>
+	<string>Hồ sơ lịch sử</string>
+	<key>Volume +</key>
+	<string>Tăng âm lượng +</string>
+	<key>Volume -</key>
+	<string>Giảm âm lượng -</string>
+	<key>Warning</key>
+	<string>Cảnh báo</string>
+	<key>Warning: Bootscript could leave system at a unpredictable state. You can hold "Volume +" before booting to stop vulnerable script from being launched.</key>
+	<string>Cảnh báo: Các mục khởi động khi máy tính bật lên có thể khiến hệ thống rơi vào trạng thái không thể dự đoán được. Bạn có thể nhấn giữ nút “Tăng âm lượng” trước khi khởi động máy để ngăn các script có hại được tải lên.</string>
+	<key>Web Browser</key>
+	<string>Trình duyệt web.</string>
+	<key>Where</key>
+	<string>Vị trí</string>
+	<key>Width</key>
+	<string>Chiều rộng</string>
+	<key>Will open url: 
+"%@", continue?</key>
+	<string>Sắp mở URL:
+"%@", tiếp tục?</string>
+	<key>Windows (CRLF)</key>
+	<string>Windows (CRLF)</string>
+	<key>Word Column</key>
+	<string>Chiều rộng dòng</string>
+	<key>Word Count</key>
+	<string>Số từ</string>
+	<key>Word Wrap</key>
+	<string>Đổi dòng</string>
+	<key>Workspace</key>
+	<string>Khu vực làm việc</string>
+	<key>Write</key>
+	<string>Ghi</string>
+	<key>XUI Error</key>
+	<string>Lỗi XUI</string>
+	<key>XXTouch could not restart automatically. Please open it manually.</key>
+	<string>XXTouch không thể tự khởi động lại, vui lòng khởi động nó bằng tay.</string>
+	<key>Yes</key>
+	<string>Có</string>
+	<key>You cannot share directory.</key>
+	<string>Không cho phép chia sẻ thư mục.</string>
+	<key>You have unsaved changes.</key>
+	<string>Có thay đổi chưa được lưu.</string>
+	<key>You should respring your device to continue using this application.</key>
+	<string>Hãy thoát tài khoản này để tiếp tục sử dụng ứng dụng.</string>
+	<key>You will be redirected to "Safari" and "Preferences".
+Follow the instruction to finish configuration.</key>
+	<string>Sắp chuyển đến các ứng dụng “Safari” và “Cài đặt”.
+Chúng sẽ hướng dẫn bạn hoàn tất việc cấu hình.</string>
+	<key>You will be redirected to the ordering page.
+Follow that page to finish your order.</key>
+	<string>Sẽ chuyển sang trang thanh toán bên ngoài ngay thôi.
+Trang này sẽ hướng dẫn bạn hoàn tất việc mua hàng.</string>
+	<key>You will be redirected to the page hosted by RuanMao Cloud.
+Follow that page to finish your order.</key>
+	<string>Sắp chuyển đến trang do RuanMao Cloud cung cấp.
+Trang này sẽ hướng dẫn bạn hoàn tất việc mua hàng.</string>
+	<key>Your version v%@ is up-to-date with remote.</key>
+	<string>Phiên bản ứng dụng này, v%@, là phiên bản mới nhất.</string>
+	<key>[%@]
+Path "%@" (treated as "NSArray") is empty.</key>
+	<string>[%@]
+Đường dẫn "%@" (là "NSArray") là trống.</string>
+	<key>[%@]
+Path "%@" is missing.</key>
+	<string>[%@]
+Đường dẫn "%@" bị thiếu.</string>
+	<key>[%@]
+Path "%@" should be "%@".</key>
+	<string>[%@]
+Đường dẫn "%@" nên là "%@".</string>
+	<key>[%@]
+Path "items[%lu]", %@</key>
+	<string>[%@]
+Đường dẫn "items[%lu]", %@</string>
+	<key>[%@]
+The key of path "%@" is undefined.</key>
+	<string>[%@]
+Khóa đường dẫn “%@” chưa được định nghĩa.</string>
+	<key>[%@]
+The selector "%@" is unknown.</key>
+	<string>[%@]
+Selector “%@” là không hợp lệ.</string>
+	<key>[%@]
+The value of path "%@" ("%@") is invalid.</key>
+	<string>[%@]
+Giá trị của đường dẫn "%@" ("%@") không hợp lệ.</string>
+	<key>[ERROR] %@</key>
+	<string>[Lỗi] %@.</string>
+	<key>[FAILED] %@</key>
+	<string>[Thất bại] %@.</string>
+	<key>iOS Version</key>
+	<string>Phiên bản iOS</string>
+	<key>key "%@" ("%@") is invalid.</key>
+	<string>Giá trị của ký tự “%@” (“%@”) là không hợp lệ.</string>
+	<key>key "%@", should be "%@".</key>
+	<string>Phím “%@” nên là “%@”.</string>
+	<key>local play_speed = %@  -- Speed</key>
+	<string>local play_speed = %@ – Tốc độ phát.</string>
+	<key>local play_times = %@  -- Repeat Times</key>
+	<string>local play_times = %@  – Số lần lặp lại.</string>
+	<key>of</key>
+	<string>/</string>
+	<key>photo</key>
+	<string>ảnh</string>
+	<key>photos</key>
+	<string>ảnh</string>
+	<key>pt</key>
+	<string>pt</string>
+	<key>the value "%@" of key "%@" is invalid.</key>
+	<string>Giá trị “%@” và khóa “%@” là không hợp lệ.</string>
+	<key>v1.0</key>
+	<string>v1.0</string>
+</dict>
+</plist>

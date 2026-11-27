@@ -1,0 +1,1638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>
+
+Test finished.
+</key>
+	<string>
+
+Debugging abgeschlossen.
+</string>
+	<key>
+Ready.
+</key>
+	<string>
+Alles bereit.
+</string>
+	<key>
+Syntax check passed, testing...
+
+</key>
+	<string>
+Syntaxprüfung erfolgreich, aktuell in der Debugging-Phase...
+
+</string>
+	<key>
+Testing %@...
+</key>
+	<string>
+Debugging von %@ in Bearbeitung...
+</string>
+	<key>"%@"</key>
+	<string>"%@"</string>
+	<key>"Home Entries" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>"Hauptverzeichnis" ist deaktiviert, es kann unter "Mehr &gt; Benutzerpräferenzen" wieder aktiviert werden.</string>
+	<key>"RSS Feed" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>"RSS-Abonnement" ist deaktiviert, es kann unter "Mehr &gt; Benutzerpräferenzen" wieder aktiviert werden.</string>
+	<key>%@
+
+Created at: %@
+Modified at: %@</key>
+	<string>%@
+
+Erstellt am %@
+Geändert am %@</string>
+	<key>%@
+%@</key>
+	<string>%@
+%@</string>
+	<key>%@
+%@: %@</key>
+	<string>%@
+%@: %@</string>
+	<key>%@
+(%@ on disk)</key>
+	<string>%@
+(%@ on disk)</string>
+	<key>%@ stored.</key>
+	<string>%@ wurde gespeichert.</string>
+	<key>%@, %@ free</key>
+	<string>"%@" und "%@" sind verfügbar</string>
+	<key>%d Day </key>
+	<string>%d Tage </string>
+	<key>%d Days </key>
+	<string>%d Tage </string>
+	<key>%d Hour </key>
+	<string>%d Stunden </string>
+	<key>%d Hours </key>
+	<string>%d Stunden </string>
+	<key>%d items</key>
+	<string>%d Elemente</string>
+	<key>%lu Application(s) selected.</key>
+	<string>"%lu" – Anwendung ausgewählt.</string>
+	<key>%lu Selected</key>
+	<string>%lu wurde ausgewählt</string>
+	<key>%lu items</key>
+	<string>%lu Elemente</string>
+	<key>%lu tables</key>
+	<string>"%lu" – Datentabelle</string>
+	<key>%lu/%lu</key>
+	<string>%lu/%lu</string>
+	<key>(0)</key>
+	<string>(0)</string>
+	<key>(0/%d)</key>
+	<string>(0/%d)</string>
+	<key>(Un)Comment</key>
+	<string>Kommentare umschalten</string>
+	<key>...</key>
+	<string>...</string>
+	<key>/private/var/mobile</key>
+	<string>/private/var/mobile</string>
+	<key>0/0</key>
+	<string>0/0</string>
+	<key>1 item</key>
+	<string>1 Element</string>
+	<key>3+2 touches to enter/exit fullscreen.</key>
+	<string>Dreifachklick zum Wechseln in/aus Vollbildmodus.</string>
+	<key>A directory with nothing inside.</key>
+	<string>Leeres Verzeichnis.</string>
+	<key>A regular lua file from template. (text/lua)</key>
+	<string>Erstellen eines regulären Lua-Files aus einem Template. (text/lua)</string>
+	<key>A soft reboot is used by default.</key>
+	<string>Standardmäßig wird ein Soft-Neustart verwendet.</string>
+	<key>About</key>
+	<string>Über</string>
+	<key>Access Denied</key>
+	<string>Zugriff verweigert</string>
+	<key>Access Restricted</key>
+	<string>Eingeschränkter Zugriff</string>
+	<key>Access denied.</key>
+	<string>Zugriff verweigert.</string>
+	<key>Accessory Keyboard</key>
+	<string>Hilfsklavier</string>
+	<key>Actions</key>
+	<string>Aktion</string>
+	<key>Agree</key>
+	<string>Zustimmen</string>
+	<key>Album</key>
+	<string>Galerie</string>
+	<key>Aliyun gateway error: %@</key>
+	<string>Alibaba Cloud Gateway Fehler: %@</string>
+	<key>All user defaults will be removed, but your file will not be deleted.
+This operation cannot be revoked.</key>
+	<string>Alle Anwendungs-Einstellungen werden zurückgesetzt, aber Benutzerdokumente und Daten bleiben erhalten.
+Es ist nicht möglich, diese Aktion rückgängig zu machen.</string>
+	<key>Allowed file extensions: %@.</key>
+	<string>Zulässige Dateierweiterung: %@.</string>
+	<key>An empty regular file.</key>
+	<string>Standard-Leerdatei.</string>
+	<key>An empty regular text file. (text/plain)</key>
+	<string>Leeres Textdokument (text/plain)</string>
+	<key>Application</key>
+	<string>Anwendung</string>
+	<key>Application List</key>
+	<string>Anwendungsliste</string>
+	<key>Applications</key>
+	<string>Anwendung</string>
+	<key>Apply Recursively</key>
+	<string>Rekursive Anwendung</string>
+	<key>Applying changes. This may take a while.</key>
+	<string>Änderungen werden angewendet. Dies kann einen Moment dauern.</string>
+	<key>Archive</key>
+	<string>Archivieren</string>
+	<key>Archive %@ to "%@"</key>
+	<string>%@ in "%@" archivieren</string>
+	<key>Archive %@?</key>
+	<string>Archivieren von %@?</string>
+	<key>Archive Confirm</key>
+	<string>Bestätigung Archivieren</string>
+	<key>Archiving process terminated: User interrupt occurred.</key>
+	<string>Archivierungsprozess beendet: Benutzer hat die Aktion beendet.</string>
+	<key>Ask you for a choice.</key>
+	<string>Abfrage der Benutzerwahl.</string>
+	<key>Author</key>
+	<string>Autor</string>
+	<key>Author: %@</key>
+	<string>Autor: %@</string>
+	<key>Auto Capitalization</key>
+	<string>Automatische Großschreibung</string>
+	<key>Auto Correction</key>
+	<string>Automatische Korrektur</string>
+	<key>Auto Fullscreen</key>
+	<string>Automatisches Vollbildmodus</string>
+	<key>Auto Indent</key>
+	<string>Automatische Einrückung</string>
+	<key>Auto Insert Brackets</key>
+	<string>Automatische Paarung von Klammern</string>
+	<key>Auto Word Wrap</key>
+	<string>Automatische Zeilenumbrüche</string>
+	<key>Background services could not be stopped. Try again shortly.</key>
+	<string>Die Hintergrunddienste konnten nicht beendet werden. Versuchen Sie es in Kürze erneut.</string>
+	<key>Backspace Key</key>
+	<string>Rücktaste</string>
+	<key>Basic</key>
+	<string>Grundlagen</string>
+	<key>Boot Script</key>
+	<string>Startup-Eintrag</string>
+	<key>Boot script path has been copied to the pasteboard.</key>
+	<string>Pfad des Startup-Eintrags wurde in die Zwischenablage kopiert.</string>
+	<key>Bright +</key>
+	<string>Helligkeit +</string>
+	<key>Bright -</key>
+	<string>Helligkeit -</string>
+	<key>Builtin Lua</key>
+	<string>Eingebautes Lua</string>
+	<key>Bundle ID</key>
+	<string>Bundle-Identifikator</string>
+	<key>Bundle Path</key>
+	<string>Bundle-Pfad</string>
+	<key>Buy</key>
+	<string>Kaufen</string>
+	<key>Calculating...
+</key>
+	<string>Berechnung in Bearbeitung...
+</string>
+	<key>Cancel</key>
+	<string>Abbrechen</string>
+	<key>Cannot check update: %@</key>
+	<string>Kann Updates nicht überprüfen: %@</string>
+	<key>Cannot clean temporarily XPP Bundle: "%@", reason: %@.</key>
+	<string>Es ist nicht möglich, das temporäre XPP-Skriptpaket "%@" zu löschen: Fehlergrund: %@.</string>
+	<key>Cannot connect to video device.</key>
+	<string>Es ist nicht möglich, eine Verbindung zur Videoausgabe zu herstellen.</string>
+	<key>Cannot create archive file "%@".</key>
+	<string>Kann Archivdatei "%@" nicht erstellen.</string>
+	<key>Cannot create destination directory "%@".</key>
+	<string>Kann Zielordner "%@" nicht erstellen.</string>
+	<key>Cannot create file "%@".</key>
+	<string>Kann Datei "%@" nicht erstellen.</string>
+	<key>Cannot create file "%@": %@.</key>
+	<string>Kann Datei "%@" nicht erstellen: %@.</string>
+	<key>Cannot create temporarily directory "%@".</key>
+	<string>Kann temporären Ordner "%@" nicht erstellen.</string>
+	<key>Cannot create temporarily file "%@".
+%@</key>
+	<string>Es ist nicht möglich, eine temporäre Datei "%@" zu erstellen.
+%@</string>
+	<key>Cannot decompress data.</key>
+	<string>Es ist nicht möglich, die Daten zu entpacken.</string>
+	<key>Cannot decompress raw data.</key>
+	<string>Es ist nicht möglich, die Rohdaten zu entpacken.</string>
+	<key>Cannot download from url "%@".
+%@</key>
+	<string>Es ist nicht möglich, von URL "%@" herunterzuladen.
+%@</string>
+	<key>Cannot encrypt: %@</key>
+	<string>Kann nicht verschlüsselt werden: %@</string>
+	<key>Cannot extract package, which may be a corrupted archive.</key>
+	<string>Es ist nicht möglich, das Installationspaket zu entpacken, da es möglicherweise beschädigt ist.</string>
+	<key>Cannot find QR Code in the image.</key>
+	<string>QR-Code in dem Bild nicht gefunden.</string>
+	<key>Cannot find control file "%@".</key>
+	<string>Datei mit Control-Informationen "%@" nicht gefunden.</string>
+	<key>Cannot find log file "%@".</key>
+	<string>Protokolldatei "%@" nicht gefunden.</string>
+	<key>Cannot find top-level XPP from "%@".</key>
+	<string>Kann oberste XPP‑Projektdatei "%@" nicht laden.</string>
+	<key>Cannot generate code snippet because template table field "output" is undefined or empty.</key>
+	<string>Es können keine Codeausschnitte erzeugt werden, da das Feld "output" im Template fehlt oder leer ist.</string>
+	<key>Cannot generate code snippet: unknown error.</key>
+	<string>Es können keine Codeausschnitte erzeugt werden: Unbekannter Fehler, die Datei könnte kein gültiger Codeausschnitt-Template sein.</string>
+	<key>Cannot launch inspector process.</key>
+	<string>Kann Berechtigungs‑Injection‑Prozess nicht starten.</string>
+	<key>Cannot launch installer process.</key>
+	<string>Kann Installationsprozess nicht starten.</string>
+	<key>Cannot launch script: %@</key>
+	<string>Kann Skript nicht starten: %@</string>
+	<key>Cannot load image from cache: %@</key>
+	<string>Kann Bild nicht aus dem Cache laden: %@</string>
+	<key>Cannot load movie "%@": %@</key>
+	<string>Kann Video "%@" nicht laden: %@</string>
+	<key>Cannot move temporarily file "%@" to "%@".
+%@</key>
+	<string>Es ist nicht möglich, die temporäre Datei "%@" in "%@" zu verschieben.
+%@</string>
+	<key>Cannot open "%@".</key>
+	<string>Kann "%@" nicht öffnen.</string>
+	<key>Cannot open archive file "%@".</key>
+	<string>Kann Archivdatei "%@" nicht öffnen.</string>
+	<key>Cannot open control file "%@".</key>
+	<string>Kann Control‑Informationen‑Datei "%@" nicht öffnen.</string>
+	<key>Cannot open file "%@" for writing.</key>
+	<string>Kann Datei nicht zum Schreiben öffnen "%@".</string>
+	<key>Cannot open log file "%@".</key>
+	<string>Kann Protokolldatei "%@" nicht öffnen.</string>
+	<key>Cannot open url "%@".</key>
+	<string>Kann URL "%@" nicht öffnen.</string>
+	<key>Cannot open: "%@"</key>
+	<string>Kann nicht geöffnet werden: "%@"</string>
+	<key>Cannot overwrite file "%@".
+%@</key>
+	<string>Es ist nicht möglich, die Datei "%@" zu überschreiben.
+%@</string>
+	<key>Cannot parse and override specific script: "%@".</key>
+	<string>Es ist nicht möglich, die angegebene Skriptdatei zu analysieren und zu überschreiben: "%@".</string>
+	<key>Cannot parse log with UTF-8 encoding: "%@".</key>
+	<string>Kann Protokoll nicht im UTF-8‑Format parsen: "%@".</string>
+	<key>Cannot parse text with UTF-8 encoding: "%@".</key>
+	<string>Kann Text nicht im UTF-8‑Format parsen: "%@".</string>
+	<key>Cannot perform operation "%@" on Pasteboard URL "%@".</key>
+	<string>Kann Aktion "%@": Clipboard‑Link "%@" nicht ausführen.</string>
+	<key>Cannot process archive file "%@" (0x%02x).</key>
+	<string>Kann Archivdatei "%@" (0x%02x) nicht verarbeiten.</string>
+	<key>Cannot read "%@" (error: %@).</key>
+	<string>Es ist nicht möglich, "%@" zu lesen (Fehler: %@).</string>
+	<key>Cannot read "%@" from inspector process.</key>
+	<string>Kann "%@" nicht aus dem Berechtigungs‑Injection‑Prozess lesen.</string>
+	<key>Cannot read archive file "%@".</key>
+	<string>Es ist nicht möglich, das Archivfile "%@" zu lesen.</string>
+	<key>Cannot read archive file "%@": Password protected archive is not supported.</key>
+	<string>Es ist nicht möglich, das Archivfile "%@" zu lesen: Verschlüsselte Archive werden nicht unterstützt.</string>
+	<key>Cannot read image data, invalid image?</key>
+	<string>Es ist nicht möglich, Bilder zu lesen – bitte überprüfen Sie, ob die Bilder gültig sind.</string>
+	<key>Cannot read or parse specific script: "%@".</key>
+	<string>Es ist nicht möglich, die angegebene Skriptdatei zu lesen oder zu analysieren: "%@".</string>
+	<key>Cannot read template "%@".</key>
+	<string>Es ist nicht möglich, das Template "%@" zu lesen.</string>
+	<key>Cannot recognize the format of archive file "%@".</key>
+	<string>Das Archivformat "%@" kann nicht erkannt werden.</string>
+	<key>Cannot resolve selected group.</key>
+	<string>Es ist nicht möglich, die ausgewählte Benutzergruppe zu analysieren.</string>
+	<key>Cannot resolve selected owner.</key>
+	<string>Es ist nicht möglich, den ausgewählten Eigentümer zu analysieren.</string>
+	<key>Cannot restart daemon: %@</key>
+	<string>Es ist nicht möglich, den Daemon neu zu starten: %@</string>
+	<key>Cannot save changes: %@</key>
+	<string>Änderungen können nicht gespeichert werden: %@</string>
+	<key>Cannot save the interface language.</key>
+	<string>Sprache der Benutzeroberfläche kann nicht gespeichert werden.</string>
+	<key>Cannot select more points.</key>
+	<string>Es ist nicht möglich, weitere Punkte auszuwählen.</string>
+	<key>Cannot select script: %@</key>
+	<string>Es ist nicht möglich, ein Skript auszuwählen: %@</string>
+	<key>Cannot stop script: %@</key>
+	<string>Skript kann nicht gestoppt werden: %@</string>
+	<key>Cannot sync with daemon: %@</key>
+	<string>Kann nicht mit dem Daemon synchronisiert werden: %@</string>
+	<key>Canvas locked, it cannot be moved or zoomed.</key>
+	<string>Bildschirm ist gesperrt – nicht verschiebbar oder skalierbar.</string>
+	<key>Canvas reset.</key>
+	<string>Bildschirm wurde zurückgesetzt.</string>
+	<key>Canvas unlocked.</key>
+	<string>Bildschirm ist entsperrt.</string>
+	<key>Case Sensitive</key>
+	<string>Groß-/Kleinschreibung beachten</string>
+	<key>Centralized gestures and button management for iOS.</key>
+	<string>Zentralisiertes Plugin zur Verwaltung von iOS-Gesten und -Schaltflächen.</string>
+	<key>Character Count</key>
+	<string>Anzahl der Zeichen</string>
+	<key>Check Update</key>
+	<string>Aktualisierungen überprüfen</string>
+	<key>Choose an package operation for "%@".</key>
+	<string>Wählen Sie eine Installationsaktion für "%@" aus.</string>
+	<key>Clean All</key>
+	<string>Ganze Löschung des Geräts</string>
+	<key>Clean Application Data</key>
+	<string>Löschen von Anwendungsdaten</string>
+	<key>Clean GPS Caches</key>
+	<string>GPS-Cache bereinigen</string>
+	<key>Clean Now</key>
+	<string>Sofort aufräumen</string>
+	<key>Clean UI Caches</key>
+	<string>Löschen von UI-Cache</string>
+	<key>Clean all the data of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>Alle Daten der App "%@" löschen?
+Es ist nicht möglich, diese Aktion rückgängig zu machen.</string>
+	<key>Clean failed: %@</key>
+	<string>Löschvorgang fehlgeschlagen: %@</string>
+	<key>Clean succeed: %@</key>
+	<string>Löschvorgang erfolgreich: %@</string>
+	<key>Clean the GPS caches of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>Alle Standortdaten-Caches der App "%@" löschen?
+Es ist nicht möglich, diese Aktion rückgängig zu machen.</string>
+	<key>Clear</key>
+	<string>Leeren</string>
+	<key>Clear Confirm</key>
+	<string>Bestätigen zum Löschen</string>
+	<key>Clear Now</key>
+	<string>Sofort löschen</string>
+	<key>Clear Pasteboard</key>
+	<string>Leeren des Zwischenablags</string>
+	<key>Clear all history?
+This operation cannot be revoked.</key>
+	<string>Alle Historie-Einträge löschen? 
+Es ist nicht möglich, diese Aktion rückgängig zu machen.</string>
+	<key>Close</key>
+	<string>Schließen</string>
+	<key>Close Remote Access</key>
+	<string>Fernzugriff schließen</string>
+	<key>Close the app from the app switcher and open it again to continue.</key>
+	<string>Schließe die App im App-Umschalter und öffne sie erneut, um fortzufahren.</string>
+	<key>Code Snippets</key>
+	<string>Code-Ausschnitt</string>
+	<key>Code Viewer</key>
+	<string>Code-Editor</string>
+	<key>Color</key>
+	<string>Farbe</string>
+	<key>Command exit with code: %@</key>
+	<string>Befehl abgeschlossen: %@</string>
+	<key>Complie and encrypt "%@"?
+Encrypted script will be saved to current directory.</key>
+	<string>"%@" kompilieren und verschlüsseln?
+Der verschlüsselte Skript wird im aktuellen Verzeichnis gespeichert.</string>
+	<key>Configure</key>
+	<string>Konfiguration</string>
+	<key>Configure this XPP Bundle requires XXT version greater than or equal to %@, not %@.
+You can upgrade to the latest release in "More" &gt; "About" &gt; "Check Update".</key>
+	<string>Für die Konfiguration dieses Skriptpakets ist eine XXT-Version von mindestens %@ erforderlich; die aktuelle Version %@ wird nicht unterstützt.
+Versuchen Sie, die neueste Version unter "Mehr" &gt; "Über" &gt; "Nach Updates suchen" zu aktualisieren.</string>
+	<key>Configure this XPP Bundle requires iOS version between (%@, %@), not %@.
+You can find the required iOS version in extended item properties.</key>
+	<string>Dieses Skriptpaket erfordert eine iOS-Version zwischen %@ und %@; die aktuelle Version %@ wird nicht unterstützt.
+Die erforderliche iOS-Version finden Sie in den erweiterten Projekteigenschaften.</string>
+	<key>Confirm</key>
+	<string>Bestätigen</string>
+	<key>Confirm Again</key>
+	<string>Erneute Bestätigung</string>
+	<key>Connect to Wi-fi network.</key>
+	<string>Verbinden Sie sich mit einem WLAN-Netzwerk.</string>
+	<key>Connect to the update server...</key>
+	<string>Verbindet sich mit dem Update-Server...</string>
+	<key>Connecting...</key>
+	<string>Verbindet sich gerade...</string>
+	<key>Console</key>
+	<string>Terminal</string>
+	<key>Contact</key>
+	<string>Kontakt aufnehmen</string>
+	<key>Container Path</key>
+	<string>Container-Pfad</string>
+	<key>Contents</key>
+	<string>Inhalt</string>
+	<key>Continue</key>
+	<string>Weitermachen</string>
+	<key>Continue Anyway</key>
+	<string>Weitermachen</string>
+	<key>Continue as Archive</key>
+	<string>Als Archiv fortführen</string>
+	<key>Continue in Safari</key>
+	<string>In Safari fortsetzen</string>
+	<key>Copied to the pasteboard.</key>
+	<string>Wurde in den Zwischenablage kopiert.</string>
+	<key>Copy</key>
+	<string>Kopieren</string>
+	<key>Copy %@</key>
+	<string>%@ kopieren</string>
+	<key>Copy Path</key>
+	<string>Pfad kopieren</string>
+	<key>Copyright</key>
+	<string>Urheberrecht</string>
+	<key>Could not connect to the daemon.</key>
+	<string>Es ist nicht möglich, eine Verbindung zum Daemon herzustellen.</string>
+	<key>Could not connect to the daemon: %@</key>
+	<string>Es ist nicht möglich, eine Verbindung zum Daemon herzustellen: %@</string>
+	<key>Counting</key>
+	<string>Zählen</string>
+	<key>Create Failed</key>
+	<string>Erstellung fehlgeschlagen</string>
+	<key>Create Item</key>
+	<string>Projekt erstellen</string>
+	<key>Create Link at "%@"</key>
+	<string>Link zu "%@" erstellen</string>
+	<key>Create Package</key>
+	<string>Installationspaket erstellen</string>
+	<key>Create Snippet</key>
+	<string>Codeausschnitt erstellen</string>
+	<key>Created At</key>
+	<string>Erstellt am</string>
+	<key>Created at %@.</key>
+	<string>Erstellt am %@.</string>
+	<key>Creation Failed</key>
+	<string>Erstellung fehlgeschlagen</string>
+	<key>Current</key>
+	<string>Aktuell</string>
+	<key>Current Configuration File</key>
+	<string>Aktuelle Konfigurationsdatei</string>
+	<key>Current Document Directory</key>
+	<string>Aktuelles Dokumentenverzeichnis</string>
+	<key>Current Script</key>
+	<string>Aktuelles Skript</string>
+	<key>Current path has been copied to the pasteboard.</key>
+	<string>Aktueller Pfad wurde in die Zwischenablage kopiert.</string>
+	<key>DIR</key>
+	<string>DIR</string>
+	<key>Daemon</key>
+	<string>daemon</string>
+	<key>Daemon Restarted</key>
+	<string>Daemon wurde neu gestartet</string>
+	<key>Daemon Running</key>
+	<string>daemon läuft</string>
+	<key>Daemon Unreachable</key>
+	<string>daemon nicht erreichbar</string>
+	<key>Database Viewer</key>
+	<string>Datenbank-Viewer</string>
+	<key>Debugger</key>
+	<string>Debugger</string>
+	<key>Decompressing terminated unexpectedly.</key>
+	<string>Unplanmäßiges Beenden der Entpackung.</string>
+	<key>Delete</key>
+	<string>Löschen</string>
+	<key>Delete "%@"?
+This operation cannot be revoked.</key>
+	<string>"%@" löschen?
+Es ist nicht möglich, diese Aktion rückgängig zu machen.</string>
+	<key>Delete %@?
+This operation cannot be revoked.</key>
+	<string>%@ löschen?
+Diese Aktion ist nicht rückgängig zu machen.</string>
+	<key>Delete Confirm</key>
+	<string>Löschbestätigung</string>
+	<key>Deleting "%@"</key>
+	<string>Löschen von "%@"</string>
+	<key>Deleting %@</key>
+	<string>Löschen von %@</string>
+	<key>Description</key>
+	<string>Beschreibung</string>
+	<key>Detail</key>
+	<string>Details</string>
+	<key>Device</key>
+	<string>Gerät</string>
+	<key>Device Info</key>
+	<string>Geräteinfo</string>
+	<key>Device Model</key>
+	<string>Gerätemodell</string>
+	<key>Device Name</key>
+	<string>Gerätenamen</string>
+	<key>Device Type</key>
+	<string>Geräteart</string>
+	<key>Device-specific Directory</key>
+	<string>Gerätespezifisches Verzeichnis</string>
+	<key>Directories and Ports</key>
+	<string>Verzeichnisse und Ports</string>
+	<key>Directories are being migrated. Please wait.</key>
+	<string>Die Verzeichnisse werden migriert. Bitte warten.</string>
+	<key>Directories are being migrated. Try again after migration finishes.</key>
+	<string>Die Verzeichnisse werden migriert. Versuche es nach Abschluss erneut.</string>
+	<key>Directory</key>
+	<string>Verzeichnis</string>
+	<key>Disable this feature to ignore all shortcut events that can launch or stop selected script.</key>
+	<string>Deaktivierung dieser Funktion ignoriert alle integrierten Tastenkombinationen sowie Activator-Start-/Stoppskripte.</string>
+	<key>Discard all changes and reset the canvas?</key>
+	<string>Alle Änderungen aufgeben und Leinwand zurücksetzen?</string>
+	<key>Discovery Port</key>
+	<string>Erkennungsport</string>
+	<key>Dismiss</key>
+	<string>Ignorieren</string>
+	<key>Do you want to quit XXTouch? 
+If you do not agree to our "Terms Of Service", you cannot continue using our application.</key>
+	<string>Sind Sie sicher, XXTouch verlassen zu wollen? 
+Wenn Sie unseren Dienstbedingungen nicht zustimmen, können Sie die App nicht weiter nutzen.</string>
+	<key>Documents</key>
+	<string>Dokument</string>
+	<key>Done</key>
+	<string>Abgeschlossen</string>
+	<key>Download</key>
+	<string>Herunterladen</string>
+	<key>Download "%@" from "%@".</key>
+	<string>Herunterladen von "%@" aus "%@".</string>
+	<key>Download Failed</key>
+	<string>Herunterladen fehlgeschlagen</string>
+	<key>Download Finished</key>
+	<string>Herunterladen abgeschlossen</string>
+	<key>Download Times</key>
+	<string>Anzahl der Downloads</string>
+	<key>Download Times: %lu</key>
+	<string>Anzahl der Downloads: %lu</string>
+	<key>Download cancelled: Certificate not trusted.</key>
+	<string>Herunterladen abgebrochen: Unzuverlässiges Zertifikat.</string>
+	<key>Download terminated, unsupported server response: %@ (%ld).</key>
+	<string>Herunterladen beendet, ununterstützte Serverantwort: %@ (%ld).</string>
+	<key>Download terminated: User interrupt occurred.</key>
+	<string>Herunterladen beendet: Benutzer hat Aktion beendet.</string>
+	<key>Drag &amp; Drop 📌</key>
+	<string>Ziehen zur Positionierung📌</string>
+	<key>Drop to parent directory</key>
+	<string>In das übergeordnete Verzeichnis verschieben</string>
+	<key>Edit</key>
+	<string>Bearbeiten</string>
+	<key>Edit Upon Creating</key>
+	<string>Bearbeiten nach Projekt-Erstellung</string>
+	<key>Editing any properties in this section is not supported.</key>
+	<string>Es wird derzeit keine Änderung dieser Eigenschaften unterstützt.</string>
+	<key>Empty response.</key>
+	<string>Antwortdaten sind leer.</string>
+	<key>Empty server response (%@).</key>
+	<string>Die Antwortdaten vom Server sind leer (%@).</string>
+	<key>Enable "Soft Tabs" to insert spaces instead of a tab character when you press the Tab key.</key>
+	<string>Aktivierung von "weicher Einrückung": Beim Drücken der Tab-Taste werden eine bestimmte Anzahl von Leerzeichen statt von Einrückungszeichen (\t) eingefügt. </string>
+	<key>Enable Boot Script</key>
+	<string>Starteinstellungen beim Start des Geräts aktivieren</string>
+	<key>Enable Shortcut</key>
+	<string>Tastenkürzel aktivieren</string>
+	<key>Encoding</key>
+	<string>Kodierung</string>
+	<key>Encrypt</key>
+	<string>Verschlüsseln</string>
+	<key>Encrypt "%@" to "%@"</key>
+	<string>Verschlüsseln von "%@" zu "%@"</string>
+	<key>Encrypt Confirm</key>
+	<string>Verschlüsselung bestätigen</string>
+	<key>Enter a directory, and tap the "Select" button.</key>
+	<string>Gehen Sie ins Verzeichnis und tippen Sie anschließend auf die Schaltfläche "Auswählen".</string>
+	<key>Error</key>
+	<string>Fehler</string>
+	<key>Error Log</key>
+	<string>Fehlerprotokoll</string>
+	<key>Error code: %d</key>
+	<string>Fehlercode: %d</string>
+	<key>Esc Key</key>
+	<string>Esc-Taste</string>
+	<key>Everyone</key>
+	<string>Jeder</string>
+	<key>Execute</key>
+	<string>Ausführen</string>
+	<key>Expired At</key>
+	<string>Ablaufdatum</string>
+	<key>Extended</key>
+	<string>Erweitern</string>
+	<key>External Installer</key>
+	<string>Externer Installer</string>
+	<key>FIL</key>
+	<string>FIL</string>
+	<key>FLEX</key>
+	<string>FLEX</string>
+	<key>Failed to clean: %@</key>
+	<string>Kann nicht bereinigen: %@</string>
+	<key>Feedback</key>
+	<string>Feedback</string>
+	<key>File "%@" already exists.</key>
+	<string>Datei "%@" existiert bereits.</string>
+	<key>File "%@" can't be configured because its configuration file can't be found or loaded.</key>
+	<string>Datei "%@" kann nicht konfiguriert werden, da Konfigurationsdatei nicht geladen werden kann.</string>
+	<key>File "%@" can't be configured because its configurator can't be found.</key>
+	<string>Datei "%@" kann nicht konfiguriert werden, Konfigurator nicht gefunden.</string>
+	<key>File "%@" can't be edited because its editor can't be found.</key>
+	<string>Datei "%@" kann nicht bearbeitet werden, Editor nicht gefunden.</string>
+	<key>File "%@" exists, overwrite or rename it?</key>
+	<string>Datei "%@" existiert – Überschreiben oder Umbenennen?</string>
+	<key>File "%@" saved.</key>
+	<string>Datei "%@" wurde bereits gespeichert.</string>
+	<key>File Explorer</key>
+	<string>Dateibrowser</string>
+	<key>File System</key>
+	<string>Dateisystem</string>
+	<key>File Transfer Port</key>
+	<string>Dateiübertragungsport</string>
+	<key>File transfers are still in progress. Try again shortly.</key>
+	<string>Dateiübertragungen sind noch nicht abgeschlossen. Versuchen Sie es in Kürze erneut.</string>
+	<key>Filename</key>
+	<string>Dateinamen</string>
+	<key>Files</key>
+	<string>Datei</string>
+	<key>Files left in the old directory will be merged into the current directory.</key>
+	<string>Die im alten Verzeichnis verbliebenen Dateien werden mit denen im aktuellen Verzeichnis zusammengeführt.</string>
+	<key>Find</key>
+	<string>Suchen</string>
+	<key>Font</key>
+	<string>Schriftart</string>
+	<key>Font Family</key>
+	<string>Schriftart</string>
+	<key>Font Size</key>
+	<string>Schriftgröße</string>
+	<key>Format</key>
+	<string>Format</string>
+	<key>From "%@"</key>
+	<string>Von "%@"</string>
+	<key>General</key>
+	<string>Allgemein</string>
+	<key>Generate Available Ports</key>
+	<string>Verfügbare Ports ermitteln</string>
+	<key>Generated code snippet has been saved to "%@".</key>
+	<string>Erstellte Codeausschnitte wurden in "%@" gespeichert.</string>
+	<key>Group</key>
+	<string>Gruppe</string>
+	<key>Hard Reboot</key>
+	<string>Vollständiger Neustart</string>
+	<key>Hardware Keys</key>
+	<string>Hardware-Tasten</string>
+	<key>Help</key>
+	<string>Hilfe</string>
+	<key>Here is our new script market.</key>
+	<string>Willkommen in unserem brandneuen Skript-Shop.</string>
+	<key>Hide</key>
+	<string>Verbergen</string>
+	<key>Hide Common Extensions</key>
+	<string>Häufige Endungen ausblenden</string>
+	<key>Hide Dot Files</key>
+	<string>Punktdateien ausblenden</string>
+	<key>Home</key>
+	<string>Start</string>
+	<key>Home Button</key>
+	<string>Home-Taste</string>
+	<key>I Agree</key>
+	<string>Ich stimme zu</string>
+	<key>I Agree To "Terms Of Service (XXTouch)".</key>
+	<string>Ich stimme den „XXTouch-Dienstbedingungen“ zu.</string>
+	<key>If "Infinite Repeat" is enabled, "Repeat Times" will make no sense.</key>
+	<string>Wenn "Endlosschleife" aktiviert ist, hat "Anzahl der Schleifen" keine Wirkung.</string>
+	<key>Ignore this version</key>
+	<string>Diese Version ignorieren</string>
+	<key>Image Viewer</key>
+	<string>Bildansichter</string>
+	<key>Image(s) imported, %lu succeed, %lu failed.</key>
+	<string>Bilder importiert – %lu Bilder erfolgreich, %lu Bilder fehlgeschlagen.</string>
+	<key>Indent Wrapped Lines</key>
+	<string>Zeilenbruch‑Einrückung</string>
+	<key>Infinite Repeat</key>
+	<string>Endlosschleife</string>
+	<key>Information</key>
+	<string>Informationen</string>
+	<key>Install</key>
+	<string>Installieren</string>
+	<key>Install via %@</key>
+	<string>Über %@ installieren</string>
+	<key>Installer</key>
+	<string>Installer</string>
+	<key>Installer process returned non-zero code (%d).</key>
+	<string>Der Installationsprozess gibt den Fehlercode (%d) zurück.</string>
+	<key>Instant View / Run</key>
+	<string>Sofort ansehen</string>
+	<key>Integer (1 ~ %ld)</key>
+	<string>Ganzzahl (1 ~ %ld)</string>
+	<key>Interface Viewer</key>
+	<string>Interface-Viewer</string>
+	<key>Internal Shortcut</key>
+	<string>Integrierte Tastenkombinationen</string>
+	<key>Internal server error (%@).</key>
+	<string>Internes Serverfehler (%@).</string>
+	<key>Invalid RAW Data.</key>
+	<string>Ungültige Rohdaten.</string>
+	<key>Invalid XPP Bundle: "%@".</key>
+	<string>Ungültiges XPP-Skriptpaket: "%@".</string>
+	<key>Invalid package data.</key>
+	<string>Ungültige Listendaten.</string>
+	<key>Invalid url parameters.</key>
+	<string>Ungültiger URL-Parameter.</string>
+	<key>Issued to Devices</key>
+	<string>Lizenziertes Gerät</string>
+	<key>Item %lu</key>
+	<string>Projekt %lu</string>
+	<key>Item Detail</key>
+	<string>Elementeigenschaften</string>
+	<key>Key Event</key>
+	<string>Tasteneingang</string>
+	<key>Keyboard</key>
+	<string>Tastatur</string>
+	<key>Keyboard Keys</key>
+	<string>Tastaturtasten</string>
+	<key>Kind</key>
+	<string>Typ</string>
+	<key>LUA</key>
+	<string>LUA</string>
+	<key>Later</key>
+	<string>Später</string>
+	<key>Latest</key>
+	<string>Neueste</string>
+	<key>Latest Version</key>
+	<string>Neueste Version</string>
+	<key>Launch</key>
+	<string>Starten</string>
+	<key>Launch / Stop Selected Script</key>
+	<string>Starten / Stoppen des ausgewählten Scripts</string>
+	<key>Launch Application</key>
+	<string>Anwendung starten</string>
+	<key>Launch Selected Script</key>
+	<string>Ausgewähltes Script starten</string>
+	<key>Launch or stop the selected script directly.</key>
+	<string>Aktuell ausgewählte Skript direkt starten oder beenden.</string>
+	<key>Launcher</key>
+	<string>Launcher</string>
+	<key>Layout</key>
+	<string>Layout</string>
+	<key>License Unlocked</key>
+	<string>Entsperrt (ohne Lizenzbeschränkung)</string>
+	<key>Line Count</key>
+	<string>Anzahl der Zeilen</string>
+	<key>Line Endings</key>
+	<string>Zeilenumbruch</string>
+	<key>Line Numbers</key>
+	<string>Zeilennummer</string>
+	<key>Link</key>
+	<string>Verknüpfung</string>
+	<key>Link %@ to "%@"</key>
+	<string>%@ mit "%@" verknüpfen</string>
+	<key>Linking process terminated: User interrupt occurred.</key>
+	<string>Prozessbeendigung der Verknüpfung: Benutzer beendet die Aktion.</string>
+	<key>Loading...</key>
+	<string>Lädt gerade...</string>
+	<key>Local Debugger</key>
+	<string>Lokaler Debugger</string>
+	<key>Local time is not accurate.</key>
+	<string>Fehlerhafte Gerätezeit – gehen Sie zu „Einstellungen &gt; Allgemein &gt; Datum und Zeit“, um die Gerätezeit zu justieren.</string>
+	<key>Location</key>
+	<string>Position</string>
+	<key>Location Select</key>
+	<string>Standortauswahl</string>
+	<key>Log</key>
+	<string>Protokoll</string>
+	<key>Log Port</key>
+	<string>Log-Port</string>
+	<key>Log Viewer</key>
+	<string>Protokollanzeiger</string>
+	<key>Lua (*.lua)</key>
+	<string>Lua (*.lua, *.xui)</string>
+	<key>MAC Address</key>
+	<string>MAC-Adresse</string>
+	<key>Mac (CR)</key>
+	<string>Mac (CR)</string>
+	<key>Mac Classic</key>
+	<string>Mac Classic</string>
+	<key>Media Forward 2 Key</key>
+	<string>Nächstes Medienstück 2</string>
+	<key>Media Forward Key</key>
+	<string>Nächstes Medienstück</string>
+	<key>Media Keys</key>
+	<string>Medien-Tasten</string>
+	<key>Media Play/Pause Key</key>
+	<string>Medien pausieren</string>
+	<key>Media Rewind 2 Key</key>
+	<string>Nächstes Medienstück 2</string>
+	<key>Media Rewind Key</key>
+	<string>Nächstes Medienstück</string>
+	<key>Merge Old Data</key>
+	<string>Alte Daten zusammenführen</string>
+	<key>Merging old data failed. Existing data has been restored.</key>
+	<string>Die alten Daten konnten nicht zusammengeführt werden. Die vorhandenen Daten wurden wiederhergestellt.</string>
+	<key>Mobile Configurator</key>
+	<string>Konfigurator</string>
+	<key>Modified At</key>
+	<string>Geändert am</string>
+	<key>More</key>
+	<string>Mehr</string>
+	<key>More...</key>
+	<string>Mehr…</string>
+	<key>Move</key>
+	<string>Verschieben</string>
+	<key>Move %@ to "%@"</key>
+	<string>Verschieben von %@ nach %@</string>
+	<key>Move Back to Legacy Directory</key>
+	<string>Zum alten Verzeichnis zurück</string>
+	<key>Move Failed</key>
+	<string>Verschiebung fehlgeschlagen</string>
+	<key>Move to "%@"</key>
+	<string>In %@ verschieben</string>
+	<key>Movie Player</key>
+	<string>Video-Player</string>
+	<key>Moving back failed. The device-specific directory has been restored.</key>
+	<string>Die Rückkehr zum alten Verzeichnis ist fehlgeschlagen. Das gerätespezifische Verzeichnis wurde wiederhergestellt.</string>
+	<key>Moving process terminated: User interrupt occurred.</key>
+	<string>Prozessbeendigung beim Verschieben: Benutzer hat die Aktion beendet.</string>
+	<key>Mute Button</key>
+	<string>Stummschalten</string>
+	<key>My Scripts</key>
+	<string>Meine Skripte</string>
+	<key>N/A</key>
+	<string>N/A</string>
+	<key>N/A
+(Not Available)</key>
+	<string>N/A
+(Nicht verfügbar)</string>
+	<key>Name</key>
+	<string>Name</string>
+	<key>Native Open</key>
+	<string>Öffnen lokal</string>
+	<key>Needs Respring</key>
+	<string>Abmelden erforderlich</string>
+	<key>New Item</key>
+	<string>Neues Projekt</string>
+	<key>New Version: %@</key>
+	<string>Neue Version: %@</string>
+	<key>New version found: v%@
+Current version: v%@</key>
+	<string>Neue Version entdeckt: v%@
+Aktuelle Version: v%@</string>
+	<key>Next</key>
+	<string>Nächster Schritt</string>
+	<key>No</key>
+	<string>Nein</string>
+	<key>No Action</key>
+	<string>Keine Aktion</string>
+	<key>No Result</key>
+	<string>Keine Ergebnisse</string>
+	<key>No Scripts</key>
+	<string>Keine Skripte</string>
+	<key>No action</key>
+	<string>Keine Aktion</string>
+	<key>No description.</key>
+	<string>Es gibt keine Beschreibung.</string>
+	<key>No file can be found.
+Import file via File Sharing or iTunes.</key>
+	<string>Sie haben noch keine Dateien.
+Führen Sie die Dateien über Dateiaustausch oder iTunes ein.</string>
+	<key>No image
+Tap here to add</key>
+	<string>Keine Bilder
+Tippen Sie hier, um hinzuzufügen.</string>
+	<key>No item</key>
+	<string>Keine Elemente</string>
+	<key>No script can be found.</key>
+	<string>Sie haben noch keine Skripte.</string>
+	<key>No symbol definition found for this language.</key>
+	<string>Symboldefinitionen in der aktuellen Sprache nicht gefunden.</string>
+	<key>None</key>
+	<string>Keine</string>
+	<key>Not After</key>
+	<string>Ablaufzeit</string>
+	<key>Not Before</key>
+	<string>Inkrafttreten</string>
+	<key>Nothing will be performed.</key>
+	<string>Es passiert nichts.</string>
+	<key>OK</key>
+	<string>In Ordnung</string>
+	<key>Object Viewer</key>
+	<string>Objektansichter</string>
+	<key>Off</key>
+	<string>Schließen</string>
+	<key>Old data has been merged.</key>
+	<string>Die alten Daten wurden zusammengeführt.</string>
+	<key>On</key>
+	<string>Einschalten</string>
+	<key>Online Documents</key>
+	<string>Online-Dokumente</string>
+	<key>Only regular file, directory and symbolic link are supported.</key>
+	<string>Nur reguläre Dateien, Verzeichnisse und Symbolverknüpfungen unterstützt.</string>
+	<key>Open Remote Access</key>
+	<string>Fernzugriff öffnen</string>
+	<key>Open URL</key>
+	<string>URL öffnen</string>
+	<key>Open With</key>
+	<string>Öffnungsart</string>
+	<key>Open in Safari</key>
+	<string>In Safari öffnen</string>
+	<key>Open with...</key>
+	<string>Öffnungsart...</string>
+	<key>Operation Failed</key>
+	<string>Aktion fehlgeschlagen</string>
+	<key>Operation aborted.</key>
+	<string>Aktion beendet.</string>
+	<key>Operation completed.</key>
+	<string>Aktion abgeschlossen.</string>
+	<key>Operation failed (%d).</key>
+	<string>Aktion fehlgeschlagen (%d).</string>
+	<key>Operation succeed.</key>
+	<string>Aktion erfolgreich.</string>
+	<key>Original</key>
+	<string>Ursprüngliche Version</string>
+	<key>Other</key>
+	<string>Sonstiges</string>
+	<key>Others</key>
+	<string>Sonstiges</string>
+	<key>Outdated</key>
+	<string>Abgelaufen</string>
+	<key>Output</key>
+	<string>Ausgabe</string>
+	<key>Overwrite</key>
+	<string>Überschreiben</string>
+	<key>Overwrite Confirm</key>
+	<string>Bestätigung zum Überschreiben</string>
+	<key>Overwrite Failed</key>
+	<string>Fehler beim Überschreiben</string>
+	<key>Owner</key>
+	<string>Eigentümer</string>
+	<key>Package Operation</key>
+	<string>Vorgänge mit Installationspaket</string>
+	<key>Paste</key>
+	<string>Einfügen</string>
+	<key>Paste %@ to "%@"</key>
+	<string>Einfügen von %@ in "%@"</string>
+	<key>Paste to "%@"</key>
+	<string>Einfügen in "%@"</string>
+	<key>Pasteboard</key>
+	<string>Kopierbereich</string>
+	<key>Pasting process terminated: User interrupt occurred.</key>
+	<string>Einfügevorgang beendet: Benutzer hat die Aktion abgebrochen.</string>
+	<key>Path has been copied to the pasteboard.</key>
+	<string>Der Pfad wurde in die Zwischenablage kopiert.</string>
+	<key>Paths</key>
+	<string>Pfade</string>
+	<key>Permission</key>
+	<string>Rechte</string>
+	<key>Photos Library</key>
+	<string>Fotoalbum</string>
+	<key>Plain Text (*.txt)</key>
+	<string>Plain Text (*.txt)</string>
+	<key>Playback</key>
+	<string>Abspielen</string>
+	<key>Please confirm these information.
+
+The data source is provided by third party author. If you encounter a problem, please contact its author by the contact details under the previous page. Tap "Save" if you can make sure that the source is trusted.</key>
+	<string>Bitte bestätigen Sie diese Informationen.
+
+Diese Datenquelle stammt von einem Drittanbieter. Sollten Probleme auftreten, wenden Sie sich bitte über die Kontaktdaten unten auf der vorherigen Seite an den Autor. Wenn Sie der Datenquelle vertrauen, tippen Sie einfach auf "Speichern", um fortzufahren.</string>
+	<key>Please download this image from iCloud.</key>
+	<string>Laden Sie dieses Bild von iCloud herunter.</string>
+	<key>Please enter "CLEAR".</key>
+	<string>Geben Sie "CLEAR" ein.</string>
+	<key>Please enter a valid configuration file path.</key>
+	<string>Geben Sie einen gültigen Pfad zur Konfigurationsdatei ein.</string>
+	<key>Please enter a valid document directory.</key>
+	<string>Geben Sie ein gültiges Dokumentenverzeichnis ein.</string>
+	<key>Please enter a valid positive integer.</key>
+	<string>Geben Sie eine gültige positive ganze Zahl ein.</string>
+	<key>Please read our "Terms Of Service" for more than 5 seconds, %ld seconds left.</key>
+	<string>Lesen Sie unseren Servicevertrag sorgfältig durch – mindestens 5 Sekunden, es bleiben noch %ld Sekunden.</string>
+	<key>Please select a directory.</key>
+	<string>Wählen Sie ein Verzeichnis aus.</string>
+	<key>Please setup "Mail" to send mail feedback directly.</key>
+	<string>Konfigurieren Sie den E-Mail-Client, um direkt E-Mails zur Rückmeldung zu senden.</string>
+	<key>Pop-up Menu</key>
+	<string>Menü aufrufen</string>
+	<key>Popular</key>
+	<string>Beliebt</string>
+	<key>Ports</key>
+	<string>Ports</string>
+	<key>Ports range from 10000 to 65535. Set discovery, file transfer or log ports to 0 to disable the service.</key>
+	<string>Ports können zwischen 10000 und 65535 liegen. Setzen Sie den Erkennungs-, Dateiübertragungs- oder Log-Port auf 0, um den jeweiligen Dienst zu deaktivieren.</string>
+	<key>Position</key>
+	<string>Position</string>
+	<key>Position &amp; Color</key>
+	<string>Position und Farbe</string>
+	<key>Power Button</key>
+	<string>Power-Knopf</string>
+	<key>Press "Home" button to quit.
+Tap to dismiss this notice.</key>
+	<string>Drücken Sie die Home-Taste, um zu verlassen.
+Tippen Sie, um diese Meldung zu ignorieren.</string>
+	<key>Press "Volume +"</key>
+	<string>"Lautstärke +" drücken</string>
+	<key>Press "Volume -"</key>
+	<string>"Lautstärke -" drücken</string>
+	<key>Press &amp; Hold "Volume +"</key>
+	<string>"Lautstärke +" gedrückt halten</string>
+	<key>Press &amp; Hold "Volume -"</key>
+	<string>"Lautstärke -" gedrückt halten</string>
+	<key>Preview</key>
+	<string>Voranschau</string>
+	<key>Property</key>
+	<string>Eigenschaften</string>
+	<key>Provider</key>
+	<string>Anbieter</string>
+	<key>QR Scan</key>
+	<string>QR-Code scannen</string>
+	<key>QRCode</key>
+	<string>QR-Code</string>
+	<key>QRCode Scan</key>
+	<string>QR-Code scannen</string>
+	<key>Quit</key>
+	<string>Beenden</string>
+	<key>Quit Confirm</key>
+	<string>Bestätigen und beenden</string>
+	<key>Quit Now</key>
+	<string>Sofort beenden</string>
+	<key>Ranking</key>
+	<string>Bewertung</string>
+	<key>Read</key>
+	<string>Lesen</string>
+	<key>Read Only</key>
+	<string>Nur-Lese-Modus</string>
+	<key>Reboot Device</key>
+	<string>Gerät neu starten</string>
+	<key>Reboot Now</key>
+	<string>Sofort neu starten</string>
+	<key>Reboot this device? The connection may be lost after restarting.</key>
+	<string>Dieses Gerät neu starten? Die Verbindung kann nach dem Neustart verloren gehen.</string>
+	<key>Recovery</key>
+	<string>Wiederherstellung</string>
+	<key>Rectangle</key>
+	<string>Rechteck</string>
+	<key>Recursively</key>
+	<string>Rekursion</string>
+	<key>Redirect Confirm</key>
+	<string>Bestätigen und wechseln</string>
+	<key>Regular Expression</key>
+	<string>Reguläre Ausdrücke</string>
+	<key>Regular File</key>
+	<string>Standarddatei</string>
+	<key>Regular Lua File</key>
+	<string>Standard-Lua-Datei</string>
+	<key>Regular Text File</key>
+	<string>Standard-Textdatei</string>
+	<key>Remind me later</key>
+	<string>Mich später erinnern</string>
+	<key>Remind me tomorrow</key>
+	<string>Mich morgen erinnern</string>
+	<key>Remote</key>
+	<string>Remote</string>
+	<key>Remote Access</key>
+	<string>Fernzugriff</string>
+	<key>Remote address has been copied to the pasteboard.</key>
+	<string>Die Remote-Adresse wurde in die Zwischenablage kopiert.</string>
+	<key>Remove after installation</key>
+	<string>Installationspaket nach erfolgreicher Installation entfernen</string>
+	<key>Remove all logs in "%@"?</key>
+	<string>Entfernen aller Protokolle aus %@?</string>
+	<key>Remove all text in "%@"?</key>
+	<string>Entfernen aller Texte aus %@?</string>
+	<key>Removing process terminated: User interrupt occurred.</key>
+	<string>Beendigung des Löschprozesses: Benutzer beendet die Aktion.</string>
+	<key>Rename</key>
+	<string>Umbenennen</string>
+	<key>Repeat</key>
+	<string>Wiederholung</string>
+	<key>Repeat Times</key>
+	<string>Anzahl der Wiederholungen</string>
+	<key>Replace</key>
+	<string>Ersetzen</string>
+	<key>Replace All</key>
+	<string>Alle ersetzen</string>
+	<key>Replace Now</key>
+	<string>Sofort ersetzen</string>
+	<key>Replace...</key>
+	<string>Ersetzen…</string>
+	<key>Reset</key>
+	<string>Zurücksetzen</string>
+	<key>Reset Defaults</key>
+	<string>Auf Initialwerte zurücksetzen</string>
+	<key>Respring</key>
+	<string>Abmelden</string>
+	<key>Respring Device</key>
+	<string>Gerät abmelden</string>
+	<key>Respring Now</key>
+	<string>Sofort abmelden</string>
+	<key>Restart Daemon</key>
+	<string>Dienst neu starten</string>
+	<key>Restart Device</key>
+	<string>Gerät neu starten</string>
+	<key>Restart Now</key>
+	<string>Sofort neu starten</string>
+	<key>Restart Required</key>
+	<string>Neustart erforderlich</string>
+	<key>Restart XXTouch to apply the new interface language.</key>
+	<string>XXTouch neu starten, um die neue Sprache anzuwenden.</string>
+	<key>Restart daemon, please wait...</key>
+	<string>Warteschleife wird neu gestartet, bitte warten...</string>
+	<key>Restarting...</key>
+	<string>Wird neu gestartet...</string>
+	<key>Restore Default Ports</key>
+	<string>Standardports wiederherstellen</string>
+	<key>Restore to default.</key>
+	<string>Standardwerte wiederherstellen.</string>
+	<key>Retry</key>
+	<string>Erneut versuchen</string>
+	<key>Retry Recovery</key>
+	<string>Wiederherstellung erneut versuchen</string>
+	<key>Retrying the previous change.</key>
+	<string>Die vorherige Änderung wird erneut versucht.</string>
+	<key>Return Key</key>
+	<string>Enter-Taste</string>
+	<key>Root</key>
+	<string>Stamm</string>
+	<key>Root Directory</key>
+	<string>Stammverzeichnis</string>
+	<key>RuanMao Cloud</key>
+	<string>Skript suchen</string>
+	<key>Run</key>
+	<string>Ausführen</string>
+	<key>Runtime data needs to be recovered before settings can be changed.</key>
+	<string>Die Laufzeitdaten müssen wiederhergestellt werden, bevor die Einstellungen geändert werden können.</string>
+	<key>Save</key>
+	<string>Speichern</string>
+	<key>Save to Camera Roll</key>
+	<string>In die Kamera-Ablage speichern</string>
+	<key>Scan</key>
+	<string>Scannen</string>
+	<key>Scan Error</key>
+	<string>Scannfehler</string>
+	<key>Scan result has been saved.</key>
+	<string>Scansergebnisse wurden gespeichert.</string>
+	<key>Script Log</key>
+	<string>Skript-Log</string>
+	<key>Script Running</key>
+	<string>Skript läuft</string>
+	<key>Script Signature</key>
+	<string>Skriptsignatur</string>
+	<key>Scripts</key>
+	<string>Skripte</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Before installing an older version that does not support device-specific directories, turn this switch off and finish moving the data back.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>Nach der Migration können Skripte oder Werkzeuge mit festen Verzeichnispfaden möglicherweise nicht mehr auf Dateien zugreifen. Passen Sie diese Pfade bei Bedarf an.
+
+Bevor Sie eine ältere Version installieren, die keine gerätespezifischen Verzeichnisse unterstützt, schalten Sie diese Option aus und warten Sie, bis die Daten vollständig zurückverschoben wurden.
+
+Beenden Sie laufende Skripte vor der Migration. Die App wird beim Start der Migration geschlossen und danach wieder geöffnet, wenn sie sich zuvor im Vordergrund befand.</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Wait until the data has been moved back before installing an older version.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>Nach der Migration können Skripte oder Werkzeuge mit festen Verzeichnispfaden möglicherweise nicht mehr auf Dateien zugreifen. Passen Sie diese Pfade bei Bedarf an.
+
+Warten Sie, bis die Daten vollständig zurückverschoben wurden, bevor Sie eine ältere Version installieren.
+
+Beenden Sie laufende Skripte vor der Migration. Die App wird beim Start der Migration geschlossen und danach wieder geöffnet, wenn sie sich zuvor im Vordergrund befand.</string>
+	<key>Search</key>
+	<string>Suche</string>
+	<key>Search "%@"</key>
+	<string>Suche nach "%@"</string>
+	<key>Search Application</key>
+	<string>Anwendungen suchen</string>
+	<key>Search Files</key>
+	<string>Dateien suchen</string>
+	<key>Search Log</key>
+	<string>Protokolle suchen</string>
+	<key>Search Results (%ld)</key>
+	<string>Suchergebnisse (%ld)</string>
+	<key>Search RuanMao Cloud</key>
+	<string>Ruoanmao Cloud suchen</string>
+	<key>Search Symbol</key>
+	<string>Symbole suchen</string>
+	<key>Search User Defaults</key>
+	<string>Benutzerpräferenzen suchen</string>
+	<key>Search...</key>
+	<string>Suchen…</string>
+	<key>Select</key>
+	<string>Auswählen</string>
+	<key>Select Boot Script</key>
+	<string>Wählen Sie einen Starteintrag aus.</string>
+	<key>Select Photos</key>
+	<string>Wählen Sie ein Foto aus.</string>
+	<key>Select a color by tapping on image.</key>
+	<string>Tippen, um die Farbe eines beliebigen Punkts im Bild auszuwählen.</string>
+	<key>Select a key event</key>
+	<string>Wählen Sie ein Tastenevent aus.</string>
+	<key>Select a location by dragging 📌</key>
+	<string>Ziehen, um Standort auszuwählen 📌</string>
+	<key>Select a position by tapping on image.</key>
+	<string>Tippen, um einen beliebigen Punkt im Bild auszuwählen.</string>
+	<key>Select a rectangle area by dragging its corners.</key>
+	<string>Ziehen an den Eckpunkten eines Rechtecks, um Bereich auszuwählen.</string>
+	<key>Select an application.</key>
+	<string>Wählen Sie eine Anwendung aus.</string>
+	<key>Select an image from album.</key>
+	<string>Ein Bild aus dem Album auswählen</string>
+	<key>Select item from the left panel</key>
+	<string>Wählen Sie ein Projekt im linken Panel aus.</string>
+	<key>Select several positions by tapping on image.</key>
+	<string>Tippen, um mehrere Punkte im Bild auszuwählen.</string>
+	<key>Select some applications.</key>
+	<string>Wählen Sie einige Anwendungen aus.</string>
+	<key>Selected</key>
+	<string>Ausgewählt</string>
+	<key>Selected Applications (%lu)</key>
+	<string>Ausgewählte Anwendung (%lu)</string>
+	<key>Serial Number</key>
+	<string>Seriennummer</string>
+	<key>Server message: %@.</key>
+	<string>Servernachricht: %@.</string>
+	<key>Service Port</key>
+	<string>Dienstport</string>
+	<key>Set GID</key>
+	<string>GID einstellen</string>
+	<key>Set Permission</key>
+	<string>Rechte einstellen</string>
+	<key>Set UID</key>
+	<string>UID einstellen</string>
+	<key>Settings</key>
+	<string>Einstellungen</string>
+	<key>Settings Saved</key>
+	<string>Einstellungen gespeichert</string>
+	<key>Shift Left</key>
+	<string>Einschränken der Einrückung</string>
+	<key>Shift Right</key>
+	<string>Einrückung erhöhen</string>
+	<key>Shortcut Config</key>
+	<string>Schnellzugriffseinstellungen</string>
+	<key>Show Invisible Characters</key>
+	<string>Steuerzeichen anzeigen</string>
+	<key>Show/Hide Keyboard</key>
+	<string>Tastatur anzeigen/verbergen</string>
+	<key>Size</key>
+	<string>Abmessungen</string>
+	<key>Snippet Error</key>
+	<string>Fehler im Code-Ausschnitt</string>
+	<key>Snippet Viewer</key>
+	<string>Code-Ausschnitt-Editor</string>
+	<key>Soft Tabs</key>
+	<string>Weiches Einrücken</string>
+	<key>Sort</key>
+	<string>Sortieren</string>
+	<key>Sort Field</key>
+	<string>Sortierfeld</string>
+	<key>Sort Order</key>
+	<string>Sortierreihenfolge</string>
+	<key>Sort by Modification Date Descend</key>
+	<string>Nach Änderungsdatum absteigend sortieren</string>
+	<key>Sort by Name Ascend</key>
+	<string>Nach Namen aufsteigend sortieren</string>
+	<key>Source URL</key>
+	<string>Quell-URL</string>
+	<key>Source URL has been copied to the pasteboard.</key>
+	<string>Quell-URL wurde in den Zwischenablag kopiert.</string>
+	<key>Space Key</key>
+	<string>Leerzeichen-Taste</string>
+	<key>Special</key>
+	<string>Sonder</string>
+	<key>Speed</key>
+	<string>Geschwindigkeit</string>
+	<key>Speed and Repeat Settings</key>
+	<string>Einstellungen für Geschwindigkeit und Schleifen</string>
+	<key>Spell Checking</key>
+	<string>Rechtschreibprüfung</string>
+	<key>Spotlight Key</key>
+	<string>Spotlight-Taste</string>
+	<key>Start Migration</key>
+	<string>Migration starten</string>
+	<key>Statistics</key>
+	<string>Statistiken</string>
+	<key>Status</key>
+	<string>Status</string>
+	<key>Sticky</key>
+	<string>Klebstoff</string>
+	<key>Stop</key>
+	<string>Stopp</string>
+	<key>Stop Current Script</key>
+	<string>Aktuelles Skript beenden</string>
+	<key>Stop the running script before migrating directories.</key>
+	<string>Beenden Sie das laufende Skript, bevor Sie Verzeichnisse migrieren.</string>
+	<key>Style</key>
+	<string>Stil</string>
+	<key>Successfully saved to "%@".</key>
+	<string>Erfolgreich in "%@" gespeichert.</string>
+	<key>Suggested</key>
+	<string>Empfehlungen</string>
+	<key>Switching directories failed. The previous directory has been restored.</key>
+	<string>Der Verzeichniswechsel ist fehlgeschlagen. Das vorherige Verzeichnis wurde wiederhergestellt.</string>
+	<key>Symbolic Link</key>
+	<string>Symbolischer Link</string>
+	<key>Symbols</key>
+	<string>Symboltabelle</string>
+	<key>Sync Failed</key>
+	<string>Synchronisierungsfehler</string>
+	<key>Syntax Definition</key>
+	<string>Syntaxdefinition</string>
+	<key>Syntax Highlight</key>
+	<string>Syntaxhervorhebung</string>
+	<key>Syntax highlighting is disabled for files larger than %luMB.</key>
+	<string>Dateien größer als %lu MB haben keine Syntaxhervorhebung mehr.</string>
+	<key>System</key>
+	<string>System</string>
+	<key>System Applications</key>
+	<string>Systemanwendungen</string>
+	<key>TCP ports cannot be duplicated.</key>
+	<string>TCP-Ports dürfen nicht mehrfach verwendet werden.</string>
+	<key>TXT</key>
+	<string>TXT</string>
+	<key>Tab Key</key>
+	<string>Tab-Taste</string>
+	<key>Tabs</key>
+	<string>Einrückungszeichen</string>
+	<key>Tap "Install" to continue...</key>
+	<string>Tippen Sie kurz auf "Installieren", um fortzufahren...</string>
+	<key>Tap "Respring" to continue...</key>
+	<string>Tippen Sie kurz auf "Ausloggen", um fortzufahren...</string>
+	<key>Tap here to add a directory.</key>
+	<string>Tippen, um ein Verzeichnis hinzuzufügen</string>
+	<key>Tap here to add a file.</key>
+	<string>Tippen, um eine Datei hinzuzufügen.</string>
+	<key>Tap here to setup configuration file in Safari.</key>
+	<string>Tippen Sie hier, um die Beschreibungsdatei in Safari zu installieren.</string>
+	<key>Tap to load more...</key>
+	<string>Tippen, um mehr anzuzeigen...</string>
+	<key>Target Path</key>
+	<string>Zielpfad</string>
+	<key>Target Path has been copied to the pasteboard.</key>
+	<string>Zielpfad wurde in den Zwischenablage kopiert.</string>
+	<key>Temporarily XPP Bundle cleaned: "%@".</key>
+	<string>Temporäre XPP-Skriptdatei "%@" wurde gelöscht.</string>
+	<key>Temporarily directory "%@" already exists.</key>
+	<string>Temporäres Verzeichnis "%@" existiert bereits.</string>
+	<key>Temporarily file "%@" already exists.</key>
+	<string>Temporärer Datei "%@" liegt bereits vor.</string>
+	<key>Terms Of Service (XXTouch)</key>
+	<string>XXTouch-Dienstprotokoll</string>
+	<key>Test</key>
+	<string>Testen</string>
+	<key>Text</key>
+	<string>Text</string>
+	<key>Text Content</key>
+	<string>Textinhalt</string>
+	<key>Text Editor</key>
+	<string>Texteditor</string>
+	<key>Text Viewer</key>
+	<string>Textansicht</string>
+	<key>The alias "%@" can't be opened because the original item can't be found.</key>
+	<string>Der Ersatz "%@" kann nicht geöffnet werden, da das Original fehlt.</string>
+	<key>The content of log file "%@" is empty.</key>
+	<string>Der Inhalt der Protokolldatei "%@" ist leer.</string>
+	<key>The content of text file "%@" is empty.</key>
+	<string>Inhalt der Textdatei "%@" ist leer.</string>
+	<key>The current file could not be saved. Migration was not started.</key>
+	<string>Die aktuelle Datei konnte nicht gespeichert werden. Die Migration wurde nicht gestartet.</string>
+	<key>The daemon has been restarted.</key>
+	<string>Neustart des Daemons abgeschlossen.</string>
+	<key>The directory change failed.</key>
+	<string>Die Verzeichnisänderung ist fehlgeschlagen.</string>
+	<key>The directory operation has finished. Close and reopen the app to continue.</key>
+	<string>Der Verzeichnisvorgang ist abgeschlossen. Schließe die App und öffne sie erneut, um fortzufahren.</string>
+	<key>The information below is provided by the third party script author.</key>
+	<string>Die folgenden Informationen stammen vom Autor des Drittanbieter-Skripts.</string>
+	<key>The information on this page is provided by RuanMao Cloud.</key>
+	<string>Die Informationen auf dieser Seite werden von Ruanmao Cloud bereitgestellt.</string>
+	<key>The language preference was saved. Close XXTouch and open it again to apply the change.</key>
+	<string>Die Spracheinstellungen wurden gespeichert. Schließen und XXTouch erneut öffnen, um die Änderungen anzuwenden.</string>
+	<key>The member type of "%@" should be "%@".</key>
+	<string>"%@" muss denselben Typ wie "%@" haben.</string>
+	<key>The new ports are active.</key>
+	<string>Die neuen Ports sind aktiv.</string>
+	<key>The previous change needs recovery before the runtime service can start.</key>
+	<string>Die vorherige Änderung muss wiederhergestellt werden, bevor der Runtime-Dienst gestartet werden kann.</string>
+	<key>The previous directory change must be recovered before settings can be changed.</key>
+	<string>Die vorherige Verzeichnisänderung muss wiederhergestellt werden, bevor die Einstellungen geändert werden können.</string>
+	<key>The runtime service did not respond in time.</key>
+	<string>Der Runtime-Dienst hat nicht rechtzeitig geantwortet. Versuchen Sie es später erneut.</string>
+	<key>The runtime service does not support this operation yet.</key>
+	<string>Der Runtime-Dienst unterstützt diesen Vorgang noch nicht.</string>
+	<key>The server "%@" is using a self-signed or untrusted certificate.
+
+This connection may not be secure. Are you sure you want to continue?</key>
+	<string>Der Server "%@" verwendet ein selbstsigniertes oder unglaubwürdiges Zertifikat.
+
+Diese Verbindung könnte unsicher sein. Sind Sie sicher, fortfahren zu wollen?</string>
+	<key>The service port must be between 10000 and 65535. Discovery, file transfer and log ports also accept 0 to disable the service.</key>
+	<string>Der Dienstport muss zwischen 10000 und 65535 liegen. Für den Erkennungs-, Dateiübertragungs- und Log-Port ist auch 0 zulässig, um den jeweiligen Dienst zu deaktivieren.</string>
+	<key>The size of "%@" and "%@" does not match.</key>
+	<string>"%@" und "%@" haben unterschiedliche Abmessungen.</string>
+	<key>Theme</key>
+	<string>Theme</string>
+	<key>This XPP Bundle does not support the resolution of this device.
+You can find the supported resolutions in extended item properties.</key>
+	<string>Dieses Skriptpaket unterstützt die Auflösung des aktuellen Geräts nicht.
+Prüfen Sie in den Erweiterungs-Eigenschaften des Projekts die unterstützten Auflösungen.</string>
+	<key>This feature is not supported.</key>
+	<string>Diese Funktion wird im aktuellen System derzeit nicht unterstützt.</string>
+	<key>This feature requires iOS 8.0 or later.</key>
+	<string>Diese Funktion erfordert iOS 8.0 oder eine neuere Version.</string>
+	<key>This feature requires iOS 9.0 or later.</key>
+	<string>Diese Funktion erfordert iOS 9.0 oder eine neuere Version.</string>
+	<key>This operation will kill SpringBoard and all user applications.</key>
+	<string>Durch diese Aktion wird das Gerät ausgeloggt und alle Anwendungen gewaltsam geschlossen.</string>
+	<key>This operation will kill all applications and reset icon caches, which may cause icons to disappear.</key>
+	<string>Durch diese Aktion werden alle Anwendungen gewaltsam geschlossen und der Icon-Cache zurückgesetzt, was zum Verlust von Icons führen kann.</string>
+	<key>This operation will kill all user applications, and remove all the documents and caches of them.
+Please enter "CLEAR" to continue.</key>
+	<string>Durch diese Aktion werden alle Anwendungen gezwungenermaßen geschlossen sowie alle Dokumente und Daten dieser Apps entfernt.
+Tippen Sie "CLEAR", um mit der Bereinigung fortzufahren.</string>
+	<key>This operation will reset system location caches.</key>
+	<string>Durch diese Aktion wird der System-Geolokations-Cache zurückgesetzt.</string>
+	<key>This operation will restart daemon, and wait until it launched.</key>
+	<string>Durch diese Aktion wird der Daemon neu gestartet und auf Abschluss der Aktion gewartet.</string>
+	<key>This operation will shut down the device and launch it again.</key>
+	<string>Durch diese Aktion wird das Gerät heruntergefahren und neu gestartet.</string>
+	<key>This page is provided by the script producer.</key>
+	<string>Der Inhalt dieser Seite wird vom Skriptentwickler bereitgestellt.</string>
+	<key>Thread terminated.</key>
+	<string>Thread beendet</string>
+	<key>Title</key>
+	<string>Titel</string>
+	<key>Torch is not available.</key>
+	<string>Blitz nicht verfügbar.</string>
+	<key>Trash</key>
+	<string>Löschen</string>
+	<key>Troubleshooting</key>
+	<string>Fehlerbehebung</string>
+	<key>Try Again</key>
+	<string>Erneut versuchen</string>
+	<key>Try it!</key>
+	<string>Ausprobieren</string>
+	<key>Turn on the switch: 
+- Access the Web/WebDAV Server. 
+- Upload file(s) to device via Wi-Fi.</key>
+	<string>Fernzugriff aktivieren, um: 
+- Auf den Web-/WebDAV-Server zuzugreifen. 
+- Dateien über WLAN auf das Gerät hochzuladen.</string>
+	<key>Turn to "Settings &gt; Privacy &gt; Camera" and enable %@ to use your camera.</key>
+	<string>Gehen Sie zu "Einstellungen &gt; Privatsphäre &gt; Kamera" und erlauben Sie %@ die Nutzung Ihrer Kamera.</string>
+	<key>Type</key>
+	<string>Typ</string>
+	<key>Unable to Close</key>
+	<string>Schließen nicht möglich</string>
+	<key>Unable to Restart</key>
+	<string>Es ist nicht möglich, neu zu starten.</string>
+	<key>Unable to connect to the runtime service.</key>
+	<string>Verbindung zum Runtime-Dienst nicht möglich.</string>
+	<key>Unable to find available ports.</key>
+	<string>Es konnten keine verfügbaren Ports gefunden werden.</string>
+	<key>Unable to save settings.</key>
+	<string>Die Einstellungen konnten nicht gespeichert werden.</string>
+	<key>Unarchive</key>
+	<string>Entarchivieren</string>
+	<key>Unarchive "%@" to current directory?</key>
+	<string>Entpacken von "%@" in den aktuellen Ordner?</string>
+	<key>Unarchive Confirm</key>
+	<string>Bestätigung zum Entarchivieren</string>
+	<key>Unarchiver</key>
+	<string>Entpacker</string>
+	<key>Unarchiving "%@" to "%@"</key>
+	<string>Entpacken von "%@" in "%@"</string>
+	<key>Unarchiving process terminated: User interrupt occurred.</key>
+	<string>Entarchivierungsprozess beendet: Benutzer hat die Aktion beendet.</string>
+	<key>Undefined</key>
+	<string>Nicht definiert</string>
+	<key>Unicode (UTF-8)</key>
+	<string>Unicode (UTF-8)</string>
+	<key>Unique ID</key>
+	<string>Eindeutiger Identifikator (UDID)</string>
+	<key>Unix (LF)</key>
+	<string>Unix (LF)</string>
+	<key>Unknown</key>
+	<string>Unbekannt</string>
+	<key>Unknown server response (%@).</key>
+	<string>Unbekannte Serverantwort (%@).</string>
+	<key>Unknown server response type (%@).</key>
+	<string>Unbekannter Serverantwortstyp (%@).</string>
+	<key>Unlimited</key>
+	<string>Keine Einschränkungen</string>
+	<key>Unselected Applications (%lu)</key>
+	<string>Keine ausgewählte Anwendung (%lu)</string>
+	<key>Unsupported Pasteboard URL: "%@".</key>
+	<string>Ununterstützter Clipboard-Link: "%@".</string>
+	<key>Unsupported package format.
+Supported formats are: deb, ipa.</key>
+	<string>Nicht unterstütztes Paketformat.
+Unterstützte Formate: deb, ipa.</string>
+	<key>Untitled</key>
+	<string>Ungenannt</string>
+	<key>Untrusted Certificate</key>
+	<string>Unzuverlässiges Zertifikat</string>
+	<key>Use Device-specific Directory</key>
+	<string>Gerätespezifisches Verzeichnis verwenden</string>
+	<key>Use this viewer to open all documents like this one.</key>
+	<string>Mit diesem Editor alle Dokumente dieses Typs ansehen.</string>
+	<key>User Applications</key>
+	<string>Benutzeranwendungen</string>
+	<key>User Defaults</key>
+	<string>Benutzerpräferenzen</string>
+	<key>Value</key>
+	<string>Wert</string>
+	<key>Version</key>
+	<string>Version</string>
+	<key>View History</key>
+	<string>Historie</string>
+	<key>Volume +</key>
+	<string>Lautstärke +</string>
+	<key>Volume -</key>
+	<string>Lautstärke -</string>
+	<key>Warning</key>
+	<string>Warnung</string>
+	<key>Warning: Bootscript could leave system at a unpredictable state. You can hold "Volume +" before booting to stop vulnerable script from being launched.</key>
+	<string>Warnung: Starteinstellungen beim Starten des Geräts können das System in einen unvorhersehbaren Zustand versetzen. Halten Sie vor dem Start „Lautstärke +“ gedrückt, um schädliche Skripte zu verhindern.</string>
+	<key>Web Browser</key>
+	<string>Webbrowser</string>
+	<key>Where</key>
+	<string>Position</string>
+	<key>Width</key>
+	<string>Breite</string>
+	<key>Will open url: 
+"%@", continue?</key>
+	<string>Wird gleich URL öffnen: 
+"%@", Fortsetzen?</string>
+	<key>Windows (CRLF)</key>
+	<string>Windows (CRLF)</string>
+	<key>Word Column</key>
+	<string>Zeilenbreite</string>
+	<key>Word Count</key>
+	<string>Wortanzahl</string>
+	<key>Word Wrap</key>
+	<string>Zeilen umbruch</string>
+	<key>Workspace</key>
+	<string>Arbeitsbereich</string>
+	<key>Write</key>
+	<string>Schreiben</string>
+	<key>XUI Error</key>
+	<string>XUI-Fehler</string>
+	<key>XXTouch could not restart automatically. Please open it manually.</key>
+	<string>XXTouch startet nicht automatisch, öffnen Sie es manuell.</string>
+	<key>Yes</key>
+	<string>Ja</string>
+	<key>You cannot share directory.</key>
+	<string>Teilen des Verzeichnisses nicht erlaubt.</string>
+	<key>You have unsaved changes.</key>
+	<string>Es gibt ungespeicherte Änderungen.</string>
+	<key>You should respring your device to continue using this application.</key>
+	<string>Von diesem Gerät abmelden, um die Anwendung weiterhin zu nutzen.</string>
+	<key>You will be redirected to "Safari" and "Preferences".
+Follow the instruction to finish configuration.</key>
+	<string>Wird gleich zu den Apps "Safari" und "Einstellungen" wechseln.
+Sie leiten Sie bei der Konfiguration durch.</string>
+	<key>You will be redirected to the ordering page.
+Follow that page to finish your order.</key>
+	<string>Wird gleich zu einer externen Zahlenseite weitergeleitet.
+Auf dieser Seite erhalten Sie Anleitungen zur Bezahlung.</string>
+	<key>You will be redirected to the page hosted by RuanMao Cloud.
+Follow that page to finish your order.</key>
+	<string>Wird gleich zu einer von SoftCat Cloud bereitgestellten Seite weitergeleitet.
+Auf dieser Seite erhalten Sie Anleitungen zur Bezahlung.</string>
+	<key>Your version v%@ is up-to-date with remote.</key>
+	<string>Diese Anwendungsversion v%@ ist die neueste.</string>
+	<key>[%@]
+Path "%@" (treated as "NSArray") is empty.</key>
+	<string>[%@]
+Der Pfad "%@" (als "NSArray") ist leer.</string>
+	<key>[%@]
+Path "%@" is missing.</key>
+	<string>[%@]
+Der Pfad "%@" fehlt.</string>
+	<key>[%@]
+Path "%@" should be "%@".</key>
+	<string>[%@]
+Der Pfad "%@" sollte "%@" sein.</string>
+	<key>[%@]
+Path "items[%lu]", %@</key>
+	<string>[%@]
+Pfad "items[%lu]", %@</string>
+	<key>[%@]
+The key of path "%@" is undefined.</key>
+	<string>[%@]
+Der Schlüssel des Pfades "%@" ist nicht definiert.</string>
+	<key>[%@]
+The selector "%@" is unknown.</key>
+	<string>[%@]
+Der Selektor "%@" ist ungültig.</string>
+	<key>[%@]
+The value of path "%@" ("%@") is invalid.</key>
+	<string>[%@]
+Der Wert des Pfades "%@" ("%@") ist ungültig.</string>
+	<key>[ERROR] %@</key>
+	<string>[Fehler] %@</string>
+	<key>[FAILED] %@</key>
+	<string>[Fehler] %@</string>
+	<key>iOS Version</key>
+	<string>iOS-Version</string>
+	<key>key "%@" ("%@") is invalid.</key>
+	<string>Der Wert des Schlüssels "%@" ("%@") ist ungültig.</string>
+	<key>key "%@", should be "%@".</key>
+	<string>Der Schlüssel "%@" muss "%@" sein.</string>
+	<key>local play_speed = %@  -- Speed</key>
+	<string>local play_speed = %@  -- Geschwindigkeit (Speed)</string>
+	<key>local play_times = %@  -- Repeat Times</key>
+	<string>local play_times = %@  -- Anzahl der Wiederholungen (Repeat Times)</string>
+	<key>of</key>
+	<string>/</string>
+	<key>photo</key>
+	<string>Bilder anhängen</string>
+	<key>photos</key>
+	<string>Bilder anhängen</string>
+	<key>pt</key>
+	<string>pt</string>
+	<key>the value "%@" of key "%@" is invalid.</key>
+	<string>Der Wert "%@" für die Taste "%@" ist ungültig.</string>
+	<key>v1.0</key>
+	<string>v1.0</string>
+</dict>
+</plist>

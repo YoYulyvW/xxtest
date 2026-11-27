@@ -53,6 +53,26 @@ echo "==> 编译 SwiftUI 源码"
 # shellcheck disable=SC2086
 LOGDIR="$(dirname "$OUT_ABS")"
 mkdir -p "$LOGDIR"
+
+# Lua 5.3.6 的 C 源码要一起编进去（Sources/CLua）
+CLUA_DIR="$SRC/Sources/CLua"
+LUA_OBJS=""
+if [ -d "$CLUA_DIR" ]; then
+  echo "==> 编译 Lua 5.3.6 运行时"
+  LUA_BUILD="$WORK/lua"
+  mkdir -p "$LUA_BUILD"
+  for c in "$CLUA_DIR"/*.c; do
+    base="$(basename "$c" .c)"
+    case "$base" in
+      lua|luac) continue ;;
+    esac
+    xcrun -sdk iphoneos clang -c "$c" -o "$LUA_BUILD/$base.o" \
+      -target "$TARGET" -isysroot "$SDK" -O2 -w \
+      -DLUA_COMPAT_5_2 -DLUA_USE_MACOSX -I"$CLUA_DIR"
+    LUA_OBJS="$LUA_OBJS $LUA_BUILD/$base.o"
+  done
+  echo "    Lua 对象: $(echo $LUA_OBJS | wc -w) 个"
+fi
 if xcrun -sdk iphoneos swiftc \
   -target "$TARGET" \
   -sdk "$SDK" \
@@ -61,7 +81,10 @@ if xcrun -sdk iphoneos swiftc \
   -framework SwiftUI \
   -framework UIKit \
   -framework Foundation \
+  -import-objc-header "$SRC/Sources/CLua/XXTouchReplica-Bridging-Header.h" \
+  -Xcc -I"$SRC/Sources/CLua" \
   $SOURCES \
+  $LUA_OBJS \
   -o "$WORK/$APPNAME" > "$WORK/swiftc.log" 2>&1
 then
   rc=0
@@ -100,7 +123,14 @@ APPDIR="$WORK/$APPNAME.app"
 mkdir -p "$APPDIR"
 cp "$WORK/$APPNAME" "$APPDIR/$APPNAME"
 cp Info.plist "$APPDIR/Info.plist"
-if [ -d Resources ]; then cp -a Resources/. "$APPDIR/"; fi
+if [ -d Resources ]; then
+  cp -a Resources/. "$APPDIR/"
+  # .lproj 要在 .app 根目录，NSLocalizedString 才认得出语言包
+  for lproj in "$APPDIR"/*.lproj; do
+    [ -d "$lproj" ] || continue
+    echo "    资源: $(basename "$lproj")"
+  done
+fi
 
 echo "==> ldid ad-hoc 重签（保留 entitlement）"
 cd "$APPDIR"

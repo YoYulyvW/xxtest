@@ -14,21 +14,21 @@ struct XXTouchReplicaApp: App {
     }
 }
 
-/// 根界面：文件浏览器 + 脚本列表 + 设置，三个 tab。
+/// 根界面：文件浏览器 + 脚本 + 设备 + 设置。
 /// 原版是 UITabBarController，图标名形如 `XXTExplorerViewSectionHomeSeriesRootIcon`。
-///
-/// iOS 15：每个 tab 各自用 `NavigationView`，不用 iOS 16 的 `NavigationStack`。
 struct RootView: View {
     @EnvironmentObject private var settings: SettingsModel
 
     var body: some View {
         TabView {
             ExplorerView()
-                .tabItem { Label("Files", systemImage: "folder") }
+                .tabItem { Label(L("Files"), systemImage: "folder") }
             ScriptsView()
-                .tabItem { Label("Scripts", systemImage: "doc.text") }
+                .tabItem { Label(L("Scripts"), systemImage: "doc.text") }
+            DeviceView()
+                .tabItem { Label(L("Device"), systemImage: "iphone") }
             SettingsView()
-                .tabItem { Label("Settings", systemImage: "gearshape") }
+                .tabItem { Label(L("Settings"), systemImage: "gearshape") }
         }
         .tint(settings.accentColor)
     }

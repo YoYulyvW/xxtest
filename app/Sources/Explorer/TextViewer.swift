@@ -42,7 +42,7 @@ struct TextViewer: View {
         .navigationTitle(entry.name)
         .toolbar {
             ToolbarItem(placement: .navigationBarTrailing) {
-                Button(isEditing ? "Done" : "Edit") { isEditing.toggle() }
+                Button(isEditing ? L("Done") : L("Edit")) { isEditing.toggle() }
             }
             ToolbarItem(placement: .navigationBarTrailing) {
                 Menu {
@@ -53,7 +53,7 @@ struct TextViewer: View {
                     ForEach([12, 14, 16, 18, 20], id: \.self) { s in
                         Button("\(Int(s))pt") { fontSize = s }
                     }
-                } label: { Label("Style", systemImage: "paintbrush") }
+                } label: { Label(L("Style"), systemImage: "paintbrush") }
             }
         }
         .onAppear(perform: load)

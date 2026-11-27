@@ -1,0 +1,1638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>
+
+Test finished.
+</key>
+	<string>
+
+디버깅 완료.
+</string>
+	<key>
+Ready.
+</key>
+	<string>
+준비 완료.
+</string>
+	<key>
+Syntax check passed, testing...
+
+</key>
+	<string>
+문법 검사 통과, 디버깅 중...
+
+</string>
+	<key>
+Testing %@...
+</key>
+	<string>
+디버깅 %@...
+</string>
+	<key>"%@"</key>
+	<string>"%@"</string>
+	<key>"Home Entries" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>“홈 디렉토리”가 비활성화되어 있습니다. “추가 &gt; 사용자 설정”에서 다시 활성화할 수 있습니다.</string>
+	<key>"RSS Feed" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>“RSS 구독” 기능이 비활성화되어 있습니다. “더보기 &gt; 사용자 설정”에서 다시 활성화할 수 있습니다.</string>
+	<key>%@
+
+Created at: %@
+Modified at: %@</key>
+	<string>%@
+
+%@에 생성됨
+%@에 수정됨</string>
+	<key>%@
+%@</key>
+	<string>%@
+%@</string>
+	<key>%@
+%@: %@</key>
+	<string>%@
+%@: %@</string>
+	<key>%@
+(%@ on disk)</key>
+	<string>%@
+(%@ on disk)</string>
+	<key>%@ stored.</key>
+	<string>%@가 저장되었습니다.</string>
+	<key>%@, %@ free</key>
+	<string>%@, %@ 사용 가능</string>
+	<key>%d Day </key>
+	<string>%d 일</string>
+	<key>%d Days </key>
+	<string>%d 일</string>
+	<key>%d Hour </key>
+	<string>%d 시</string>
+	<key>%d Hours </key>
+	<string>%d 시</string>
+	<key>%d items</key>
+	<string>%d 항목</string>
+	<key>%lu Application(s) selected.</key>
+	<string>%lu 애플리케이션이 선택되었습니다.</string>
+	<key>%lu Selected</key>
+	<string>%lu가 선택되었습니다.</string>
+	<key>%lu items</key>
+	<string>%lu 항목</string>
+	<key>%lu tables</key>
+	<string>%lu 데이터베이스</string>
+	<key>%lu/%lu</key>
+	<string>%lu/%lu</string>
+	<key>(0)</key>
+	<string>(0)</string>
+	<key>(0/%d)</key>
+	<string>(0/%d)</string>
+	<key>(Un)Comment</key>
+	<string>주석 전환</string>
+	<key>...</key>
+	<string>...</string>
+	<key>/private/var/mobile</key>
+	<string>/private/var/mobile</string>
+	<key>0/0</key>
+	<string>0/0</string>
+	<key>1 item</key>
+	<string>1개 항목</string>
+	<key>3+2 touches to enter/exit fullscreen.</key>
+	<string>전체 화면으로 진입/종료하려면 세 손가락으로 더블탭하기</string>
+	<key>A directory with nothing inside.</key>
+	<string>빈 디렉터리입니다.</string>
+	<key>A regular lua file from template. (text/lua)</key>
+	<string>템플릿을 사용하여 일반 Lua 파일을 생성합니다. (text/lua)</string>
+	<key>A soft reboot is used by default.</key>
+	<string>기본적으로 소프트 재부팅을 사용합니다.</string>
+	<key>About</key>
+	<string>관하여</string>
+	<key>Access Denied</key>
+	<string>접근 거부됨</string>
+	<key>Access Restricted</key>
+	<string>접근이 제한됨</string>
+	<key>Access denied.</key>
+	<string>접근이 거부되었습니다.</string>
+	<key>Accessory Keyboard</key>
+	<string>보조 키보드</string>
+	<key>Actions</key>
+	<string>작업</string>
+	<key>Agree</key>
+	<string>동의</string>
+	<key>Album</key>
+	<string>앨범</string>
+	<key>Aliyun gateway error: %@</key>
+	<string>알리바바 클라우드 게이트웨이 오류: %@</string>
+	<key>All user defaults will be removed, but your file will not be deleted.
+This operation cannot be revoked.</key>
+	<string>모든 애플리케이션 설정은 초기화되지만, 사용자 문서와 데이터는 삭제되지 않습니다.
+이 작업은 취소할 수 없습니다.</string>
+	<key>Allowed file extensions: %@.</key>
+	<string>허용되는 파일 확장자: %@.</string>
+	<key>An empty regular file.</key>
+	<string>일반적인 빈 파일.</string>
+	<key>An empty regular text file. (text/plain)</key>
+	<string>비어 있는 일반 텍스트 파일. (text/plain)</string>
+	<key>Application</key>
+	<string>애플리케이션 프로그램</string>
+	<key>Application List</key>
+	<string>애플리케이션 목록</string>
+	<key>Applications</key>
+	<string>애플리케이션 프로그램</string>
+	<key>Apply Recursively</key>
+	<string>재귀 적용</string>
+	<key>Applying changes. This may take a while.</key>
+	<string>변경 사항을 적용하고 있습니다. 잠시 시간이 걸릴 수 있습니다.</string>
+	<key>Archive</key>
+	<string>아카이브</string>
+	<key>Archive %@ to "%@"</key>
+	<string>%@을 "%@"로 아카이브하기</string>
+	<key>Archive %@?</key>
+	<string>아카이브 %@?</string>
+	<key>Archive Confirm</key>
+	<string>아카이브 확인</string>
+	<key>Archiving process terminated: User interrupt occurred.</key>
+	<string>아카이브 프로세스 종료: 사용자가 작업을 종료함.</string>
+	<key>Ask you for a choice.</key>
+	<string>사용자의 선택 요청.</string>
+	<key>Author</key>
+	<string>작성자</string>
+	<key>Author: %@</key>
+	<string>작성자: %@</string>
+	<key>Auto Capitalization</key>
+	<string>자동 대문자</string>
+	<key>Auto Correction</key>
+	<string>자동 교정</string>
+	<key>Auto Fullscreen</key>
+	<string>자동 전체 화면</string>
+	<key>Auto Indent</key>
+	<string>자동 들여쓰기</string>
+	<key>Auto Insert Brackets</key>
+	<string>자동 괄호 매칭</string>
+	<key>Auto Word Wrap</key>
+	<string>자동 줄 바꿈</string>
+	<key>Background services could not be stopped. Try again shortly.</key>
+	<string>백그라운드 서비스를 중지할 수 없습니다. 잠시 후 다시 시도하세요.</string>
+	<key>Backspace Key</key>
+	<string>백스페이스 키</string>
+	<key>Basic</key>
+	<string>기본</string>
+	<key>Boot Script</key>
+	<string>부팅 시 자동 실행 항목</string>
+	<key>Boot script path has been copied to the pasteboard.</key>
+	<string>시작 시 자동으로 실행되는 항목의 경로가 클립보드에 복사되었습니다.</string>
+	<key>Bright +</key>
+	<string>밝기 +</string>
+	<key>Bright -</key>
+	<string>밝기 -</string>
+	<key>Builtin Lua</key>
+	<string>내장 Lua</string>
+	<key>Bundle ID</key>
+	<string>Bundle 식별자</string>
+	<key>Bundle Path</key>
+	<string>Bundle 경로</string>
+	<key>Buy</key>
+	<string>구매</string>
+	<key>Calculating...
+</key>
+	<string>계산 중...
+</string>
+	<key>Cancel</key>
+	<string>취소</string>
+	<key>Cannot check update: %@</key>
+	<string>업데이트를 확인할 수 없습니다: %@</string>
+	<key>Cannot clean temporarily XPP Bundle: "%@", reason: %@.</key>
+	<string>임시 XPP 스크립트 패키지 “%@”를 삭제할 수 없습니다. 오류 원인: %@.</string>
+	<key>Cannot connect to video device.</key>
+	<string>비디오 장치에 연결할 수 없습니다.</string>
+	<key>Cannot create archive file "%@".</key>
+	<string>아카이브 파일 "%@"을 만들 수 없습니다.</string>
+	<key>Cannot create destination directory "%@".</key>
+	<string>대상 디렉토리 "%@"을 만들 수 없습니다.</string>
+	<key>Cannot create file "%@".</key>
+	<string>파일 "%@"을 생성할 수 없습니다.</string>
+	<key>Cannot create file "%@": %@.</key>
+	<string>"%@" 파일을 생성할 수 없습니다: %@.</string>
+	<key>Cannot create temporarily directory "%@".</key>
+	<string>임시 디렉토리 "%@"을 만들 수 없습니다.</string>
+	<key>Cannot create temporarily file "%@".
+%@</key>
+	<string>임시 파일 "%@"을 생성할 수 없습니다.
+%@</string>
+	<key>Cannot decompress data.</key>
+	<string>데이터를 압축 해제할 수 없습니다.</string>
+	<key>Cannot decompress raw data.</key>
+	<string>원본 데이터 압축 해제 불가.</string>
+	<key>Cannot download from url "%@".
+%@</key>
+	<string>URL "%@"에서 다운로드할 수 없습니다.
+%@</string>
+	<key>Cannot encrypt: %@</key>
+	<string>암호화할 수 없습니다: %@</string>
+	<key>Cannot extract package, which may be a corrupted archive.</key>
+	<string>설치 패키지를 압축 해제할 수 없습니다. 패키지가 손상된 것 같습니다.</string>
+	<key>Cannot find QR Code in the image.</key>
+	<string>이미지에서 QR 코드를 찾을 수 없습니다.</string>
+	<key>Cannot find control file "%@".</key>
+	<string>“%@”라는 control 정보 파일을 찾을 수 없습니다.</string>
+	<key>Cannot find log file "%@".</key>
+	<string>로그 파일 "%@"을 찾을 수 없습니다.</string>
+	<key>Cannot find top-level XPP from "%@".</key>
+	<string>최상위 XPP 프로젝트를 로드할 수 없습니다: “%@”.</string>
+	<key>Cannot generate code snippet because template table field "output" is undefined or empty.</key>
+	<string>템플릿의 “output” 필드가 정의되어 있지 않거나 비어 있어서 코드 조각을 생성할 수 없습니다.</string>
+	<key>Cannot generate code snippet: unknown error.</key>
+	<string>코드 조각을 생성할 수 없습니다. 알 수 없는 오류가 발생했습니다. 해당 파일이 유효한 코드 조각 템플릿이 아닐 수 있습니다.</string>
+	<key>Cannot launch inspector process.</key>
+	<string>권한 주입 프로세스를 시작할 수 없음.</string>
+	<key>Cannot launch installer process.</key>
+	<string>설치 프로세스 시작 불가.</string>
+	<key>Cannot launch script: %@</key>
+	<string>스크립트를 시작할 수 없습니다: %@</string>
+	<key>Cannot load image from cache: %@</key>
+	<string>캐시에서 이미지를 로드할 수 없습니다: %@</string>
+	<key>Cannot load movie "%@": %@</key>
+	<string>비디오 "%@"을 로드할 수 없습니다: %@</string>
+	<key>Cannot move temporarily file "%@" to "%@".
+%@</key>
+	<string>임시 파일 "%@"을 "%@"로 이동할 수 없습니다.
+%@</string>
+	<key>Cannot open "%@".</key>
+	<string>"%@"을 열 수 없습니다.</string>
+	<key>Cannot open archive file "%@".</key>
+	<string>아카이브 파일 "%@"을 열 수 없습니다.</string>
+	<key>Cannot open control file "%@".</key>
+	<string>"control" 정보 파일 "%@"을 열 수 없습니다.</string>
+	<key>Cannot open file "%@" for writing.</key>
+	<string>"%@" 파일을 열어 쓸 수 없습니다.</string>
+	<key>Cannot open log file "%@".</key>
+	<string>로그 파일 "%@"을 열 수 없습니다.</string>
+	<key>Cannot open url "%@".</key>
+	<string>URL "%@"을 열 수 없습니다.</string>
+	<key>Cannot open: "%@"</key>
+	<string>"%@"을 열 수 없습니다.</string>
+	<key>Cannot overwrite file "%@".
+%@</key>
+	<string>파일 "%@"을 덮어쓸 수 없습니다.
+%@</string>
+	<key>Cannot parse and override specific script: "%@".</key>
+	<string>지정된 스크립트 파일을 해석하거나 덮어쓸 수 없습니다: “%@”.</string>
+	<key>Cannot parse log with UTF-8 encoding: "%@".</key>
+	<string>"%@" 로그도 UTF-8 인코딩으로 해석될 수 없습니다.</string>
+	<key>Cannot parse text with UTF-8 encoding: "%@".</key>
+	<string>"%@" 텍스트는 UTF-8 인코딩으로 해석될 수 없습니다.</string>
+	<key>Cannot perform operation "%@" on Pasteboard URL "%@".</key>
+	<string>"%@" 작업을 실행할 수 없습니다: 클립보드 링크 "%@".</string>
+	<key>Cannot process archive file "%@" (0x%02x).</key>
+	<string>아카이브 파일 "%@" (0x%02x)을 처리할 수 없습니다.</string>
+	<key>Cannot read "%@" (error: %@).</key>
+	<string>“%@”을 읽을 수 없습니다(오류: %@).</string>
+	<key>Cannot read "%@" from inspector process.</key>
+	<string>권한 주입 프로세스를 통해 "%@"을 읽을 수 없습니다.</string>
+	<key>Cannot read archive file "%@".</key>
+	<string>아카이브 파일 "%@"을 읽을 수 없습니다.</string>
+	<key>Cannot read archive file "%@": Password protected archive is not supported.</key>
+	<string>아카이브 파일 "%@"을 읽을 수 없습니다: 암호로 보호된 아카이브는 지원되지 않습니다.</string>
+	<key>Cannot read image data, invalid image?</key>
+	<string>이미지를 읽을 수 없습니다. 이미지가 유효한지 확인해 주십시오.</string>
+	<key>Cannot read or parse specific script: "%@".</key>
+	<string>지정된 스크립트 파일을 읽거나 해석할 수 없습니다: “%@”.</string>
+	<key>Cannot read template "%@".</key>
+	<string>템플릿 "%@"을 읽을 수 없습니다.</string>
+	<key>Cannot recognize the format of archive file "%@".</key>
+	<string>아카이브 파일 형식 "%@"을 인식할 수 없습니다.</string>
+	<key>Cannot resolve selected group.</key>
+	<string>선택된 사용자 그룹을 해석할 수 없습니다.</string>
+	<key>Cannot resolve selected owner.</key>
+	<string>선택된 소유자를 해석할 수 없습니다.</string>
+	<key>Cannot restart daemon: %@</key>
+	<string>디멘션 프로세스를 재시작할 수 없습니다: %@</string>
+	<key>Cannot save changes: %@</key>
+	<string>변경 사항을 저장할 수 없습니다: %@</string>
+	<key>Cannot save the interface language.</key>
+	<string>인터페이스 언어 저장 불가.</string>
+	<key>Cannot select more points.</key>
+	<string>더 이상의 항목을 선택할 수 없습니다.</string>
+	<key>Cannot select script: %@</key>
+	<string>스크립트를 선택할 수 없습니다: %@</string>
+	<key>Cannot stop script: %@</key>
+	<string>스크립트를 중지할 수 없습니다: %@</string>
+	<key>Cannot sync with daemon: %@</key>
+	<string>디몬 프로세스와 동기화할 수 없습니다: %@</string>
+	<key>Canvas locked, it cannot be moved or zoomed.</key>
+	<string>캔버스가 잠겨 있어 이동하거나 확대/축소할 수 없습니다.</string>
+	<key>Canvas reset.</key>
+	<string>캔버스가 초기화되었습니다.</string>
+	<key>Canvas unlocked.</key>
+	<string>캔버스가 잠금 해제되었습니다.</string>
+	<key>Case Sensitive</key>
+	<string>대소문자 구분</string>
+	<key>Centralized gestures and button management for iOS.</key>
+	<string>iOS의 제스처 및 버튼 동작을 중앙에서 관리하는 플러그인입니다.</string>
+	<key>Character Count</key>
+	<string>문자 수</string>
+	<key>Check Update</key>
+	<string>업데이트 확인</string>
+	<key>Choose an package operation for "%@".</key>
+	<string>“%@”에 대한 설치 패키지를 선택해 주십시오.</string>
+	<key>Clean All</key>
+	<string>모든 장치 삭제</string>
+	<key>Clean Application Data</key>
+	<string>애플리케이션 데이터 삭제</string>
+	<key>Clean GPS Caches</key>
+	<string>GPS 캐시 삭제</string>
+	<key>Clean Now</key>
+	<string>즉시 정리하기</string>
+	<key>Clean UI Caches</key>
+	<string>UI 캐시 삭제</string>
+	<key>Clean all the data of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>애플리케이션 "%@"의 모든 데이터를 삭제하시겠습니까?
+이 작업은 취소할 수 없습니다.</string>
+	<key>Clean failed: %@</key>
+	<string>삭제 실패: %@</string>
+	<key>Clean succeed: %@</key>
+	<string>삭제 성공: %@</string>
+	<key>Clean the GPS caches of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>응용 프로그램 "%@"의 모든 지리적 위치 캐시를 삭제하시겠습니까?
+이 작업은 취소할 수 없습니다.</string>
+	<key>Clear</key>
+	<string>삭제</string>
+	<key>Clear Confirm</key>
+	<string>확인 삭제</string>
+	<key>Clear Now</key>
+	<string>즉시 삭제</string>
+	<key>Clear Pasteboard</key>
+	<string>클립보드 비우기</string>
+	<key>Clear all history?
+This operation cannot be revoked.</key>
+	<string>모든 기록 삭제하시겠습니까?
+이 작업은 취소할 수 없습니다.</string>
+	<key>Close</key>
+	<string>종료</string>
+	<key>Close Remote Access</key>
+	<string>원격 제어 닫기</string>
+	<key>Close the app from the app switcher and open it again to continue.</key>
+	<string>앱 전환기에서 이 앱을 종료한 다음 다시 열어 계속하세요.</string>
+	<key>Code Snippets</key>
+	<string>코드 조각</string>
+	<key>Code Viewer</key>
+	<string>코드 뷰어</string>
+	<key>Color</key>
+	<string>색상</string>
+	<key>Command exit with code: %@</key>
+	<string>명령 실행 종료: %@</string>
+	<key>Complie and encrypt "%@"?
+Encrypted script will be saved to current directory.</key>
+	<string>"%@"을 컴파일하고 암호화하시겠습니까?
+암호화 스크립트는 현재 디렉토리에 저장됩니다.</string>
+	<key>Configure</key>
+	<string>설정값</string>
+	<key>Configure this XPP Bundle requires XXT version greater than or equal to %@, not %@.
+You can upgrade to the latest release in "More" &gt; "About" &gt; "Check Update".</key>
+	<string>이 스크립트 패키지를 설정하려면 XXT 버전이 최소 %@ 이어야 하며, 현재 버전인 %@은 지원되지 않습니다.
+“더 보기” &gt; “소개” &gt; “업데이트 확인”에서 최신 버전으로 업데이트해 보실 수 있습니다.</string>
+	<key>Configure this XPP Bundle requires iOS version between (%@, %@), not %@.
+You can find the required iOS version in extended item properties.</key>
+	<string>이 스크립트 패키지를 설정하려면 iOS 버전 (%@, %@)이 필요하며, 현재 값인 %@는 지원되지 않습니다.
+프로젝트의 확장 속성에서 필요한 iOS 버전을 확인할 수 있습니다.</string>
+	<key>Confirm</key>
+	<string>확인</string>
+	<key>Confirm Again</key>
+	<string>다시 확인</string>
+	<key>Connect to Wi-fi network.</key>
+	<string>무선 LAN에 연결해 주세요.</string>
+	<key>Connect to the update server...</key>
+	<string>업데이트 서버에 연결 중...</string>
+	<key>Connecting...</key>
+	<string>연결 중...</string>
+	<key>Console</key>
+	<string>터미널</string>
+	<key>Contact</key>
+	<string>연락처</string>
+	<key>Container Path</key>
+	<string>컨테이너 경로</string>
+	<key>Contents</key>
+	<string>내용</string>
+	<key>Continue</key>
+	<string>계속</string>
+	<key>Continue Anyway</key>
+	<string>계속 진행</string>
+	<key>Continue as Archive</key>
+	<string>압축 파일로 계속하기</string>
+	<key>Continue in Safari</key>
+	<string>Safari에서 계속 진행하기</string>
+	<key>Copied to the pasteboard.</key>
+	<string>클립보드에 복사되었습니다.</string>
+	<key>Copy</key>
+	<string>복사</string>
+	<key>Copy %@</key>
+	<string>%@ 복사</string>
+	<key>Copy Path</key>
+	<string>경로 복사</string>
+	<key>Copyright</key>
+	<string>저작권</string>
+	<key>Could not connect to the daemon.</key>
+	<string>데몬 프로세스에 연결할 수 없습니다.</string>
+	<key>Could not connect to the daemon: %@</key>
+	<string>디몬 프로세스에 연결할 수 없습니다: %@</string>
+	<key>Counting</key>
+	<string>카운트</string>
+	<key>Create Failed</key>
+	<string>생성 실패</string>
+	<key>Create Item</key>
+	<string>항목 생성</string>
+	<key>Create Link at "%@"</key>
+	<string>"%@"에 대한 링크 생성</string>
+	<key>Create Package</key>
+	<string>설치 패키지 생성</string>
+	<key>Create Snippet</key>
+	<string>코드 조각 생성</string>
+	<key>Created At</key>
+	<string>생성일</string>
+	<key>Created at %@.</key>
+	<string>%@에서 생성됨.</string>
+	<key>Creation Failed</key>
+	<string>생성 실패</string>
+	<key>Current</key>
+	<string>현재</string>
+	<key>Current Configuration File</key>
+	<string>현재 설정 파일</string>
+	<key>Current Document Directory</key>
+	<string>현재 문서 디렉터리</string>
+	<key>Current Script</key>
+	<string>현재 스크립트</string>
+	<key>Current path has been copied to the pasteboard.</key>
+	<string>현재 경로가 클립보드로 복사되었습니다.</string>
+	<key>DIR</key>
+	<string>DIR</string>
+	<key>Daemon</key>
+	<string>daemon</string>
+	<key>Daemon Restarted</key>
+	<string>백그라운드 프로세스가 재시작되었습니다.</string>
+	<key>Daemon Running</key>
+	<string>daemon 실행 중</string>
+	<key>Daemon Unreachable</key>
+	<string>daemon 실행 안 됨</string>
+	<key>Database Viewer</key>
+	<string>데이터베이스 뷰어</string>
+	<key>Debugger</key>
+	<string>디버거</string>
+	<key>Decompressing terminated unexpectedly.</key>
+	<string>압축 해제가 비정상적으로 종료되었습니다.</string>
+	<key>Delete</key>
+	<string>삭제</string>
+	<key>Delete "%@"?
+This operation cannot be revoked.</key>
+	<string>"%@"를 삭제하나요?
+이 작업은 취소할 수 없습니다.</string>
+	<key>Delete %@?
+This operation cannot be revoked.</key>
+	<string>%@? 삭제
+이 작업은 취소할 수 없습니다.</string>
+	<key>Delete Confirm</key>
+	<string>삭제 확인</string>
+	<key>Deleting "%@"</key>
+	<string>"%@" 삭제</string>
+	<key>Deleting %@</key>
+	<string>%@ 삭제</string>
+	<key>Description</key>
+	<string>설명</string>
+	<key>Detail</key>
+	<string>상세 정보</string>
+	<key>Device</key>
+	<string>기기</string>
+	<key>Device Info</key>
+	<string>기기 정보</string>
+	<key>Device Model</key>
+	<string>기기 모델</string>
+	<key>Device Name</key>
+	<string>장치 이름</string>
+	<key>Device Type</key>
+	<string>장치 유형</string>
+	<key>Device-specific Directory</key>
+	<string>기기 전용 디렉터리</string>
+	<key>Directories and Ports</key>
+	<string>디렉터리 및 포트</string>
+	<key>Directories are being migrated. Please wait.</key>
+	<string>디렉터리를 이전하고 있습니다. 잠시 기다려 주세요.</string>
+	<key>Directories are being migrated. Try again after migration finishes.</key>
+	<string>디렉터리를 이전하고 있습니다. 완료 후 다시 시도해 주세요.</string>
+	<key>Directory</key>
+	<string>목록</string>
+	<key>Disable this feature to ignore all shortcut events that can launch or stop selected script.</key>
+	<string>위의 기능을 끄면 모든 내장 단축키와 Activator의 시작/중지 스크립트가 무시됩니다.</string>
+	<key>Discard all changes and reset the canvas?</key>
+	<string>모든 변경 사항을 취소하고 캔버스를 초기화할까요?</string>
+	<key>Discovery Port</key>
+	<string>검색 포트</string>
+	<key>Dismiss</key>
+	<string>무시</string>
+	<key>Do you want to quit XXTouch? 
+If you do not agree to our "Terms Of Service", you cannot continue using our application.</key>
+	<string>XXTouch에서 종료할 것이 확실합니까?
+저희의 서비스 약관에 동의하지 않으시면, 저희 애플리케이션을 계속 사용하실 수 없습니다.</string>
+	<key>Documents</key>
+	<string>문서</string>
+	<key>Done</key>
+	<string>완료</string>
+	<key>Download</key>
+	<string>다운로드</string>
+	<key>Download "%@" from "%@".</key>
+	<string>"%@"를 다운로드하고 있습니다. 출처는 "%@"입니다.</string>
+	<key>Download Failed</key>
+	<string>다운로드 실패</string>
+	<key>Download Finished</key>
+	<string>다운로드 완료</string>
+	<key>Download Times</key>
+	<string>다운로드 횟수</string>
+	<key>Download Times: %lu</key>
+	<string>다운로드 횟수: %lu</string>
+	<key>Download cancelled: Certificate not trusted.</key>
+	<string>다운로드가 취소되었습니다: 인증서가 신뢰되지 않습니다.</string>
+	<key>Download terminated, unsupported server response: %@ (%ld).</key>
+	<string>다운로드가 중단되었습니다. 서버 측에서 응답이 없습니다: %@ (%ld).</string>
+	<key>Download terminated: User interrupt occurred.</key>
+	<string>다운로드 중단: 사용자가 작업을 종료함.</string>
+	<key>Drag &amp; Drop 📌</key>
+	<string>드래그로 위치 지정📌</string>
+	<key>Drop to parent directory</key>
+	<string>상위 디렉토리로 이동</string>
+	<key>Edit</key>
+	<string>편집</string>
+	<key>Edit Upon Creating</key>
+	<string>프로젝트 생성 후 편집</string>
+	<key>Editing any properties in this section is not supported.</key>
+	<string>현재 이 영역의 속성을 변경하는 것은 지원되지 않습니다.</string>
+	<key>Empty response.</key>
+	<string>응답 데이터가 없습니다.</string>
+	<key>Empty server response (%@).</key>
+	<string>서버 응답 데이터가 없습니다 (%@).</string>
+	<key>Enable "Soft Tabs" to insert spaces instead of a tab character when you press the Tab key.</key>
+	<string>“소프트 인덴트” 기능을 활성화하면 Tab 키를 누를 때 인덴트 기호(\t) 대신 지정된 수의 공백이 삽입됩니다.</string>
+	<key>Enable Boot Script</key>
+	<string>부팅 시 자동 실행 설정</string>
+	<key>Enable Shortcut</key>
+	<string>단축키 활성화</string>
+	<key>Encoding</key>
+	<string>인코딩</string>
+	<key>Encrypt</key>
+	<string>암호화</string>
+	<key>Encrypt "%@" to "%@"</key>
+	<string>%@를 "%@"로 암호화하기</string>
+	<key>Encrypt Confirm</key>
+	<string>암호화 확인</string>
+	<key>Enter a directory, and tap the "Select" button.</key>
+	<string>디렉토리로 들어간 다음 “선택” 버튼을 누르십시오.</string>
+	<key>Error</key>
+	<string>오류</string>
+	<key>Error Log</key>
+	<string>오류 로그</string>
+	<key>Error code: %d</key>
+	<string>오류 코드: %d</string>
+	<key>Esc Key</key>
+	<string>Esc 키</string>
+	<key>Everyone</key>
+	<string>누구나</string>
+	<key>Execute</key>
+	<string>실행</string>
+	<key>Expired At</key>
+	<string>만료일</string>
+	<key>Extended</key>
+	<string>확장</string>
+	<key>External Installer</key>
+	<string>외부 설치 프로그램</string>
+	<key>FIL</key>
+	<string>FIL</string>
+	<key>FLEX</key>
+	<string>FLEX</string>
+	<key>Failed to clean: %@</key>
+	<string>삭제할 수 없습니다: %@</string>
+	<key>Feedback</key>
+	<string>피드백</string>
+	<key>File "%@" already exists.</key>
+	<string>파일 "%@"이 이미 존재합니다.</string>
+	<key>File "%@" can't be configured because its configuration file can't be found or loaded.</key>
+	<string>“%@” 파일은 설정 파일을 찾아 로드할 수 없어서 설정할 수 없습니다.</string>
+	<key>File "%@" can't be configured because its configurator can't be found.</key>
+	<string>파일 "%@"은 설정할 수 없습니다. 해당 파일을 설정할 수 있는 도구를 찾을 수 없습니다.</string>
+	<key>File "%@" can't be edited because its editor can't be found.</key>
+	<string>파일 "%@"은 편집할 수 없습니다. 해당 파일을 편집할 수 있는 프로그램을 찾을 수 없습니다.</string>
+	<key>File "%@" exists, overwrite or rename it?</key>
+	<string>“%@”라는 파일이 있습니다. 덮어쓸지, 이름을 바꿀지 결정해 주십시오.</string>
+	<key>File "%@" saved.</key>
+	<string>파일 "%@"이 저장되었습니다.</string>
+	<key>File Explorer</key>
+	<string>파일 탐색기</string>
+	<key>File System</key>
+	<string>파일 시스템</string>
+	<key>File Transfer Port</key>
+	<string>파일 전송 포트</string>
+	<key>File transfers are still in progress. Try again shortly.</key>
+	<string>파일 전송이 아직 진행 중입니다. 잠시 후 다시 시도하세요.</string>
+	<key>Filename</key>
+	<string>파일 이름</string>
+	<key>Files</key>
+	<string>파일</string>
+	<key>Files left in the old directory will be merged into the current directory.</key>
+	<string>이전 디렉터리에 남아 있는 파일을 현재 디렉터리로 병합합니다.</string>
+	<key>Find</key>
+	<string>검색</string>
+	<key>Font</key>
+	<string>글꼴</string>
+	<key>Font Family</key>
+	<string>글꼴</string>
+	<key>Font Size</key>
+	<string>글꼴 크기</string>
+	<key>Format</key>
+	<string>형식</string>
+	<key>From "%@"</key>
+	<string>%@에서 온 데이터</string>
+	<key>General</key>
+	<string>일반</string>
+	<key>Generate Available Ports</key>
+	<string>사용 가능한 포트 생성</string>
+	<key>Generated code snippet has been saved to "%@".</key>
+	<string>생성된 코드 조각들이 "%@"에 저장되었습니다.</string>
+	<key>Group</key>
+	<string>그룹</string>
+	<key>Hard Reboot</key>
+	<string>하드 재부팅</string>
+	<key>Hardware Keys</key>
+	<string>하드웨어 버튼</string>
+	<key>Help</key>
+	<string>도움말</string>
+	<key>Here is our new script market.</key>
+	<string>새로운 스크립트 쇼핑몰에 오신 것을 환영합니다.</string>
+	<key>Hide</key>
+	<string>숨기기</string>
+	<key>Hide Common Extensions</key>
+	<string>일반 확장자 가리기</string>
+	<key>Hide Dot Files</key>
+	<string>숨김 파일 가리기</string>
+	<key>Home</key>
+	<string>홈</string>
+	<key>Home Button</key>
+	<string>Home 키</string>
+	<key>I Agree</key>
+	<string>동의함</string>
+	<key>I Agree To "Terms Of Service (XXTouch)".</key>
+	<string>저는 “XXTouch 서비스 계약”에 동의합니다.</string>
+	<key>If "Infinite Repeat" is enabled, "Repeat Times" will make no sense.</key>
+	<string>“무한 반복” 기능이 활성화된 경우, “반복 횟수”는 작동하지 않습니다.</string>
+	<key>Ignore this version</key>
+	<string>이 버전 무시</string>
+	<key>Image Viewer</key>
+	<string>이미지 뷰어</string>
+	<key>Image(s) imported, %lu succeed, %lu failed.</key>
+	<string>이미지가 성공적으로 가져오어졌습니다. %lu장은 성공, %lu장은 실패했습니다.</string>
+	<key>Indent Wrapped Lines</key>
+	<string>줄 바꿈 들여쓰기</string>
+	<key>Infinite Repeat</key>
+	<string>무한 루프</string>
+	<key>Information</key>
+	<string>정보</string>
+	<key>Install</key>
+	<string>설치</string>
+	<key>Install via %@</key>
+	<string>%@를 통해 설치</string>
+	<key>Installer</key>
+	<string>설치 프로그램</string>
+	<key>Installer process returned non-zero code (%d).</key>
+	<string>설치 프로세스에서 오류 코드가 반환되었습니다 (%d).</string>
+	<key>Instant View / Run</key>
+	<string>즉시 확인하기</string>
+	<key>Integer (1 ~ %ld)</key>
+	<string>정수 (1 ~ %ld)</string>
+	<key>Interface Viewer</key>
+	<string>인터페이스 뷰어</string>
+	<key>Internal Shortcut</key>
+	<string>내장된 단축키</string>
+	<key>Internal server error (%@).</key>
+	<string>내부 서버 오류 (%@).</string>
+	<key>Invalid RAW Data.</key>
+	<string>유효하지 않은 원본 데이터입니다.</string>
+	<key>Invalid XPP Bundle: "%@".</key>
+	<string>유효하지 않은 XPP 스크립트 패키지: “%@”.</string>
+	<key>Invalid package data.</key>
+	<string>유효하지 않은 목록 데이터입니다.</string>
+	<key>Invalid url parameters.</key>
+	<string>유효하지 않은 URL 매개변수.</string>
+	<key>Issued to Devices</key>
+	<string>권한이 부여된 장치</string>
+	<key>Item %lu</key>
+	<string>프로젝트 %lu</string>
+	<key>Item Detail</key>
+	<string>항목 상세 정보</string>
+	<key>Key Event</key>
+	<string>키 입력 이벤트</string>
+	<key>Keyboard</key>
+	<string>키보드</string>
+	<key>Keyboard Keys</key>
+	<string>키보드 버튼</string>
+	<key>Kind</key>
+	<string>유형</string>
+	<key>LUA</key>
+	<string>LUA</string>
+	<key>Later</key>
+	<string>나중에</string>
+	<key>Latest</key>
+	<string>최신</string>
+	<key>Latest Version</key>
+	<string>최신 버전</string>
+	<key>Launch</key>
+	<string>시작</string>
+	<key>Launch / Stop Selected Script</key>
+	<string>선택된 스크립트 시작/중지</string>
+	<key>Launch Application</key>
+	<string>애플리케이션 시작</string>
+	<key>Launch Selected Script</key>
+	<string>선택된 스크립트 시작</string>
+	<key>Launch or stop the selected script directly.</key>
+	<string>현재 선택된 스크립트를 직접 시작하거나 종료합니다.</string>
+	<key>Launcher</key>
+	<string>시작 프로그램</string>
+	<key>Layout</key>
+	<string>레이아웃</string>
+	<key>License Unlocked</key>
+	<string>�금 해제됨 (라이선스 제한 없음)</string>
+	<key>Line Count</key>
+	<string>줄 수</string>
+	<key>Line Endings</key>
+	<string>줄 바꿈 기호</string>
+	<key>Line Numbers</key>
+	<string>줄 번호</string>
+	<key>Link</key>
+	<string>링크</string>
+	<key>Link %@ to "%@"</key>
+	<string>%@를 "%@"에 연결하기</string>
+	<key>Linking process terminated: User interrupt occurred.</key>
+	<string>링크된 프로세스가 종료되었습니다: 사용자가 작업을 종료했습니다.</string>
+	<key>Loading...</key>
+	<string>로드 중...</string>
+	<key>Local Debugger</key>
+	<string>로컬 디버거</string>
+	<key>Local time is not accurate.</key>
+	<string>장치의 시간에 이상이 있습니다. “설정 &gt; 일반 &gt; 날짜 및 시간”으로 가서 장치의 시간을 정확하게 설정해 주세요.</string>
+	<key>Location</key>
+	<string>위치</string>
+	<key>Location Select</key>
+	<string>위치 선택</string>
+	<key>Log</key>
+	<string>로그</string>
+	<key>Log Port</key>
+	<string>로그 포트</string>
+	<key>Log Viewer</key>
+	<string>로그 뷰어</string>
+	<key>Lua (*.lua)</key>
+	<string>Lua (*.lua, *.xui)</string>
+	<key>MAC Address</key>
+	<string>MAC 주소</string>
+	<key>Mac (CR)</key>
+	<string>Mac (CR)</string>
+	<key>Mac Classic</key>
+	<string>Mac Classic</string>
+	<key>Media Forward 2 Key</key>
+	<string>멀티미디어의 다음 곡 2</string>
+	<key>Media Forward Key</key>
+	<string>멀티미디어의 다음 곡</string>
+	<key>Media Keys</key>
+	<string>멀티미디어 버튼</string>
+	<key>Media Play/Pause Key</key>
+	<string>멀티미디어 일시 중지</string>
+	<key>Media Rewind 2 Key</key>
+	<string>멀티미디어의 이전 곡 2</string>
+	<key>Media Rewind Key</key>
+	<string>멀티미디어의 이전 곡</string>
+	<key>Merge Old Data</key>
+	<string>이전 데이터 병합</string>
+	<key>Merging old data failed. Existing data has been restored.</key>
+	<string>이전 데이터를 병합하지 못했습니다. 기존 데이터가 복원되었습니다.</string>
+	<key>Mobile Configurator</key>
+	<string>설정 도구</string>
+	<key>Modified At</key>
+	<string>수정일</string>
+	<key>More</key>
+	<string>더 보기</string>
+	<key>More...</key>
+	<string>더 보기...</string>
+	<key>Move</key>
+	<string>이동</string>
+	<key>Move %@ to "%@"</key>
+	<string>%@를 "%@"로 이동하기</string>
+	<key>Move Back to Legacy Directory</key>
+	<string>이전 디렉터리로 되돌리기</string>
+	<key>Move Failed</key>
+	<string>이동에 실패했습니다.</string>
+	<key>Move to "%@"</key>
+	<string>"%@"로 이동</string>
+	<key>Movie Player</key>
+	<string>비디오 플레이어</string>
+	<key>Moving back failed. The device-specific directory has been restored.</key>
+	<string>이전 디렉터리로 되돌리지 못했습니다. 기기 전용 디렉터리가 복원되었습니다.</string>
+	<key>Moving process terminated: User interrupt occurred.</key>
+	<string>프로세스 종료: 사용자가 작업을 종료함.</string>
+	<key>Mute Button</key>
+	<string>음소거</string>
+	<key>My Scripts</key>
+	<string>내 스크립트</string>
+	<key>N/A</key>
+	<string>N/A</string>
+	<key>N/A
+(Not Available)</key>
+	<string>N/A
+(사용 불가)</string>
+	<key>Name</key>
+	<string>이름</string>
+	<key>Native Open</key>
+	<string>로컬에서 열기</string>
+	<key>Needs Respring</key>
+	<string>로그아웃 필요</string>
+	<key>New Item</key>
+	<string>새로운 프로젝트</string>
+	<key>New Version: %@</key>
+	<string>새 버전: %@</string>
+	<key>New version found: v%@
+Current version: v%@</key>
+	<string>새 버전 발견: v%@
+현재 버전: v%@</string>
+	<key>Next</key>
+	<string>다음 단계</string>
+	<key>No</key>
+	<string>아니요</string>
+	<key>No Action</key>
+	<string>아무 동작 없음</string>
+	<key>No Result</key>
+	<string>결과 없음</string>
+	<key>No Scripts</key>
+	<string>스크립트 없음</string>
+	<key>No action</key>
+	<string>아무 동작 없음</string>
+	<key>No description.</key>
+	<string>현재 설명 없음.</string>
+	<key>No file can be found.
+Import file via File Sharing or iTunes.</key>
+	<string>당신은 아직 파일이 하나도 없습니다.
+파일 공유 또는 iTunes를 통해 파일을 가져오시기 바랍니다.</string>
+	<key>No image
+Tap here to add</key>
+	<string>이미지 없음
+여기를 눌러 추가하세요</string>
+	<key>No item</key>
+	<string>프로젝트 없음</string>
+	<key>No script can be found.</key>
+	<string>현재 스크립트가 없습니다.</string>
+	<key>No symbol definition found for this language.</key>
+	<string>현재 언어에 해당하는 기호 정의가 없습니다.</string>
+	<key>None</key>
+	<string>없음</string>
+	<key>Not After</key>
+	<string>유효 기간 만료</string>
+	<key>Not Before</key>
+	<string>적용 시간</string>
+	<key>Nothing will be performed.</key>
+	<string>아무 일도 일어나지 않습니다.</string>
+	<key>OK</key>
+	<string>오케이</string>
+	<key>Object Viewer</key>
+	<string>객체 뷰어</string>
+	<key>Off</key>
+	<string>종료</string>
+	<key>Old data has been merged.</key>
+	<string>이전 데이터가 병합되었습니다.</string>
+	<key>On</key>
+	<string>켜기</string>
+	<key>Online Documents</key>
+	<string>온라인 문서</string>
+	<key>Only regular file, directory and symbolic link are supported.</key>
+	<string>일반 파일, 디렉터리, 심볼릭 링크만 지원됩니다.</string>
+	<key>Open Remote Access</key>
+	<string>원격 제어 열기</string>
+	<key>Open URL</key>
+	<string>URL 열기</string>
+	<key>Open With</key>
+	<string>열기 방법</string>
+	<key>Open in Safari</key>
+	<string>Safari에서 열기</string>
+	<key>Open with...</key>
+	<string>열기 방법...</string>
+	<key>Operation Failed</key>
+	<string>작업 실패</string>
+	<key>Operation aborted.</key>
+	<string>작업 종료.</string>
+	<key>Operation completed.</key>
+	<string>작업 완료.</string>
+	<key>Operation failed (%d).</key>
+	<string>작업 실패 (%d).</string>
+	<key>Operation succeed.</key>
+	<string>작업 성공.</string>
+	<key>Original</key>
+	<string>원본</string>
+	<key>Other</key>
+	<string>기타</string>
+	<key>Others</key>
+	<string>기타</string>
+	<key>Outdated</key>
+	<string>만료됨</string>
+	<key>Output</key>
+	<string>출력</string>
+	<key>Overwrite</key>
+	<string>덮어쓰기</string>
+	<key>Overwrite Confirm</key>
+	<string>덮어쓰기 확인</string>
+	<key>Overwrite Failed</key>
+	<string>덮어쓰기 실패</string>
+	<key>Owner</key>
+	<string>소유자</string>
+	<key>Package Operation</key>
+	<string>설치 패키지 조작</string>
+	<key>Paste</key>
+	<string>붙여넣기</string>
+	<key>Paste %@ to "%@"</key>
+	<string>%@를 "%@"에 붙여넣기</string>
+	<key>Paste to "%@"</key>
+	<string>"%@"에 붙여넣기</string>
+	<key>Pasteboard</key>
+	<string>클립보드</string>
+	<key>Pasting process terminated: User interrupt occurred.</key>
+	<string>붙여넣기 프로세스 종료: 사용자가 작업을 종료함.</string>
+	<key>Path has been copied to the pasteboard.</key>
+	<string>경로가 클립보드에 복사되었습니다.</string>
+	<key>Paths</key>
+	<string>경로</string>
+	<key>Permission</key>
+	<string>권한</string>
+	<key>Photos Library</key>
+	<string>사진 갤러리</string>
+	<key>Plain Text (*.txt)</key>
+	<string>일반 텍스트 (*.txt)</string>
+	<key>Playback</key>
+	<string>재생</string>
+	<key>Please confirm these information.
+
+The data source is provided by third party author. If you encounter a problem, please contact its author by the contact details under the previous page. Tap "Save" if you can make sure that the source is trusted.</key>
+	<string>이 정보를 확인해 주십시오.
+
+이 데이터 소스는 제3자 작성자가 제공합니다. 문제가 발생할 경우, 이전 페이지 하단에 있는 연락처를 통해 해당 작성자에게 문의하여 해결해 주십시오. 이 데이터 소스를 신뢰할 수 있다면 “저장”을 눌러 진행하십시오.</string>
+	<key>Please download this image from iCloud.</key>
+	<string>해당 이미지는 iCloud에서 다운로드해 주십시오.</string>
+	<key>Please enter "CLEAR".</key>
+	<string>“CLEAR”를 입력해 주세요.</string>
+	<key>Please enter a valid configuration file path.</key>
+	<string>올바른 설정 파일 경로를 입력하세요.</string>
+	<key>Please enter a valid document directory.</key>
+	<string>올바른 문서 디렉터리를 입력하세요.</string>
+	<key>Please enter a valid positive integer.</key>
+	<string>유효한 정수를 입력해 주세요.</string>
+	<key>Please read our "Terms Of Service" for more than 5 seconds, %ld seconds left.</key>
+	<string>서비스 약관을 주의 깊게 읽어주십시오. 최소 5초가 필요합니다. 남은 시간: %ld초.</string>
+	<key>Please select a directory.</key>
+	<string>디렉토리를 선택해 주세요.</string>
+	<key>Please setup "Mail" to send mail feedback directly.</key>
+	<string>피드백을 보내기 위해 이메일 클라이언트를 설정하여 직접 이메일을 보내주시기 바랍니다.</string>
+	<key>Pop-up Menu</key>
+	<string>팝업 메뉴</string>
+	<key>Popular</key>
+	<string>인기</string>
+	<key>Ports</key>
+	<string>포트</string>
+	<key>Ports range from 10000 to 65535. Set discovery, file transfer or log ports to 0 to disable the service.</key>
+	<string>포트는 10000~65535 범위로 설정할 수 있습니다. 검색, 파일 전송 또는 로그 포트를 0으로 설정하면 해당 서비스가 비활성화됩니다.</string>
+	<key>Position</key>
+	<string>위치</string>
+	<key>Position &amp; Color</key>
+	<string>위치와 색상</string>
+	<key>Power Button</key>
+	<string>전원 버튼</string>
+	<key>Press "Home" button to quit.
+Tap to dismiss this notice.</key>
+	<string>메인 화면 버튼을 눌러 종료합니다.
+이 알림을 무시하려면 클릭하세요.</string>
+	<key>Press "Volume +"</key>
+	<string>“음량 +” 버튼을 누르세요.</string>
+	<key>Press "Volume -"</key>
+	<string>“음량 -” 버튼을 누르세요.</string>
+	<key>Press &amp; Hold "Volume +"</key>
+	<string>“음량 +” 버튼을 계속 누르고 있으세요.</string>
+	<key>Press &amp; Hold "Volume -"</key>
+	<string>“음량 -” 버튼을 계속 누르고 있으세요.</string>
+	<key>Preview</key>
+	<string>미리보기</string>
+	<key>Property</key>
+	<string>속성</string>
+	<key>Provider</key>
+	<string>제공자</string>
+	<key>QR Scan</key>
+	<string>QR 코드 스캔</string>
+	<key>QRCode</key>
+	<string>QR 코드</string>
+	<key>QRCode Scan</key>
+	<string>QR 코드 스캔</string>
+	<key>Quit</key>
+	<string>종료</string>
+	<key>Quit Confirm</key>
+	<string>종료 확인</string>
+	<key>Quit Now</key>
+	<string>즉시 종료</string>
+	<key>Ranking</key>
+	<string>평점</string>
+	<key>Read</key>
+	<string>읽기</string>
+	<key>Read Only</key>
+	<string>읽기 전용 모드</string>
+	<key>Reboot Device</key>
+	<string>장치 재시작</string>
+	<key>Reboot Now</key>
+	<string>즉시 재시작</string>
+	<key>Reboot this device? The connection may be lost after restarting.</key>
+	<string>이 기기를 재부팅하시겠습니까? 재부팅 후 연결이 끊어질 수 있습니다.</string>
+	<key>Recovery</key>
+	<string>복구</string>
+	<key>Rectangle</key>
+	<string>직사각형</string>
+	<key>Recursively</key>
+	<string>재귀</string>
+	<key>Redirect Confirm</key>
+	<string>이동 확인</string>
+	<key>Regular Expression</key>
+	<string>정규 표현식</string>
+	<key>Regular File</key>
+	<string>일반 파일</string>
+	<key>Regular Lua File</key>
+	<string>일반 Lua 파일</string>
+	<key>Regular Text File</key>
+	<string>일반 텍스트 파일</string>
+	<key>Remind me later</key>
+	<string>나중에 알려줘</string>
+	<key>Remind me tomorrow</key>
+	<string>내일 알림 설정</string>
+	<key>Remote</key>
+	<string>원격</string>
+	<key>Remote Access</key>
+	<string>원격 제어</string>
+	<key>Remote address has been copied to the pasteboard.</key>
+	<string>원격 주소가 클립보드로 복사되었습니다.</string>
+	<key>Remove after installation</key>
+	<string>설치가 성공한 후 설치 파일 삭제</string>
+	<key>Remove all logs in "%@"?</key>
+	<string>"%@"의 모든 로그를 제거할까요?</string>
+	<key>Remove all text in "%@"?</key>
+	<string>"%@"의 모든 텍스트를 제거할까요?</string>
+	<key>Removing process terminated: User interrupt occurred.</key>
+	<string>프로세스 종료: 사용자가 작업을 종료함.</string>
+	<key>Rename</key>
+	<string>이름 변경</string>
+	<key>Repeat</key>
+	<string>반복</string>
+	<key>Repeat Times</key>
+	<string>반복 횟수</string>
+	<key>Replace</key>
+	<string>대체</string>
+	<key>Replace All</key>
+	<string>전체 교체</string>
+	<key>Replace Now</key>
+	<string>즉시 교체하기</string>
+	<key>Replace...</key>
+	<string>대체...</string>
+	<key>Reset</key>
+	<string>초기화</string>
+	<key>Reset Defaults</key>
+	<string>초기 설정으로 복원</string>
+	<key>Respring</key>
+	<string>로그아웃</string>
+	<key>Respring Device</key>
+	<string>장치 로그아웃</string>
+	<key>Respring Now</key>
+	<string>즉시 로그아웃하기</string>
+	<key>Restart Daemon</key>
+	<string>백그라운드 프로세스 재시작</string>
+	<key>Restart Device</key>
+	<string>장치 재시작</string>
+	<key>Restart Now</key>
+	<string>즉시 재시작</string>
+	<key>Restart Required</key>
+	<string>재시작이 필요합니다.</string>
+	<key>Restart XXTouch to apply the new interface language.</key>
+	<string>새로운 인터페이스 언어를 적용하려면 XXTouch를 다시 시작해 주세요.</string>
+	<key>Restart daemon, please wait...</key>
+	<string>디바이스 관리 프로세스가 재시작되고 있습니다. 잠시 기다려 주십시오...</string>
+	<key>Restarting...</key>
+	<string>재시작 중입니다...</string>
+	<key>Restore Default Ports</key>
+	<string>기본 포트 복원</string>
+	<key>Restore to default.</key>
+	<string>기본값으로 복원.</string>
+	<key>Retry</key>
+	<string>재시도</string>
+	<key>Retry Recovery</key>
+	<string>복구 다시 시도</string>
+	<key>Retrying the previous change.</key>
+	<string>이전 변경 작업을 다시 시도하고 있습니다.</string>
+	<key>Return Key</key>
+	<string>엔터키</string>
+	<key>Root</key>
+	<string>루트</string>
+	<key>Root Directory</key>
+	<string>루트 디렉터리</string>
+	<key>RuanMao Cloud</key>
+	<string>스크립트 찾기</string>
+	<key>Run</key>
+	<string>실행</string>
+	<key>Runtime data needs to be recovered before settings can be changed.</key>
+	<string>설정을 변경하려면 먼저 런타임 데이터를 복구해야 합니다.</string>
+	<key>Save</key>
+	<string>저장</string>
+	<key>Save to Camera Roll</key>
+	<string>카메라 필름에 저장</string>
+	<key>Scan</key>
+	<string>스캔</string>
+	<key>Scan Error</key>
+	<string>스캔 오류</string>
+	<key>Scan result has been saved.</key>
+	<string>스캔 결과가 저장되었습니다.</string>
+	<key>Script Log</key>
+	<string>스크립트 로그</string>
+	<key>Script Running</key>
+	<string>스크립트 실행 중</string>
+	<key>Script Signature</key>
+	<string>스크립트 서명</string>
+	<key>Scripts</key>
+	<string>스크립트</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Before installing an older version that does not support device-specific directories, turn this switch off and finish moving the data back.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>마이그레이션 후에는 고정된 디렉터리 경로를 사용하는 스크립트나 도구에서 파일에 접근하지 못할 수 있습니다. 필요한 경우 해당 경로를 수정하세요.
+
+기기 전용 디렉터리를 지원하지 않는 이전 버전을 설치하기 전에 이 스위치를 끄고 데이터가 원래 위치로 이동될 때까지 기다리세요.
+
+마이그레이션 전에 실행 중인 스크립트를 중지하세요. 마이그레이션이 시작되면 앱이 종료되며, 시작 당시 화면에 표시되어 있었다면 완료 후 자동으로 다시 열립니다.</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Wait until the data has been moved back before installing an older version.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>마이그레이션 후에는 고정된 디렉터리 경로를 사용하는 스크립트나 도구에서 파일에 접근하지 못할 수 있습니다. 필요한 경우 해당 경로를 수정하세요.
+
+데이터가 원래 위치로 이동될 때까지 기다린 후 이전 버전을 설치하세요.
+
+마이그레이션 전에 실행 중인 스크립트를 중지하세요. 마이그레이션이 시작되면 앱이 종료되며, 시작 당시 화면에 표시되어 있었다면 완료 후 자동으로 다시 열립니다.</string>
+	<key>Search</key>
+	<string>검색</string>
+	<key>Search "%@"</key>
+	<string>"%@" 검색</string>
+	<key>Search Application</key>
+	<string>애플리케이션 검색</string>
+	<key>Search Files</key>
+	<string>파일 검색</string>
+	<key>Search Log</key>
+	<string>검색 로그</string>
+	<key>Search Results (%ld)</key>
+	<string>검색 결과 (%ld)</string>
+	<key>Search RuanMao Cloud</key>
+	<string>검색 RuanMao Cloud</string>
+	<key>Search Symbol</key>
+	<string>검색 기호</string>
+	<key>Search User Defaults</key>
+	<string>사용자 선호 설정 검색</string>
+	<key>Search...</key>
+	<string>검색...</string>
+	<key>Select</key>
+	<string>선택</string>
+	<key>Select Boot Script</key>
+	<string>시작 시 자동 실행될 항목 선택</string>
+	<key>Select Photos</key>
+	<string>사진 선택</string>
+	<key>Select a color by tapping on image.</key>
+	<string>이미지 내의 원하는 위치의 색상을 선택하려면 가볍게 누르십시오.</string>
+	<key>Select a key event</key>
+	<string>키 이벤트를 선택해 주세요.</string>
+	<key>Select a location by dragging 📌</key>
+	<string>지리적 위치 선택을 위해 드래그하기 📌</string>
+	<key>Select a position by tapping on image.</key>
+	<string>이미지 내의 특정 위치를 선택하려면 가볍게 누르기.</string>
+	<key>Select a rectangle area by dragging its corners.</key>
+	<string>영역을 선택하기 위해 직사각형의 꼭짓점을 드래그하기.</string>
+	<key>Select an application.</key>
+	<string>애플리케이션을 하나 선택해 주세요.</string>
+	<key>Select an image from album.</key>
+	<string>앨범에서 사진 선택</string>
+	<key>Select item from the left panel</key>
+	<string>좌측 패널에서 항목을 선택해 주세요.</string>
+	<key>Select several positions by tapping on image.</key>
+	<string>이미지 내의 여러 위치를 선택하려면 가볍게 누르기.</string>
+	<key>Select some applications.</key>
+	<string>여러 애플리케이션을 선택해 주세요.</string>
+	<key>Selected</key>
+	<string>선택됨</string>
+	<key>Selected Applications (%lu)</key>
+	<string>선택된 애플리케이션 (%lu)</string>
+	<key>Serial Number</key>
+	<string>일련번호</string>
+	<key>Server message: %@.</key>
+	<string>서버 측 메시지: %@.</string>
+	<key>Service Port</key>
+	<string>서비스 포트</string>
+	<key>Set GID</key>
+	<string>GID 설정</string>
+	<key>Set Permission</key>
+	<string>권한 설정</string>
+	<key>Set UID</key>
+	<string>UID 설정</string>
+	<key>Settings</key>
+	<string>설정</string>
+	<key>Settings Saved</key>
+	<string>설정 저장됨</string>
+	<key>Shift Left</key>
+	<string>들여쓰기 줄이기</string>
+	<key>Shift Right</key>
+	<string>들여쓰기 증가</string>
+	<key>Shortcut Config</key>
+	<string>단축키 설정</string>
+	<key>Show Invisible Characters</key>
+	<string>제어 문자 표시</string>
+	<key>Show/Hide Keyboard</key>
+	<string>키보드 표시/숨기기</string>
+	<key>Size</key>
+	<string>크기</string>
+	<key>Snippet Error</key>
+	<string>코드 조각 오류</string>
+	<key>Snippet Viewer</key>
+	<string>코드 조각 뷰어</string>
+	<key>Soft Tabs</key>
+	<string>부분 들여쓰기</string>
+	<key>Sort</key>
+	<string>정렬</string>
+	<key>Sort Field</key>
+	<string>정렬 기준</string>
+	<key>Sort Order</key>
+	<string>정렬 순서</string>
+	<key>Sort by Modification Date Descend</key>
+	<string>수정일자가 많은 순서대로 정렬</string>
+	<key>Sort by Name Ascend</key>
+	<string>이름순으로 정렬</string>
+	<key>Source URL</key>
+	<string>소스 URL</string>
+	<key>Source URL has been copied to the pasteboard.</key>
+	<string>소스 URL이 클립보드에 복사되었습니다.</string>
+	<key>Space Key</key>
+	<string>스페이스바</string>
+	<key>Special</key>
+	<string>특별</string>
+	<key>Speed</key>
+	<string>속도</string>
+	<key>Speed and Repeat Settings</key>
+	<string>속도 및 반복 설정</string>
+	<key>Spell Checking</key>
+	<string>철자 검사</string>
+	<key>Spotlight Key</key>
+	<string>Spotlight 키</string>
+	<key>Start Migration</key>
+	<string>마이그레이션 시작</string>
+	<key>Statistics</key>
+	<string>통계</string>
+	<key>Status</key>
+	<string>상태</string>
+	<key>Sticky</key>
+	<string>접착</string>
+	<key>Stop</key>
+	<string>중지</string>
+	<key>Stop Current Script</key>
+	<string>현재 스크립트 중지</string>
+	<key>Stop the running script before migrating directories.</key>
+	<string>디렉터리를 마이그레이션하기 전에 실행 중인 스크립트를 중지하세요.</string>
+	<key>Style</key>
+	<string>스타일</string>
+	<key>Successfully saved to "%@".</key>
+	<string>"%@"에 성공적으로 저장됨.</string>
+	<key>Suggested</key>
+	<string>제안</string>
+	<key>Switching directories failed. The previous directory has been restored.</key>
+	<string>디렉터리를 전환하지 못했습니다. 이전 디렉터리가 복원되었습니다.</string>
+	<key>Symbolic Link</key>
+	<string>심볼 링크</string>
+	<key>Symbols</key>
+	<string>기호 표</string>
+	<key>Sync Failed</key>
+	<string>동기화 실패</string>
+	<key>Syntax Definition</key>
+	<string>문법 정의</string>
+	<key>Syntax Highlight</key>
+	<string>문법 강조 표시</string>
+	<key>Syntax highlighting is disabled for files larger than %luMB.</key>
+	<string>%luMB보다 큰 파일의 경우 문법 강조 기능이 비활성화됩니다.</string>
+	<key>System</key>
+	<string>시스템</string>
+	<key>System Applications</key>
+	<string>시스템 애플리케이션</string>
+	<key>TCP ports cannot be duplicated.</key>
+	<string>TCP 포트는 중복으로 사용할 수 없습니다.</string>
+	<key>TXT</key>
+	<string>TXT</string>
+	<key>Tab Key</key>
+	<string>Tab 키</string>
+	<key>Tabs</key>
+	<string>들여쓰기 기호</string>
+	<key>Tap "Install" to continue...</key>
+	<string>계속하려면 “설치”를 누르십시오...</string>
+	<key>Tap "Respring" to continue...</key>
+	<string>계속하려면 “로그아웃”을 누르십시오...</string>
+	<key>Tap here to add a directory.</key>
+	<string>디렉토리를 추가하려면 클릭하세요.</string>
+	<key>Tap here to add a file.</key>
+	<string>파일을 추가하려면 가볍게 누르세요.</string>
+	<key>Tap here to setup configuration file in Safari.</key>
+	<string>Safari에서 설명 파일을 설치하려면 여기를 클릭하세요.</string>
+	<key>Tap to load more...</key>
+	<string>더 많은 항목을 보려면 가볍게 눌러 주세요...</string>
+	<key>Target Path</key>
+	<string>대상 경로</string>
+	<key>Target Path has been copied to the pasteboard.</key>
+	<string>목표 경로가 클립보드로 복사되었습니다.</string>
+	<key>Temporarily XPP Bundle cleaned: "%@".</key>
+	<string>임시 XPP 스크립트 패키지 “%@”가 삭제되었습니다.</string>
+	<key>Temporarily directory "%@" already exists.</key>
+	<string>임시 디렉토리 "%@"이 이미 존재합니다.</string>
+	<key>Temporarily file "%@" already exists.</key>
+	<string>임시 파일 "%@"이 이미 존재합니다.</string>
+	<key>Terms Of Service (XXTouch)</key>
+	<string>XXTouch 서비스 계약</string>
+	<key>Test</key>
+	<string>테스트</string>
+	<key>Text</key>
+	<string>텍스트</string>
+	<key>Text Content</key>
+	<string>텍스트 내용</string>
+	<key>Text Editor</key>
+	<string>텍스트 편집기</string>
+	<key>Text Viewer</key>
+	<string>텍스트 뷰어</string>
+	<key>The alias "%@" can't be opened because the original item can't be found.</key>
+	<string>대체 파일 "%@"은 원본 파일이 없어서 열 수 없습니다.</string>
+	<key>The content of log file "%@" is empty.</key>
+	<string>로그 파일 "%@"의 내용이 비어 있습니다.</string>
+	<key>The content of text file "%@" is empty.</key>
+	<string>텍스트 파일 "%@"의 내용이 비어 있습니다.</string>
+	<key>The current file could not be saved. Migration was not started.</key>
+	<string>현재 파일을 저장할 수 없습니다. 이전이 시작되지 않았습니다.</string>
+	<key>The daemon has been restarted.</key>
+	<string>보조 프로세스 재시작 완료.</string>
+	<key>The directory change failed.</key>
+	<string>디렉터리를 변경하지 못했습니다.</string>
+	<key>The directory operation has finished. Close and reopen the app to continue.</key>
+	<string>디렉터리 작업이 끝났습니다. 앱을 닫았다가 다시 열어 주세요.</string>
+	<key>The information below is provided by the third party script author.</key>
+	<string>아래 정보는 제3자 스크립트 작성자가 제공한 것입니다.</string>
+	<key>The information on this page is provided by RuanMao Cloud.</key>
+	<string>이 페이지 정보는 RuanMao Cloud이 제공합니다.</string>
+	<key>The language preference was saved. Close XXTouch and open it again to apply the change.</key>
+	<string>언어 설정이 저장되었습니다. 변경 사항을 적용하려면 XXTouch를 종료한 후 다시 열어주십시오.</string>
+	<key>The member type of "%@" should be "%@".</key>
+	<string>“%@”의 멤버 유형은 “%@”이어야 합니다.</string>
+	<key>The new ports are active.</key>
+	<string>새 포트가 적용되었습니다.</string>
+	<key>The previous change needs recovery before the runtime service can start.</key>
+	<string>런타임 서비스를 시작하려면 먼저 이전 변경 작업을 복구해야 합니다.</string>
+	<key>The previous directory change must be recovered before settings can be changed.</key>
+	<string>설정을 변경하려면 먼저 이전 디렉터리 변경 작업을 복구해야 합니다.</string>
+	<key>The runtime service did not respond in time.</key>
+	<string>런타임 서비스의 응답 시간이 초과되었습니다. 잠시 후 다시 시도하세요.</string>
+	<key>The runtime service does not support this operation yet.</key>
+	<string>런타임 서비스는 아직 이 작업을 지원하지 않습니다.</string>
+	<key>The server "%@" is using a self-signed or untrusted certificate.
+
+This connection may not be secure. Are you sure you want to continue?</key>
+	<string>서버 "%@"은 자체 서명된 인증서 또는 신뢰할 수 없는 인증서를 사용하고 있습니다.
+
+이 연결은 안전하지 않을 수 있습니다. 계속할 것인지 확인하십시오?</string>
+	<key>The service port must be between 10000 and 65535. Discovery, file transfer and log ports also accept 0 to disable the service.</key>
+	<string>서비스 포트는 10000~65535 범위여야 합니다. 검색, 파일 전송 및 로그 포트는 0으로 설정하여 해당 서비스를 비활성화할 수도 있습니다.</string>
+	<key>The size of "%@" and "%@" does not match.</key>
+	<string>“%@”와 “%@”의 크기가 일치하지 않습니다.</string>
+	<key>Theme</key>
+	<string>주제</string>
+	<key>This XPP Bundle does not support the resolution of this device.
+You can find the supported resolutions in extended item properties.</key>
+	<string>이 스크립트 패키지는 현재 디바이스의 해상도를 지원하지 않습니다.
+프로젝트 확장 속성에서 지원되는 해상도를 확인할 수 있습니다.</string>
+	<key>This feature is not supported.</key>
+	<string>현재 시스템에서는 이 기능을 지원하지 않습니다.</string>
+	<key>This feature requires iOS 8.0 or later.</key>
+	<string>이 기능을 사용하려면 iOS 8.0 이상의 버전이 필요합니다.</string>
+	<key>This feature requires iOS 9.0 or later.</key>
+	<string>이 기능을 사용하려면 iOS 9.0 이상의 버전이 필요합니다.</string>
+	<key>This operation will kill SpringBoard and all user applications.</key>
+	<string>이 작업을 수행하면 장치가 로그아웃되고 모든 앱이 강제로 종료됩니다.</string>
+	<key>This operation will kill all applications and reset icon caches, which may cause icons to disappear.</key>
+	<string>이 작업은 모든 애플리케이션을 강제로 종료하고 아이콘 캐시를 초기화합니다. 이로 인해 아이콘이 사라질 수 있습니다.</string>
+	<key>This operation will kill all user applications, and remove all the documents and caches of them.
+Please enter "CLEAR" to continue.</key>
+	<string>이 작업은 모든 애플리케이션을 강제로 종료시키고, 해당 애플리케이션들의 모든 문서와 데이터도 삭제합니다.
+청소를 계속하려면 “CLEAR”를 입력하십시오.</string>
+	<key>This operation will reset system location caches.</key>
+	<string>이 작업으로 시스템의 지리적 위치 캐시가 초기화됩니다.</string>
+	<key>This operation will restart daemon, and wait until it launched.</key>
+	<string>이 작업으로 인해 백그라운드 프로세스가 재시작되며, 작업이 완료될 때까지 대기합니다.</string>
+	<key>This operation will shut down the device and launch it again.</key>
+	<string>이 작업을 수행하면 장치가 종료된 후 다시 시작됩니다.</string>
+	<key>This page is provided by the script producer.</key>
+	<string>이 페이지에 표시된 내용은 스크립트 개발자가 제공한 것입니다.</string>
+	<key>Thread terminated.</key>
+	<string>스레드 종료</string>
+	<key>Title</key>
+	<string>제목</string>
+	<key>Torch is not available.</key>
+	<string>플래시가 사용 불가능합니다.</string>
+	<key>Trash</key>
+	<string>삭제</string>
+	<key>Troubleshooting</key>
+	<string>자주 묻는 질문</string>
+	<key>Try Again</key>
+	<string>재시도</string>
+	<key>Try it!</key>
+	<string>한 번 시도해 보기</string>
+	<key>Turn on the switch: 
+- Access the Web/WebDAV Server. 
+- Upload file(s) to device via Wi-Fi.</key>
+	<string>원격 액세스를 활성화하려면:
+- Web/WebDAV 서비스에 접속합니다.
+- 무선 LAN을 통해 장치에 파일을 업로드합니다.</string>
+	<key>Turn to "Settings &gt; Privacy &gt; Camera" and enable %@ to use your camera.</key>
+	<string>“설정 &gt; 개인정보 &gt; 카메라”로 이동하여 %@가 카메라를 사용할 수 있도록 허용해 주십시오.</string>
+	<key>Type</key>
+	<string>유형</string>
+	<key>Unable to Close</key>
+	<string>종료할 수 없음</string>
+	<key>Unable to Restart</key>
+	<string>재시작 불가능</string>
+	<key>Unable to connect to the runtime service.</key>
+	<string>런타임 서비스에 연결할 수 없습니다.</string>
+	<key>Unable to find available ports.</key>
+	<string>사용 가능한 포트를 찾을 수 없습니다.</string>
+	<key>Unable to save settings.</key>
+	<string>설정을 저장할 수 없습니다.</string>
+	<key>Unarchive</key>
+	<string>아카이브 해제</string>
+	<key>Unarchive "%@" to current directory?</key>
+	<string>"%@"을 현재 디렉토리로 압축 해제할까요?</string>
+	<key>Unarchive Confirm</key>
+	<string>압축 해제 확인</string>
+	<key>Unarchiver</key>
+	<string>압축 해제기</string>
+	<key>Unarchiving "%@" to "%@"</key>
+	<string>"%@"을 "%@"으로 압축 해제</string>
+	<key>Unarchiving process terminated: User interrupt occurred.</key>
+	<string>압축 해제 프로세스가 종료되었습니다: 사용자가 작업을 종료했습니다.</string>
+	<key>Undefined</key>
+	<string>정의되지 않음</string>
+	<key>Unicode (UTF-8)</key>
+	<string>Unicode (UTF-8)</string>
+	<key>Unique ID</key>
+	<string>고유 식별자 (UDID)</string>
+	<key>Unix (LF)</key>
+	<string>Unix (LF)</string>
+	<key>Unknown</key>
+	<string>미지정</string>
+	<key>Unknown server response (%@).</key>
+	<string>알 수 없는 서버 응답 (%@).</string>
+	<key>Unknown server response type (%@).</key>
+	<string>알 수 없는 서버 응답 유형 (%@).</string>
+	<key>Unlimited</key>
+	<string>제한 없음</string>
+	<key>Unselected Applications (%lu)</key>
+	<string>선택된 애플리케이션이 없습니다 (%lu)</string>
+	<key>Unsupported Pasteboard URL: "%@".</key>
+	<string>지원되지 않는 클립보드 링크: "%@".</string>
+	<key>Unsupported package format.
+Supported formats are: deb, ipa.</key>
+	<string>지원되지 않는 설치 패키지 형식.
+지원되는 형식은: deb, ipa.</string>
+	<key>Untitled</key>
+	<string>이름 없음</string>
+	<key>Untrusted Certificate</key>
+	<string>신뢰할 수 없는 인증서</string>
+	<key>Use Device-specific Directory</key>
+	<string>기기 전용 디렉터리 사용</string>
+	<key>Use this viewer to open all documents like this one.</key>
+	<string>이 뷰어를 사용하여 이 유형의 모든 문서를 확인할 수 있습니다.</string>
+	<key>User Applications</key>
+	<string>사용자 애플리케이션</string>
+	<key>User Defaults</key>
+	<string>사용자 환경 설정</string>
+	<key>Value</key>
+	<string>값</string>
+	<key>Version</key>
+	<string>버전</string>
+	<key>View History</key>
+	<string>기록 내역</string>
+	<key>Volume +</key>
+	<string>음량 +</string>
+	<key>Volume -</key>
+	<string>음량 -</string>
+	<key>Warning</key>
+	<string>경고</string>
+	<key>Warning: Bootscript could leave system at a unpredictable state. You can hold "Volume +" before booting to stop vulnerable script from being launched.</key>
+	<string>경고: 부팅 시 자동으로 실행되는 항목들로 인해 시스템이 예측 불가능한 상태가 될 수 있습니다. 해로운 스크립트가 로드되는 것을 방지하려면 부팅하기 전에 “볼륨+” 버튼을 눌러두세요.</string>
+	<key>Web Browser</key>
+	<string>웹 브라우저</string>
+	<key>Where</key>
+	<string>위치</string>
+	<key>Width</key>
+	<string>너비</string>
+	<key>Will open url: 
+"%@", continue?</key>
+	<string>열리는 URL:
+"%@", 계속할까요?</string>
+	<key>Windows (CRLF)</key>
+	<string>Windows (CRLF)</string>
+	<key>Word Column</key>
+	<string>줄 너비</string>
+	<key>Word Count</key>
+	<string>단어 수</string>
+	<key>Word Wrap</key>
+	<string>줄 바꿈</string>
+	<key>Workspace</key>
+	<string>작업 공간</string>
+	<key>Write</key>
+	<string>쓰기</string>
+	<key>XUI Error</key>
+	<string>XUI 오류</string>
+	<key>XXTouch could not restart automatically. Please open it manually.</key>
+	<string>XXTouch는 자동으로 재시작되지 않으므로, 수동으로 시작해 주세요.</string>
+	<key>Yes</key>
+	<string>네</string>
+	<key>You cannot share directory.</key>
+	<string>디렉토리 공유가 허용되지 않습니다.</string>
+	<key>You have unsaved changes.</key>
+	<string>저장하지 않은 변경 사항이 있습니다.</string>
+	<key>You should respring your device to continue using this application.</key>
+	<string>이 애플리케이션을 계속 사용하려면 이 장치에서 로그아웃하십시오.</string>
+	<key>You will be redirected to "Safari" and "Preferences".
+Follow the instruction to finish configuration.</key>
+	<string>곧 “Safari” 및 “설정” 앱으로 이동할 예정입니다.
+이것들이 설정을 완료하는 데 도움을 줄 것입니다.</string>
+	<key>You will be redirected to the ordering page.
+Follow that page to finish your order.</key>
+	<string>외부 결제 페이지로 이동합니다.
+이 페이지는 구매를 완료하는 데 도움을 드립니다.</string>
+	<key>You will be redirected to the page hosted by RuanMao Cloud.
+Follow that page to finish your order.</key>
+	<string>RuanMao Cloud이 제공하는 페이지로 곧 이동합니다.
+이 페이지는 구매를 완료하는 데 도움을 드립니다.</string>
+	<key>Your version v%@ is up-to-date with remote.</key>
+	<string>이 애플리케이션의 버전 v%@가 가장 최신입니다.</string>
+	<key>[%@]
+Path "%@" (treated as "NSArray") is empty.</key>
+	<string>[%@]
+경로 "%@" ("NSArray"로 표시)은 비어 있습니다.</string>
+	<key>[%@]
+Path "%@" is missing.</key>
+	<string>[%@]
+경로 "%@"이 누락되었습니다.</string>
+	<key>[%@]
+Path "%@" should be "%@".</key>
+	<string>[%@]
+경로 "%@"은 "%@"이어야 합니다.</string>
+	<key>[%@]
+Path "items[%lu]", %@</key>
+	<string>[%@]
+경로 "items[%lu]", %@</string>
+	<key>[%@]
+The key of path "%@" is undefined.</key>
+	<string>[%@]
+경로의 키 "%@"은 정의되어 있지 않습니다.</string>
+	<key>[%@]
+The selector "%@" is unknown.</key>
+	<string>[%@]
+선택기 "%@"는 유효하지 않습니다.</string>
+	<key>[%@]
+The value of path "%@" ("%@") is invalid.</key>
+	<string>[%@]
+경로의 값 "%@" ("%@")은 유효하지 않습니다.</string>
+	<key>[ERROR] %@</key>
+	<string>[오류] %@</string>
+	<key>[FAILED] %@</key>
+	<string>[실패] %@</string>
+	<key>iOS Version</key>
+	<string>iOS 버전</string>
+	<key>key "%@" ("%@") is invalid.</key>
+	<string>"%@" 키의 값("%@")은 유효하지 않습니다.</string>
+	<key>key "%@", should be "%@".</key>
+	<string>키 "%@"은 "%@"이어야 합니다.</string>
+	<key>local play_speed = %@  -- Speed</key>
+	<string>local play_speed = %@ – 속도(Speed)</string>
+	<key>local play_times = %@  -- Repeat Times</key>
+	<string>local play_times = %@  -- 반복 횟수</string>
+	<key>of</key>
+	<string>/</string>
+	<key>photo</key>
+	<string>장의 사진</string>
+	<key>photos</key>
+	<string>장의 사진</string>
+	<key>pt</key>
+	<string>pt</string>
+	<key>the value "%@" of key "%@" is invalid.</key>
+	<string>“%@”라는 값과 “%@”이라는 키는 유효하지 않습니다.</string>
+	<key>v1.0</key>
+	<string>v1.0</string>
+</dict>
+</plist>

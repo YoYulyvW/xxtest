@@ -27,13 +27,13 @@ struct SettingsView: View {
                         }
                     }
                 }
-                Section(header: Text("About")) {
-                    infoRow("Version", "0.1.0 (build 1)")
-                    infoRow("Bundle ID", FeatureGate.bundleIdentifier)
+                Section(header: Text(L("About"))) {
+                    infoRow(L("Version"), "0.1.0 (build 1)")
+                    infoRow(L("Bundle ID"), FeatureGate.bundleIdentifier)
                     infoRow("License", "Unlocked")
                 }
             }
-            .navigationTitle("Settings")
+            .navigationTitle(L("Settings"))
         }
         .navigationViewStyle(.stack)
     }

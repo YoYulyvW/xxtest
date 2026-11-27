@@ -33,7 +33,7 @@ struct ExplorerView: View {
         NavigationView {
             List {
                 if settings.showHomeEntry {
-                    Section(header: Text("Home")) {
+                    Section(header: Text(L("Home"))) {
                         ForEach(ObservedSettings.homeEntries()) { entry in
                             NavigationLink(destination: DirectoryView(
                                 root: homeURL(entry),
@@ -57,7 +57,7 @@ struct ExplorerView: View {
                     }
                 }
 
-                Section(header: Text("Root")) {
+                Section(header: Text(L("Root"))) {
                     NavigationLink(destination: DirectoryView(
                         root: URL(fileURLWithPath: "/"),
                         sortField: sortField,
@@ -65,7 +65,7 @@ struct ExplorerView: View {
                         hideDotFiles: hideDotFiles,
                         hideCommonExtensions: hideCommonExtensions
                     )) {
-                        Label("Root Directory", systemImage: "folder.fill")
+                        Label(L("Root Directory"), systemImage: "folder.fill")
                     }
                 }
 
@@ -79,24 +79,24 @@ struct ExplorerView: View {
                     )
                 }
             }
-            .navigationTitle("Files")
+            .navigationTitle(L("File Explorer"))
             .toolbar {
                 ToolbarItem(placement: .navigationBarLeading) {
                     Menu {
-                        Picker("Sort Field", selection: $sortFieldRaw) {
+                        Picker(L("Sort Field"), selection: $sortFieldRaw) {
                             ForEach(FileSystemModel.SortField.allCases, id: \.self) { f in
                                 Text(f.title).tag(f.rawValue)
                             }
                         }
-                        Picker("Sort Order", selection: $sortOrderRaw) {
+                        Picker(L("Sort Order"), selection: $sortOrderRaw) {
                             ForEach(FileSystemModel.SortOrder.allCases, id: \.self) { o in
                                 Text(o.title).tag(o.rawValue)
                             }
                         }
-                        Toggle("Hide Dot Files", isOn: $hideDotFiles)
-                        Toggle("Hide Common Extensions", isOn: $hideCommonExtensions)
+                        Toggle(L("Hide Dot Files"), isOn: $hideDotFiles)
+                        Toggle(L("Hide Common Extensions"), isOn: $hideCommonExtensions)
                     } label: {
-                        Label("Sort", systemImage: "arrow.up.arrow.down")
+                        Label(L("Sort"), systemImage: "arrow.up.arrow.down")
                     }
                 }
             }
@@ -133,7 +133,7 @@ struct RootRows: View {
             if fs.isLoading {
                 ProgressView()
             } else if let err = fs.errorMessage {
-                Text(err).foregroundColor(.secondary)
+                Text(L(err)).foregroundColor(.secondary)
             } else {
                 ForEach(fs.entries) { entry in
                     if entry.isDirectory {
@@ -156,7 +156,7 @@ struct RootRows: View {
                         .swipeActions(edge: .leading) {
                             Button {
                                 UIPasteboard.general.url = entry.url
-                            } label: { Label("Copy Path", systemImage: "doc.on.doc") }
+                            } label: { Label(L("Copy Path"), systemImage: "doc.on.doc") }
                             .tint(.gray)
                         }
                     }

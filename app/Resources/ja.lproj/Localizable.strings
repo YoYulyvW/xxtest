@@ -1,0 +1,1638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>
+
+Test finished.
+</key>
+	<string>
+
+デバッグ終了。
+</string>
+	<key>
+Ready.
+</key>
+	<string>
+準備完了。
+</string>
+	<key>
+Syntax check passed, testing...
+
+</key>
+	<string>
+構文チェックに合格し、デバッグ中...
+
+</string>
+	<key>
+Testing %@...
+</key>
+	<string>
+デバッグ %@...
+</string>
+	<key>"%@"</key>
+	<string>"%@"</string>
+	<key>"Home Entries" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>「ホームディレクトリ」は閉じられています。「その他 &gt; ユーザー設定」で再び有効にできます。</string>
+	<key>"RSS Feed" has been disabled, you can make it display again in "More &gt; User Defaults".</key>
+	<string>「RSS購読」はオフになっています。「その他 &gt; ユーザー設定」で再び有効にできます。</string>
+	<key>%@
+
+Created at: %@
+Modified at: %@</key>
+	<string>%@
+
+%@に創設された
+%@に修正</string>
+	<key>%@
+%@</key>
+	<string>%@
+%@</string>
+	<key>%@
+%@: %@</key>
+	<string>%@
+%@: %@</string>
+	<key>%@
+(%@ on disk)</key>
+	<string>%@
+(%@ on disk)</string>
+	<key>%@ stored.</key>
+	<string>%@ が保存されました。</string>
+	<key>%@, %@ free</key>
+	<string>%@、%@が利用可能</string>
+	<key>%d Day </key>
+	<string>%d 天</string>
+	<key>%d Days </key>
+	<string>%d 天</string>
+	<key>%d Hour </key>
+	<string>%d 時</string>
+	<key>%d Hours </key>
+	<string>%d 時</string>
+	<key>%d items</key>
+	<string>%d 項目</string>
+	<key>%lu Application(s) selected.</key>
+	<string>%lu アプリケーションが選択されています。</string>
+	<key>%lu Selected</key>
+	<string>%lu が選択されました</string>
+	<key>%lu items</key>
+	<string>%lu 項目</string>
+	<key>%lu tables</key>
+	<string>%lu データテーブル</string>
+	<key>%lu/%lu</key>
+	<string>%lu/%lu</string>
+	<key>(0)</key>
+	<string>(0)</string>
+	<key>(0/%d)</key>
+	<string>(0/%d)</string>
+	<key>(Un)Comment</key>
+	<string>コメントの切り替え</string>
+	<key>...</key>
+	<string>...</string>
+	<key>/private/var/mobile</key>
+	<string>/private/var/mobile</string>
+	<key>0/0</key>
+	<string>0/0</string>
+	<key>1 item</key>
+	<string>1項目</string>
+	<key>3+2 touches to enter/exit fullscreen.</key>
+	<string>三本指でダブルタップして全画面モードの切り替え</string>
+	<key>A directory with nothing inside.</key>
+	<string>空のディレクトリ.</string>
+	<key>A regular lua file from template. (text/lua)</key>
+	<string>テンプレートから通常のLuaファイルを作成します。(text/lua)</string>
+	<key>A soft reboot is used by default.</key>
+	<string>通常はソフト再起動を使用します。</string>
+	<key>About</key>
+	<string>について</string>
+	<key>Access Denied</key>
+	<string>アクセスが拒否されました</string>
+	<key>Access Restricted</key>
+	<string>アクセスが制限されています</string>
+	<key>Access denied.</key>
+	<string>アクセスが拒否されました</string>
+	<key>Accessory Keyboard</key>
+	<string>サブキーボード</string>
+	<key>Actions</key>
+	<string>操作</string>
+	<key>Agree</key>
+	<string>同意する</string>
+	<key>Album</key>
+	<string>アルバム</string>
+	<key>Aliyun gateway error: %@</key>
+	<string>アリババクラウドゲートウェイエラー: %@</string>
+	<key>All user defaults will be removed, but your file will not be deleted.
+This operation cannot be revoked.</key>
+	<string>すべてのアプリケーションの設定はリセットされますが、ユーザードキュメントやデータは削除されません。
+この操作は取り消すことができません。</string>
+	<key>Allowed file extensions: %@.</key>
+	<string>許可されているファイル拡張子：%@</string>
+	<key>An empty regular file.</key>
+	<string>通常の空白ファイル。</string>
+	<key>An empty regular text file. (text/plain)</key>
+	<string>空の通常のテキストファイル。(text/plain)</string>
+	<key>Application</key>
+	<string>アプリケーション</string>
+	<key>Application List</key>
+	<string>アプリ一覧</string>
+	<key>Applications</key>
+	<string>アプリケーション</string>
+	<key>Apply Recursively</key>
+	<string>再帰的適用</string>
+	<key>Applying changes. This may take a while.</key>
+	<string>変更を適用しています。しばらく時間がかかる場合があります。</string>
+	<key>Archive</key>
+	<string>アーカイブ</string>
+	<key>Archive %@ to "%@"</key>
+	<string>%@ を "%@" にアーカイブ</string>
+	<key>Archive %@?</key>
+	<string>アーカイブ %@?</string>
+	<key>Archive Confirm</key>
+	<string>アーカイブ確認</string>
+	<key>Archiving process terminated: User interrupt occurred.</key>
+	<string>アーカイブプロセス終了：ユーザーによる操作終了。</string>
+	<key>Ask you for a choice.</key>
+	<string>ユーザーの選択を尋ねます。</string>
+	<key>Author</key>
+	<string>著者</string>
+	<key>Author: %@</key>
+	<string>著者: %@</string>
+	<key>Auto Capitalization</key>
+	<string>自動大文字化</string>
+	<key>Auto Correction</key>
+	<string>自動校正</string>
+	<key>Auto Fullscreen</key>
+	<string>自動フルスクリーン</string>
+	<key>Auto Indent</key>
+	<string>自動インデント</string>
+	<key>Auto Insert Brackets</key>
+	<string>自動括弧ペアリング</string>
+	<key>Auto Word Wrap</key>
+	<string>自動改行</string>
+	<key>Background services could not be stopped. Try again shortly.</key>
+	<string>バックグラウンドサービスを停止できませんでした。しばらくしてから再試行してください。</string>
+	<key>Backspace Key</key>
+	<string>バックスペースキー</string>
+	<key>Basic</key>
+	<string>基本</string>
+	<key>Boot Script</key>
+	<string>スタートアップ項目</string>
+	<key>Boot script path has been copied to the pasteboard.</key>
+	<string>起動時のスタートアップ項目のパスがクリップボードにコピーされました。</string>
+	<key>Bright +</key>
+	<string>明るさ +</string>
+	<key>Bright -</key>
+	<string>明るさ -</string>
+	<key>Builtin Lua</key>
+	<string>内蔵 Lua</string>
+	<key>Bundle ID</key>
+	<string>Bundle識別子</string>
+	<key>Bundle Path</key>
+	<string>Bundleパス</string>
+	<key>Buy</key>
+	<string>購入</string>
+	<key>Calculating...
+</key>
+	<string>計算中...
+</string>
+	<key>Cancel</key>
+	<string>キャンセル</string>
+	<key>Cannot check update: %@</key>
+	<string>アップデートのチェックができません: %@</string>
+	<key>Cannot clean temporarily XPP Bundle: "%@", reason: %@.</key>
+	<string>一時的なXPPスクリプトパッケージ「%@」を削除できません。エラーの原因は%@です。</string>
+	<key>Cannot connect to video device.</key>
+	<string>ビデオデバイスに接続できません。</string>
+	<key>Cannot create archive file "%@".</key>
+	<string>アーカイブファイル "%@" を作成できません。</string>
+	<key>Cannot create destination directory "%@".</key>
+	<string>ターゲットディレクトリ "%@" を作成できません。</string>
+	<key>Cannot create file "%@".</key>
+	<string>ファイル "%@" を作成できません。</string>
+	<key>Cannot create file "%@": %@.</key>
+	<string>ファイル "%@"の作成に失敗しました：%@。</string>
+	<key>Cannot create temporarily directory "%@".</key>
+	<string>一時ディレクトリ "%@" を作成できません。</string>
+	<key>Cannot create temporarily file "%@".
+%@</key>
+	<string>一時ファイル「%@」を作成できません。
+%@</string>
+	<key>Cannot decompress data.</key>
+	<string>データの展開に失敗しました。</string>
+	<key>Cannot decompress raw data.</key>
+	<string>オリジナルデータの展開に失敗しました。</string>
+	<key>Cannot download from url "%@".
+%@</key>
+	<string>URL "%@" からダウンロードできません。
+%@</string>
+	<key>Cannot encrypt: %@</key>
+	<string>暗号化できません: %@</string>
+	<key>Cannot extract package, which may be a corrupted archive.</key>
+	<string>インストールパッケージの展開に失敗しました。破損している可能性があります。</string>
+	<key>Cannot find QR Code in the image.</key>
+	<string>画像内にQRコードが見つかりません。</string>
+	<key>Cannot find control file "%@".</key>
+	<string>control情報ファイル "%@" が見つかりません。</string>
+	<key>Cannot find log file "%@".</key>
+	<string>ログファイル "%@" が見つかりません。</string>
+	<key>Cannot find top-level XPP from "%@".</key>
+	<string>トップレベルのXPPプロジェクト「%@」を読み込むことができません。</string>
+	<key>Cannot generate code snippet because template table field "output" is undefined or empty.</key>
+	<string>テンプレートテーブルのフィールド「output」が定義されていないか空のため、コード断片を生成できません。</string>
+	<key>Cannot generate code snippet: unknown error.</key>
+	<string>コード断片を生成できません：未知のエラー。ファイルが有効なコード断片テンプレートではない可能性があります。</string>
+	<key>Cannot launch inspector process.</key>
+	<string>権限注入プロセスを起動できません。</string>
+	<key>Cannot launch installer process.</key>
+	<string>インストールプロセスを起動できません。</string>
+	<key>Cannot launch script: %@</key>
+	<string>スクリプトを起動できません: %@</string>
+	<key>Cannot load image from cache: %@</key>
+	<string>キャッシュから画像を読み込むことができません：%@</string>
+	<key>Cannot load movie "%@": %@</key>
+	<string>ビデオ "%@" を読み込むことができません：%@</string>
+	<key>Cannot move temporarily file "%@" to "%@".
+%@</key>
+	<string>一時ファイル "%@" を "%@" に移動できません。
+%@</string>
+	<key>Cannot open "%@".</key>
+	<string>"%@"を開くことができません。</string>
+	<key>Cannot open archive file "%@".</key>
+	<string>アーカイブファイル "%@" を開くことができません。</string>
+	<key>Cannot open control file "%@".</key>
+	<string>コントロール情報ファイル "%@" を開くことができません。</string>
+	<key>Cannot open file "%@" for writing.</key>
+	<string>"%@"を書き込み用に開くことができません。</string>
+	<key>Cannot open log file "%@".</key>
+	<string>ログファイル "%@" を開くことができません。</string>
+	<key>Cannot open url "%@".</key>
+	<string>URL "%@" を開くことができません。</string>
+	<key>Cannot open: "%@"</key>
+	<string>開くことができません: "%@"</string>
+	<key>Cannot overwrite file "%@".
+%@</key>
+	<string>ファイル "%@" を上書きできません。
+%@</string>
+	<key>Cannot parse and override specific script: "%@".</key>
+	<string>指定されたスクリプトファイルを解析して上書きすることができません：「%@」。</string>
+	<key>Cannot parse log with UTF-8 encoding: "%@".</key>
+	<string>ログ "%@" をUTF-8エンコードで解釈できません。</string>
+	<key>Cannot parse text with UTF-8 encoding: "%@".</key>
+	<string>テキスト "%@" をUTF-8エンコードで解釈できません。</string>
+	<key>Cannot perform operation "%@" on Pasteboard URL "%@".</key>
+	<string>操作 "%@" を実行できません：クリップボードリンク "%@"。</string>
+	<key>Cannot process archive file "%@" (0x%02x).</key>
+	<string>アーカイブファイル "%@" (0x%02x) を処理できません。</string>
+	<key>Cannot read "%@" (error: %@).</key>
+	<string>"%@"を読み取ることができません（エラー：%@）。</string>
+	<key>Cannot read "%@" from inspector process.</key>
+	<string>権限注入プロセスから "%@"を読み取ることができません。</string>
+	<key>Cannot read archive file "%@".</key>
+	<string>アーカイブファイル "%@" を読み取ることができません。</string>
+	<key>Cannot read archive file "%@": Password protected archive is not supported.</key>
+	<string>アーカイブファイル "%@" を読み取ることができません：パスワードで保護されたアーカイブはサポートされていません。</string>
+	<key>Cannot read image data, invalid image?</key>
+	<string>画像を読み込めません。画像が有効かどうかを確認してください。</string>
+	<key>Cannot read or parse specific script: "%@".</key>
+	<string>指定されたスクリプトファイルを読み込んだり解析したりすることができません：「%@」。</string>
+	<key>Cannot read template "%@".</key>
+	<string>テンプレート "%@" を読み取れません。</string>
+	<key>Cannot recognize the format of archive file "%@".</key>
+	<string>アーカイブファイル形式 "%@"を認識できません。</string>
+	<key>Cannot resolve selected group.</key>
+	<string>選択されたユーザーグループを解析できません。</string>
+	<key>Cannot resolve selected owner.</key>
+	<string>選択された所有者を解析できません。</string>
+	<key>Cannot restart daemon: %@</key>
+	<string>デーモンプロセスを再起動できません: %@</string>
+	<key>Cannot save changes: %@</key>
+	<string>変更を保存できません: %@</string>
+	<key>Cannot save the interface language.</key>
+	<string>インターフェース言語を保存できません。</string>
+	<key>Cannot select more points.</key>
+	<string>これ以上ポイントを選択できません。</string>
+	<key>Cannot select script: %@</key>
+	<string>スクリプトを選択できません: %@</string>
+	<key>Cannot stop script: %@</key>
+	<string>スクリプトを停止できません: %@</string>
+	<key>Cannot sync with daemon: %@</key>
+	<string>デーモンプロセスとの同期ができません：%@</string>
+	<key>Canvas locked, it cannot be moved or zoomed.</key>
+	<string>キャンバスがロックされており、移動や拡大縮小ができません。</string>
+	<key>Canvas reset.</key>
+	<string>キャンバスがリセットされました</string>
+	<key>Canvas unlocked.</key>
+	<string>キャンバスがロック解除されました</string>
+	<key>Case Sensitive</key>
+	<string>大文字小文字の区別</string>
+	<key>Centralized gestures and button management for iOS.</key>
+	<string>iOSのジェスチャーとボタン操作を一元管理するプラグインです。</string>
+	<key>Character Count</key>
+	<string>文字数</string>
+	<key>Check Update</key>
+	<string>アップデートチェック</string>
+	<key>Choose an package operation for "%@".</key>
+	<string>「%@」に対して、インストールパッケージの操作を選択してください。</string>
+	<key>Clean All</key>
+	<string>装置を完全にクリア</string>
+	<key>Clean Application Data</key>
+	<string>アプリケーションデータのクリア</string>
+	<key>Clean GPS Caches</key>
+	<string>GPSキャッシュのクリア</string>
+	<key>Clean Now</key>
+	<string>すぐにクリアする</string>
+	<key>Clean UI Caches</key>
+	<string>UIキャッシュのクリア</string>
+	<key>Clean all the data of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>アプリケーション「%@」のすべてのデータを消去しますか？
+この操作は取り消すことができません。</string>
+	<key>Clean failed: %@</key>
+	<string>クリアに失敗しました: %@</string>
+	<key>Clean succeed: %@</key>
+	<string>クリアに成功しました: %@</string>
+	<key>Clean the GPS caches of the application "%@"?
+This operation cannot be revoked.</key>
+	<string>アプリケーション "%@" のすべての地理的位置情報キャッシュを削除しますか？
+この操作は取り消すことができません。</string>
+	<key>Clear</key>
+	<string>空にする</string>
+	<key>Clear Confirm</key>
+	<string>確認を消去</string>
+	<key>Clear Now</key>
+	<string>すぐに削除</string>
+	<key>Clear Pasteboard</key>
+	<string>クリップボードを空にする</string>
+	<key>Clear all history?
+This operation cannot be revoked.</key>
+	<string>すべての履歴を削除しますか？
+この操作は取り消すことができません。</string>
+	<key>Close</key>
+	<string>閉じる</string>
+	<key>Close Remote Access</key>
+	<string>遠隔操作を閉じる</string>
+	<key>Close the app from the app switcher and open it again to continue.</key>
+	<string>アプリスイッチャーからこのアプリを終了し、もう一度開いてください。</string>
+	<key>Code Snippets</key>
+	<string>コード断片</string>
+	<key>Code Viewer</key>
+	<string>コードビューア</string>
+	<key>Color</key>
+	<string>色</string>
+	<key>Command exit with code: %@</key>
+	<string>コマンド実行終了: %@</string>
+	<key>Complie and encrypt "%@"?
+Encrypted script will be saved to current directory.</key>
+	<string>「%@」をコンパイルして暗号化する？
+暗号化スクリプトは現在のディレクトリに保存されます。</string>
+	<key>Configure</key>
+	<string>設定</string>
+	<key>Configure this XPP Bundle requires XXT version greater than or equal to %@, not %@.
+You can upgrade to the latest release in "More" &gt; "About" &gt; "Check Update".</key>
+	<string>このスクリプトパッケージを設定するには、XXTのバージョンが少なくとも%@でなければならず、現在の値%@はサポートされていません。
+「その他」&gt;「について」&gt;「アップデートの確認」から、最新のリリースバージョンにアップデートしてみることができます。</string>
+	<key>Configure this XPP Bundle requires iOS version between (%@, %@), not %@.
+You can find the required iOS version in extended item properties.</key>
+	<string>このスクリプトパッケージを設定するにはiOSバージョン(%@, %@)が必要で、現在の値%@はサポートされていません。
+プロジェクトの拡張プロパティで必要なiOSバージョンを確認できます。</string>
+	<key>Confirm</key>
+	<string>確認</string>
+	<key>Confirm Again</key>
+	<string>もう一度確認</string>
+	<key>Connect to Wi-fi network.</key>
+	<string>ワイヤレスLANに接続してください。</string>
+	<key>Connect to the update server...</key>
+	<string>アップデートサーバーに接続中...</string>
+	<key>Connecting...</key>
+	<string>接続中...</string>
+	<key>Console</key>
+	<string>テーラーメイド</string>
+	<key>Contact</key>
+	<string>連絡</string>
+	<key>Container Path</key>
+	<string>コンテナパス</string>
+	<key>Contents</key>
+	<string>コンテンツ</string>
+	<key>Continue</key>
+	<string>続ける</string>
+	<key>Continue Anyway</key>
+	<string>続行する</string>
+	<key>Continue as Archive</key>
+	<string>アーカイブとして続行</string>
+	<key>Continue in Safari</key>
+	<string>Safariで続行</string>
+	<key>Copied to the pasteboard.</key>
+	<string>クリップボードにコピーされました。</string>
+	<key>Copy</key>
+	<string>コピー</string>
+	<key>Copy %@</key>
+	<string>%@のコピー</string>
+	<key>Copy Path</key>
+	<string>パスをコピー</string>
+	<key>Copyright</key>
+	<string>著作権</string>
+	<key>Could not connect to the daemon.</key>
+	<string>デーモンプロセスに接続できません。</string>
+	<key>Could not connect to the daemon: %@</key>
+	<string>デーモンプロセスに接続できません：%@</string>
+	<key>Counting</key>
+	<string>カウント</string>
+	<key>Create Failed</key>
+	<string>作成に失敗</string>
+	<key>Create Item</key>
+	<string>プロジェクトを作成</string>
+	<key>Create Link at "%@"</key>
+	<string>"%@"へのリンクを作成</string>
+	<key>Create Package</key>
+	<string>インストールパッケージの作成</string>
+	<key>Create Snippet</key>
+	<string>コードフрагメントの作成</string>
+	<key>Created At</key>
+	<string>創設されたのは</string>
+	<key>Created at %@.</key>
+	<string>%@ で作成されました。</string>
+	<key>Creation Failed</key>
+	<string>作成に失敗</string>
+	<key>Current</key>
+	<string>現在</string>
+	<key>Current Configuration File</key>
+	<string>現在の設定ファイル</string>
+	<key>Current Document Directory</key>
+	<string>現在のドキュメントディレクトリ</string>
+	<key>Current Script</key>
+	<string>現在のスクリプト</string>
+	<key>Current path has been copied to the pasteboard.</key>
+	<string>現在のパスがクリップボードにコピーされました。</string>
+	<key>DIR</key>
+	<string>DIR</string>
+	<key>Daemon</key>
+	<string>daemon</string>
+	<key>Daemon Restarted</key>
+	<string>サーバープロセスが再起動されました</string>
+	<key>Daemon Running</key>
+	<string>daemon 実行中</string>
+	<key>Daemon Unreachable</key>
+	<string>daemon 未実行</string>
+	<key>Database Viewer</key>
+	<string>データベースビューア</string>
+	<key>Debugger</key>
+	<string>デバッガー</string>
+	<key>Decompressing terminated unexpectedly.</key>
+	<string>展開が異常に終了しました。</string>
+	<key>Delete</key>
+	<string>削除</string>
+	<key>Delete "%@"?
+This operation cannot be revoked.</key>
+	<string>"%@"を削除するか？
+この操作は取り消すことができません。</string>
+	<key>Delete %@?
+This operation cannot be revoked.</key>
+	<string>%@?を削除
+この操作は取り消すことができません。</string>
+	<key>Delete Confirm</key>
+	<string>削除の確認</string>
+	<key>Deleting "%@"</key>
+	<string>"%@" を削除</string>
+	<key>Deleting %@</key>
+	<string>%@の削除</string>
+	<key>Description</key>
+	<string>説明</string>
+	<key>Detail</key>
+	<string>詳細</string>
+	<key>Device</key>
+	<string>デバイス</string>
+	<key>Device Info</key>
+	<string>デバイス情報</string>
+	<key>Device Model</key>
+	<string>デバイス型号</string>
+	<key>Device Name</key>
+	<string>デバイス名</string>
+	<key>Device Type</key>
+	<string>デバイスの種類</string>
+	<key>Device-specific Directory</key>
+	<string>デバイス専用ディレクトリ</string>
+	<key>Directories and Ports</key>
+	<string>ディレクトリとポート</string>
+	<key>Directories are being migrated. Please wait.</key>
+	<string>ディレクトリを移行しています。お待ちください。</string>
+	<key>Directories are being migrated. Try again after migration finishes.</key>
+	<string>ディレクトリを移行しています。完了後に再試行してください。</string>
+	<key>Directory</key>
+	<string>ディレクトリ</string>
+	<key>Disable this feature to ignore all shortcut events that can launch or stop selected script.</key>
+	<string>上記の機能をオフにすると、すべての内蔵ショートカットキーおよびActivatorの起動/停止スクリプトイベントが無視されます。</string>
+	<key>Discard all changes and reset the canvas?</key>
+	<string>すべての変更を放棄してキャンバスをリセットしますか？</string>
+	<key>Discovery Port</key>
+	<string>検出ポート</string>
+	<key>Dismiss</key>
+	<string>無視する</string>
+	<key>Do you want to quit XXTouch? 
+If you do not agree to our "Terms Of Service", you cannot continue using our application.</key>
+	<string>XXTouchを終了しますか？確かですか？
+もし当社のサービス利用規約に同意しない場合、当社のアプリケーションの使用を続けることはできません。</string>
+	<key>Documents</key>
+	<string>ドキュメント</string>
+	<key>Done</key>
+	<string>完了</string>
+	<key>Download</key>
+	<string>ダウンロード</string>
+	<key>Download "%@" from "%@".</key>
+	<string>"%@"をダウンロード中、元は "%@"から。</string>
+	<key>Download Failed</key>
+	<string>ダウンロードに失敗</string>
+	<key>Download Finished</key>
+	<string>ダウンロード完了</string>
+	<key>Download Times</key>
+	<string>ダウンロード回数</string>
+	<key>Download Times: %lu</key>
+	<string>ダウンロード回数: %lu</string>
+	<key>Download cancelled: Certificate not trusted.</key>
+	<string>ダウンロードがキャンセルされました：証明書が信頼されていません。</string>
+	<key>Download terminated, unsupported server response: %@ (%ld).</key>
+	<string>ダウンロードが終了しました。サポートされていないサーバー応答: %@ (%ld).</string>
+	<key>Download terminated: User interrupt occurred.</key>
+	<string>ダウンロード終了：ユーザーによる操作終了</string>
+	<key>Drag &amp; Drop 📌</key>
+	<string>ドラッグによる位置指定📌</string>
+	<key>Drop to parent directory</key>
+	<string>上位ディレクトリに移動</string>
+	<key>Edit</key>
+	<string>編集</string>
+	<key>Edit Upon Creating</key>
+	<string>プロジェクト作成後の編集</string>
+	<key>Editing any properties in this section is not supported.</key>
+	<string>現在、この領域のいかなる属性も変更することはサポートされていません。</string>
+	<key>Empty response.</key>
+	<string>レスポンスデータがありません。</string>
+	<key>Empty server response (%@).</key>
+	<string>サーバー応答データが空です (%@)。</string>
+	<key>Enable "Soft Tabs" to insert spaces instead of a tab character when you press the Tab key.</key>
+	<string>「ソフトインデント」を有効にすると、Tabキーを押したときにインデント記号（\t）ではなく、指定された数のスペースが挿入されます。</string>
+	<key>Enable Boot Script</key>
+	<string>スタートアップ項目を有効に</string>
+	<key>Enable Shortcut</key>
+	<string>ショートカットキーの有効化</string>
+	<key>Encoding</key>
+	<string>エンコード</string>
+	<key>Encrypt</key>
+	<string>暗号化</string>
+	<key>Encrypt "%@" to "%@"</key>
+	<string>%@ を "%@" に暗号化</string>
+	<key>Encrypt Confirm</key>
+	<string>暗号化の確認</string>
+	<key>Enter a directory, and tap the "Select" button.</key>
+	<string>ディレクトリに入り、その後「選択」ボタンを軽くタップしてください。</string>
+	<key>Error</key>
+	<string>エラー</string>
+	<key>Error Log</key>
+	<string>エラーログ</string>
+	<key>Error code: %d</key>
+	<string>エラーコード: %d</string>
+	<key>Esc Key</key>
+	<string>Escキー</string>
+	<key>Everyone</key>
+	<string>誰でも</string>
+	<key>Execute</key>
+	<string>実行</string>
+	<key>Expired At</key>
+	<string>有効期限</string>
+	<key>Extended</key>
+	<string>拡張</string>
+	<key>External Installer</key>
+	<string>外部インストーラー</string>
+	<key>FIL</key>
+	<string>FIL</string>
+	<key>FLEX</key>
+	<string>FLEX</string>
+	<key>Failed to clean: %@</key>
+	<string>清除できません: %@</string>
+	<key>Feedback</key>
+	<string>フィードバック</string>
+	<key>File "%@" already exists.</key>
+	<string>ファイル "%@" は既に存在します。</string>
+	<key>File "%@" can't be configured because its configuration file can't be found or loaded.</key>
+	<string>ファイル「%@」の設定ファイルを見つけて読み込むことができないため、設定を行うことができません。</string>
+	<key>File "%@" can't be configured because its configurator can't be found.</key>
+	<string>ファイル "%@" は設定できません。設定ツールが見つかりません。</string>
+	<key>File "%@" can't be edited because its editor can't be found.</key>
+	<string>ファイル "%@" は編集できません。編集ツールが見つかりません。</string>
+	<key>File "%@" exists, overwrite or rename it?</key>
+	<string>ファイル「%@」が存在します。上書きまたは名前の変更をしますか？</string>
+	<key>File "%@" saved.</key>
+	<string>ファイル "%@" が保存されました。</string>
+	<key>File Explorer</key>
+	<string>ファイルブラウザ</string>
+	<key>File System</key>
+	<string>ファイルシステム</string>
+	<key>File Transfer Port</key>
+	<string>ファイル転送ポート</string>
+	<key>File transfers are still in progress. Try again shortly.</key>
+	<string>ファイル転送がまだ進行中です。しばらくしてから再試行してください。</string>
+	<key>Filename</key>
+	<string>ファイル名</string>
+	<key>Files</key>
+	<string>ファイル</string>
+	<key>Files left in the old directory will be merged into the current directory.</key>
+	<string>従来のディレクトリに残っているファイルを現在のディレクトリに統合します。</string>
+	<key>Find</key>
+	<string>検索</string>
+	<key>Font</key>
+	<string>フォント</string>
+	<key>Font Family</key>
+	<string>フォント</string>
+	<key>Font Size</key>
+	<string>フォントサイズ</string>
+	<key>Format</key>
+	<string>フォーマット</string>
+	<key>From "%@"</key>
+	<string>%@から</string>
+	<key>General</key>
+	<string>ユニバーサル</string>
+	<key>Generate Available Ports</key>
+	<string>利用可能なポートを生成</string>
+	<key>Generated code snippet has been saved to "%@".</key>
+	<string>生成されたコード断片は "%@"に保存されています。</string>
+	<key>Group</key>
+	<string>グループ</string>
+	<key>Hard Reboot</key>
+	<string>ハード再起動</string>
+	<key>Hardware Keys</key>
+	<string>ハードウェアキー</string>
+	<key>Help</key>
+	<string>ヘルプ</string>
+	<key>Here is our new script market.</key>
+	<string>新しいスクリプトショップへようこそ。</string>
+	<key>Hide</key>
+	<string>隠す</string>
+	<key>Hide Common Extensions</key>
+	<string>一般的な拡張子を隠す</string>
+	<key>Hide Dot Files</key>
+	<string>隠しファイルを隠す</string>
+	<key>Home</key>
+	<string>ホーム</string>
+	<key>Home Button</key>
+	<string>Homeキー</string>
+	<key>I Agree</key>
+	<string>同意します</string>
+	<key>I Agree To "Terms Of Service (XXTouch)".</key>
+	<string>私は「XXTouchサービス利用規約」に同意します。</string>
+	<key>If "Infinite Repeat" is enabled, "Repeat Times" will make no sense.</key>
+	<string>「無限ループ」が有効な状態の場合、「ループ回数」は機能しません。</string>
+	<key>Ignore this version</key>
+	<string>このバージョンを無視</string>
+	<key>Image Viewer</key>
+	<string>画像ビューアー</string>
+	<key>Image(s) imported, %lu succeed, %lu failed.</key>
+	<string>画像がインポートされました。%lu 枚が成功、%lu 枚が失敗しました。</string>
+	<key>Indent Wrapped Lines</key>
+	<string>行折りインデント</string>
+	<key>Infinite Repeat</key>
+	<string>無限ループ</string>
+	<key>Information</key>
+	<string>情報</string>
+	<key>Install</key>
+	<string>インストール</string>
+	<key>Install via %@</key>
+	<string>%@を通じてインストール</string>
+	<key>Installer</key>
+	<string>インストーラー</string>
+	<key>Installer process returned non-zero code (%d).</key>
+	<string>インストール処理でエラーコードが返されました (%d)。</string>
+	<key>Instant View / Run</key>
+	<string>すぐに確認する</string>
+	<key>Integer (1 ~ %ld)</key>
+	<string>整数 (1 ~ %ld)</string>
+	<key>Interface Viewer</key>
+	<string>インターフェースビューアー</string>
+	<key>Internal Shortcut</key>
+	<string>組み込みショートカットキー</string>
+	<key>Internal server error (%@).</key>
+	<string>内部サーバーエラー (%@)</string>
+	<key>Invalid RAW Data.</key>
+	<string>無効な元のデータです。</string>
+	<key>Invalid XPP Bundle: "%@".</key>
+	<string>無効なXPPスクリプトパッケージ：「%@」。</string>
+	<key>Invalid package data.</key>
+	<string>無効なリストデータです。</string>
+	<key>Invalid url parameters.</key>
+	<string>無効なURLパラメータです。</string>
+	<key>Issued to Devices</key>
+	<string>認可されたデバイス</string>
+	<key>Item %lu</key>
+	<string>プロジェクト %lu</string>
+	<key>Item Detail</key>
+	<string>プロジェクトの詳細</string>
+	<key>Key Event</key>
+	<string>キーイベント</string>
+	<key>Keyboard</key>
+	<string>キーボード</string>
+	<key>Keyboard Keys</key>
+	<string>キーボードキー</string>
+	<key>Kind</key>
+	<string>タイプ</string>
+	<key>LUA</key>
+	<string>LUA</string>
+	<key>Later</key>
+	<string>後で</string>
+	<key>Latest</key>
+	<string>最新情報</string>
+	<key>Latest Version</key>
+	<string>最新バージョン</string>
+	<key>Launch</key>
+	<string>起動</string>
+	<key>Launch / Stop Selected Script</key>
+	<string>選択されたスクリプトの起動／停止</string>
+	<key>Launch Application</key>
+	<string>アプリケーション起動</string>
+	<key>Launch Selected Script</key>
+	<string>選択中のスクリプトを起動</string>
+	<key>Launch or stop the selected script directly.</key>
+	<string>現在選択されているスクリプトを直接起動または停止します。</string>
+	<key>Launcher</key>
+	<string>スターター</string>
+	<key>Layout</key>
+	<string>レイアウト</string>
+	<key>License Unlocked</key>
+	<string>ロック解除済み（ライセンス制限なし）</string>
+	<key>Line Count</key>
+	<string>行数</string>
+	<key>Line Endings</key>
+	<string>改行符</string>
+	<key>Line Numbers</key>
+	<string>行番号</string>
+	<key>Link</key>
+	<string>リンク</string>
+	<key>Link %@ to "%@"</key>
+	<string>%@ を "%@" にリンク</string>
+	<key>Linking process terminated: User interrupt occurred.</key>
+	<string>リンク処理が終了しました：ユーザーによる操作終了。</string>
+	<key>Loading...</key>
+	<string>読み込み中…</string>
+	<key>Local Debugger</key>
+	<string>ローカルデバッガー</string>
+	<key>Local time is not accurate.</key>
+	<string>デバイスの時間が異常です。「設定 &gt; 一般 &gt; 日付と時間」に移動してデバイスの時間を調整してください。</string>
+	<key>Location</key>
+	<string>位置</string>
+	<key>Location Select</key>
+	<string>地理的位置の選択</string>
+	<key>Log</key>
+	<string>ログ</string>
+	<key>Log Port</key>
+	<string>ログポート</string>
+	<key>Log Viewer</key>
+	<string>ログビューアー</string>
+	<key>Lua (*.lua)</key>
+	<string>Lua (*.lua, *.xui)</string>
+	<key>MAC Address</key>
+	<string>MACアドレス</string>
+	<key>Mac (CR)</key>
+	<string>Mac (CR)</string>
+	<key>Mac Classic</key>
+	<string>Mac Classic</string>
+	<key>Media Forward 2 Key</key>
+	<string>マルチメディアの次の曲2</string>
+	<key>Media Forward Key</key>
+	<string>マルチメディアの次の曲</string>
+	<key>Media Keys</key>
+	<string>マルチメディアキー</string>
+	<key>Media Play/Pause Key</key>
+	<string>マルチメディアの一時停止</string>
+	<key>Media Rewind 2 Key</key>
+	<string>マルチメディアの前の曲2</string>
+	<key>Media Rewind Key</key>
+	<string>マルチメディアの前の曲</string>
+	<key>Merge Old Data</key>
+	<string>旧データを統合</string>
+	<key>Merging old data failed. Existing data has been restored.</key>
+	<string>旧データを統合できませんでした。既存のデータは復元されました。</string>
+	<key>Mobile Configurator</key>
+	<string>コンフィギュレーター</string>
+	<key>Modified At</key>
+	<string>修正日時</string>
+	<key>More</key>
+	<string>その他</string>
+	<key>More...</key>
+	<string>その他...</string>
+	<key>Move</key>
+	<string>移動</string>
+	<key>Move %@ to "%@"</key>
+	<string>%@ を "%@" に移動</string>
+	<key>Move Back to Legacy Directory</key>
+	<string>従来のディレクトリに戻す</string>
+	<key>Move Failed</key>
+	<string>移動に失敗しました</string>
+	<key>Move to "%@"</key>
+	<string>"%@"に移動</string>
+	<key>Movie Player</key>
+	<string>ビデオプレーヤー</string>
+	<key>Moving back failed. The device-specific directory has been restored.</key>
+	<string>従来のディレクトリに戻せませんでした。デバイス専用ディレクトリは復元されました。</string>
+	<key>Moving process terminated: User interrupt occurred.</key>
+	<string>プロセス移動終了：ユーザーによる操作終了。</string>
+	<key>Mute Button</key>
+	<string>サイレント</string>
+	<key>My Scripts</key>
+	<string>私のスクリプト</string>
+	<key>N/A</key>
+	<string>N/A</string>
+	<key>N/A
+(Not Available)</key>
+	<string>N/A
+(使用不可)</string>
+	<key>Name</key>
+	<string>名称</string>
+	<key>Native Open</key>
+	<string>ローカルで開く</string>
+	<key>Needs Respring</key>
+	<string>ログアウトが必要</string>
+	<key>New Item</key>
+	<string>新規プロジェクト</string>
+	<key>New Version: %@</key>
+	<string>新バージョン: %@</string>
+	<key>New version found: v%@
+Current version: v%@</key>
+	<string>新バージョンが見つかりました：v%@
+現在のバージョン: v%@</string>
+	<key>Next</key>
+	<string>次へ</string>
+	<key>No</key>
+	<string>いいえ</string>
+	<key>No Action</key>
+	<string>操作なし</string>
+	<key>No Result</key>
+	<string>結果なし</string>
+	<key>No Scripts</key>
+	<string>スクリプトなし</string>
+	<key>No action</key>
+	<string>操作なし</string>
+	<key>No description.</key>
+	<string>説明なし。</string>
+	<key>No file can be found.
+Import file via File Sharing or iTunes.</key>
+	<string>まだファイルは一つもありません。
+ファイル共有またはiTunesを使ってファイルをインポートしてください。</string>
+	<key>No image
+Tap here to add</key>
+	<string>画像なし
+ここを軽くタップして追加</string>
+	<key>No item</key>
+	<string>プロジェクトなし</string>
+	<key>No script can be found.</key>
+	<string>まだスクリプトはありません。</string>
+	<key>No symbol definition found for this language.</key>
+	<string>現在の言語のシンボル定義が見つかりません。</string>
+	<key>None</key>
+	<string>なし</string>
+	<key>Not After</key>
+	<string>有効期限</string>
+	<key>Not Before</key>
+	<string>発効日時</string>
+	<key>Nothing will be performed.</key>
+	<string>何も起こりません。</string>
+	<key>OK</key>
+	<string>はい</string>
+	<key>Object Viewer</key>
+	<string>オブジェクトビューアー</string>
+	<key>Off</key>
+	<string>閉じる</string>
+	<key>Old data has been merged.</key>
+	<string>旧データを統合しました。</string>
+	<key>On</key>
+	<string>起動</string>
+	<key>Online Documents</key>
+	<string>オンラインドキュメント</string>
+	<key>Only regular file, directory and symbolic link are supported.</key>
+	<string>通常のファイル、ディレクトリ、シンボリックリンクのみがサポートされています。</string>
+	<key>Open Remote Access</key>
+	<string>遠隔操作を開く</string>
+	<key>Open URL</key>
+	<string>URLを開く</string>
+	<key>Open With</key>
+	<string>開く方法</string>
+	<key>Open in Safari</key>
+	<string>Safariで開く</string>
+	<key>Open with...</key>
+	<string>開く方法...</string>
+	<key>Operation Failed</key>
+	<string>操作失敗</string>
+	<key>Operation aborted.</key>
+	<string>操作が終了しました。</string>
+	<key>Operation completed.</key>
+	<string>操作が完了しました。</string>
+	<key>Operation failed (%d).</key>
+	<string>操作に失敗しました (%d).</string>
+	<key>Operation succeed.</key>
+	<string>操作に成功しました。</string>
+	<key>Original</key>
+	<string>元のもの</string>
+	<key>Other</key>
+	<string>その他</string>
+	<key>Others</key>
+	<string>その他</string>
+	<key>Outdated</key>
+	<string>期限切れ</string>
+	<key>Output</key>
+	<string>出力</string>
+	<key>Overwrite</key>
+	<string>カバー</string>
+	<key>Overwrite Confirm</key>
+	<string>上書き確認</string>
+	<key>Overwrite Failed</key>
+	<string>上書き失敗</string>
+	<key>Owner</key>
+	<string>所有者</string>
+	<key>Package Operation</key>
+	<string>インストールパッケージの操作</string>
+	<key>Paste</key>
+	<string>貼り付け</string>
+	<key>Paste %@ to "%@"</key>
+	<string>%@ を "%@" に貼り付け</string>
+	<key>Paste to "%@"</key>
+	<string>"%@"に貼り付け</string>
+	<key>Pasteboard</key>
+	<string>クリップボード</string>
+	<key>Pasting process terminated: User interrupt occurred.</key>
+	<string>ペーストプロセス終了：ユーザーによる操作終了。</string>
+	<key>Path has been copied to the pasteboard.</key>
+	<string>パスがクリップボードにコピーされました。</string>
+	<key>Paths</key>
+	<string>パス</string>
+	<key>Permission</key>
+	<string>権限</string>
+	<key>Photos Library</key>
+	<string>写真ギャラリー</string>
+	<key>Plain Text (*.txt)</key>
+	<string>プレーンテキスト (*.txt)</string>
+	<key>Playback</key>
+	<string>再生</string>
+	<key>Please confirm these information.
+
+The data source is provided by third party author. If you encounter a problem, please contact its author by the contact details under the previous page. Tap "Save" if you can make sure that the source is trusted.</key>
+	<string>これらの情報をご確認ください。
+
+このデータソースは第三者の著者によって提供されています。何か問題が発生した場合は、前のページの下部にある連絡先を通じてその著者にご連絡の上、解決してください。このデータソースを信頼できる場合は、「保存」を軽くタップして続行してください。</string>
+	<key>Please download this image from iCloud.</key>
+	<string>その画像はiCloudからダウンロードしてください。</string>
+	<key>Please enter "CLEAR".</key>
+	<string>"CLEAR" を入力してください。</string>
+	<key>Please enter a valid configuration file path.</key>
+	<string>有効な設定ファイルのパスを入力してください。</string>
+	<key>Please enter a valid document directory.</key>
+	<string>有効なドキュメントディレクトリを入力してください。</string>
+	<key>Please enter a valid positive integer.</key>
+	<string>有効な正の整数を入力してください。</string>
+	<key>Please read our "Terms Of Service" for more than 5 seconds, %ld seconds left.</key>
+	<string>当社のサービス規約を十分にお読みください。5秒以上かかります。残り時間は%ld秒です。</string>
+	<key>Please select a directory.</key>
+	<string>ディレクトリを1つ選択してください。</string>
+	<key>Please setup "Mail" to send mail feedback directly.</key>
+	<string>フィードバック用にメールクライアントを設定して直接メールを送信してください。</string>
+	<key>Pop-up Menu</key>
+	<string>ポップアップメニュー</string>
+	<key>Popular</key>
+	<string>人気</string>
+	<key>Ports</key>
+	<string>ポート</string>
+	<key>Ports range from 10000 to 65535. Set discovery, file transfer or log ports to 0 to disable the service.</key>
+	<string>ポートは 10000～65535 の範囲で指定できます。検出、ファイル転送、ログの各ポートを 0 にすると、対応するサービスが無効になります。</string>
+	<key>Position</key>
+	<string>位置</string>
+	<key>Position &amp; Color</key>
+	<string>位置と色</string>
+	<key>Power Button</key>
+	<string>電源ボタン</string>
+	<key>Press "Home" button to quit.
+Tap to dismiss this notice.</key>
+	<string>メインスクリーンのボタンを押して終了します。
+このヒントを無視するには軽くタップしてください。</string>
+	<key>Press "Volume +"</key>
+	<string>「音量 +」を押してください</string>
+	<key>Press "Volume -"</key>
+	<string>「音量 -」を押してください</string>
+	<key>Press &amp; Hold "Volume +"</key>
+	<string>「音量 +」を押し続けてください</string>
+	<key>Press &amp; Hold "Volume -"</key>
+	<string>「音量 -」を押し続けてください</string>
+	<key>Preview</key>
+	<string>プレビュー</string>
+	<key>Property</key>
+	<string>プロパティ</string>
+	<key>Provider</key>
+	<string>提供者</string>
+	<key>QR Scan</key>
+	<string>二次元コードスキャン</string>
+	<key>QRCode</key>
+	<string>二次元コード</string>
+	<key>QRCode Scan</key>
+	<string>二次元コードスキャン</string>
+	<key>Quit</key>
+	<string>終了</string>
+	<key>Quit Confirm</key>
+	<string>終了確認</string>
+	<key>Quit Now</key>
+	<string>すぐに終了する</string>
+	<key>Ranking</key>
+	<string>評価</string>
+	<key>Read</key>
+	<string>読み取り</string>
+	<key>Read Only</key>
+	<string>読み取り専用モード</string>
+	<key>Reboot Device</key>
+	<string>デバイスの再起動</string>
+	<key>Reboot Now</key>
+	<string>すぐに再起動する</string>
+	<key>Reboot this device? The connection may be lost after restarting.</key>
+	<string>このデバイスを再起動しますか？再起動後に接続が失われる場合があります。</string>
+	<key>Recovery</key>
+	<string>復旧</string>
+	<key>Rectangle</key>
+	<string>長方形</string>
+	<key>Recursively</key>
+	<string>再帰的</string>
+	<key>Redirect Confirm</key>
+	<string>ジャンプ確認</string>
+	<key>Regular Expression</key>
+	<string>正規表現式</string>
+	<key>Regular File</key>
+	<string>通常ファイル</string>
+	<key>Regular Lua File</key>
+	<string>通常のLuaファイル</string>
+	<key>Regular Text File</key>
+	<string>通常のテキストファイル</string>
+	<key>Remind me later</key>
+	<string>後で通知して</string>
+	<key>Remind me tomorrow</key>
+	<string>明日私に通知して</string>
+	<key>Remote</key>
+	<string>リモート</string>
+	<key>Remote Access</key>
+	<string>遠隔操作</string>
+	<key>Remote address has been copied to the pasteboard.</key>
+	<string>リモートアドレスがクリップボードにコピーされました。</string>
+	<key>Remove after installation</key>
+	<string>安装が成功したらインストールパッケージを削除</string>
+	<key>Remove all logs in "%@"?</key>
+	<string>"%@" 内のすべてのログを削除しますか？</string>
+	<key>Remove all text in "%@"?</key>
+	<string>"%@" 内のすべてのテキストを削除しますか？</string>
+	<key>Removing process terminated: User interrupt occurred.</key>
+	<string>プロセス終了の削除：ユーザーによる操作終了。</string>
+	<key>Rename</key>
+	<string>名前の変更</string>
+	<key>Repeat</key>
+	<string>ループ</string>
+	<key>Repeat Times</key>
+	<string>繰り返し回数</string>
+	<key>Replace</key>
+	<string>置き換え</string>
+	<key>Replace All</key>
+	<string>全て置き換える</string>
+	<key>Replace Now</key>
+	<string>すぐに置き換える</string>
+	<key>Replace...</key>
+	<string>置き換え...</string>
+	<key>Reset</key>
+	<string>リセット</string>
+	<key>Reset Defaults</key>
+	<string>初期設定に復元</string>
+	<key>Respring</key>
+	<string>ログアウト</string>
+	<key>Respring Device</key>
+	<string>デバイスをログアウト</string>
+	<key>Respring Now</key>
+	<string>すぐにログアウト</string>
+	<key>Restart Daemon</key>
+	<string>デーモンを再起動</string>
+	<key>Restart Device</key>
+	<string>デバイスの再起動</string>
+	<key>Restart Now</key>
+	<string>すぐに再起動する</string>
+	<key>Restart Required</key>
+	<string>再起動が必要です</string>
+	<key>Restart XXTouch to apply the new interface language.</key>
+	<string>新しいインターフェース言語を適用するためにXXTouchを再起動します。</string>
+	<key>Restart daemon, please wait...</key>
+	<string>デーモンプロセスを再起動中です、少々お待ちください...</string>
+	<key>Restarting...</key>
+	<string>再起動中です...</string>
+	<key>Restore Default Ports</key>
+	<string>既定のポートに戻す</string>
+	<key>Restore to default.</key>
+	<string>デフォルト値に復元</string>
+	<key>Retry</key>
+	<string>再試行</string>
+	<key>Retry Recovery</key>
+	<string>復旧を再試行</string>
+	<key>Retrying the previous change.</key>
+	<string>前回の変更を再試行しています。</string>
+	<key>Return Key</key>
+	<string>エンターキー</string>
+	<key>Root</key>
+	<string>ルート</string>
+	<key>Root Directory</key>
+	<string>ルートディレクトリ</string>
+	<key>RuanMao Cloud</key>
+	<string>スクリプトを探す</string>
+	<key>Run</key>
+	<string>実行</string>
+	<key>Runtime data needs to be recovered before settings can be changed.</key>
+	<string>設定を変更する前に、ランタイムデータを復旧する必要があります。</string>
+	<key>Save</key>
+	<string>保存</string>
+	<key>Save to Camera Roll</key>
+	<string>カメラフィルムに保存</string>
+	<key>Scan</key>
+	<string>スキャン</string>
+	<key>Scan Error</key>
+	<string>スキャンエラー</string>
+	<key>Scan result has been saved.</key>
+	<string>スキャン結果が保存されました。</string>
+	<key>Script Log</key>
+	<string>スクリプトログ</string>
+	<key>Script Running</key>
+	<string>スクリプト実行中</string>
+	<key>Script Signature</key>
+	<string>スクリプト署名</string>
+	<key>Scripts</key>
+	<string>スクリプト</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Before installing an older version that does not support device-specific directories, turn this switch off and finish moving the data back.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>移行後は、固定のディレクトリパスを使うスクリプトやツールからファイルにアクセスできなくなる場合があります。必要に応じてパスを変更してください。
+
+デバイス専用ディレクトリに対応していない旧バージョンをインストールする前に、このスイッチをオフにして、データを戻す処理が完了するまで待ってください。
+
+移行前に実行中のスクリプトを停止してください。移行開始時にアプリが終了し、その時点で前面に表示されていた場合は、完了後に自動で開き直します。</string>
+	<key>Scripts or tools that use fixed directory paths may no longer be able to access files after migration. Update those paths as needed.
+
+Wait until the data has been moved back before installing an older version.
+
+Stop running scripts before migration. The app will close when migration starts and reopen after it finishes if it was in the foreground.</key>
+	<string>移行後は、固定のディレクトリパスを使うスクリプトやツールからファイルにアクセスできなくなる場合があります。必要に応じてパスを変更してください。
+
+データを戻す処理が完了してから、旧バージョンをインストールしてください。
+
+移行前に実行中のスクリプトを停止してください。移行開始時にアプリが終了し、その時点で前面に表示されていた場合は、完了後に自動で開き直します。</string>
+	<key>Search</key>
+	<string>検索</string>
+	<key>Search "%@"</key>
+	<string>"%@" を検索</string>
+	<key>Search Application</key>
+	<string>アプリケーションを検索</string>
+	<key>Search Files</key>
+	<string>ファイルを検索</string>
+	<key>Search Log</key>
+	<string>検索ログ</string>
+	<key>Search Results (%ld)</key>
+	<string>検索結果 (%ld)</string>
+	<key>Search RuanMao Cloud</key>
+	<string>検索RuanMao Cloud</string>
+	<key>Search Symbol</key>
+	<string>検索シンボル</string>
+	<key>Search User Defaults</key>
+	<string>ユーザーの設定検索</string>
+	<key>Search...</key>
+	<string>検索...</string>
+	<key>Select</key>
+	<string>選択</string>
+	<key>Select Boot Script</key>
+	<string>起動時に実行する項目を選択</string>
+	<key>Select Photos</key>
+	<string>写真を選択</string>
+	<key>Select a color by tapping on image.</key>
+	<string>タップして、画像内の任意の位置の色を選択してください。</string>
+	<key>Select a key event</key>
+	<string>キーイベントを1つ選択してください</string>
+	<key>Select a location by dragging 📌</key>
+	<string>地理的位置を選択するにはドラッグしてください 📌</string>
+	<key>Select a position by tapping on image.</key>
+	<string>軽くタップして画像内の任意の位置を選択</string>
+	<key>Select a rectangle area by dragging its corners.</key>
+	<string>矩形の頂点をドラッグして領域を選択</string>
+	<key>Select an application.</key>
+	<string>アプリケーションを1つ選択してください.</string>
+	<key>Select an image from album.</key>
+	<string>アルバムから画像を1枚選択</string>
+	<key>Select item from the left panel</key>
+	<string>左側のパネルからアイテムを選択してください</string>
+	<key>Select several positions by tapping on image.</key>
+	<string>軽くタップして画像内の複数の位置を選択</string>
+	<key>Select some applications.</key>
+	<string>複数のアプリケーションを選択してください.</string>
+	<key>Selected</key>
+	<string>選択済み</string>
+	<key>Selected Applications (%lu)</key>
+	<string>選択されたアプリケーション (%lu)</string>
+	<key>Serial Number</key>
+	<string>シリアル番号</string>
+	<key>Server message: %@.</key>
+	<string>サーバーメッセージ: %@.</string>
+	<key>Service Port</key>
+	<string>サービスポート</string>
+	<key>Set GID</key>
+	<string>GIDの設定</string>
+	<key>Set Permission</key>
+	<string>権限の設定</string>
+	<key>Set UID</key>
+	<string>UIDの設定</string>
+	<key>Settings</key>
+	<string>設定</string>
+	<key>Settings Saved</key>
+	<string>設定を保存しました</string>
+	<key>Shift Left</key>
+	<string>インデントを減らす</string>
+	<key>Shift Right</key>
+	<string>インデント増加</string>
+	<key>Shortcut Config</key>
+	<string>ショートカットキーの設定</string>
+	<key>Show Invisible Characters</key>
+	<string>コントロール文字を表示</string>
+	<key>Show/Hide Keyboard</key>
+	<string>キーボードの表示/非表示</string>
+	<key>Size</key>
+	<string>サイズ</string>
+	<key>Snippet Error</key>
+	<string>コードフрагメントのエラー</string>
+	<key>Snippet Viewer</key>
+	<string>コードスニペットビューア</string>
+	<key>Soft Tabs</key>
+	<string>ソフトインデント</string>
+	<key>Sort</key>
+	<string>並べ替え</string>
+	<key>Sort Field</key>
+	<string>並べ替え項目</string>
+	<key>Sort Order</key>
+	<string>並べ替え順</string>
+	<key>Sort by Modification Date Descend</key>
+	<string>更新日順に降順に並べる</string>
+	<key>Sort by Name Ascend</key>
+	<string>名前の昇順で並べる</string>
+	<key>Source URL</key>
+	<string>ソースURL</string>
+	<key>Source URL has been copied to the pasteboard.</key>
+	<string>ソースURLがクリップボードにコピーされました。</string>
+	<key>Space Key</key>
+	<string>スペースキー</string>
+	<key>Special</key>
+	<string>特別</string>
+	<key>Speed</key>
+	<string>速度</string>
+	<key>Speed and Repeat Settings</key>
+	<string>速度とループの設定</string>
+	<key>Spell Checking</key>
+	<string>スペルチェック</string>
+	<key>Spotlight Key</key>
+	<string>Spotlightキー</string>
+	<key>Start Migration</key>
+	<string>移行を開始</string>
+	<key>Statistics</key>
+	<string>統計</string>
+	<key>Status</key>
+	<string>ステータス</string>
+	<key>Sticky</key>
+	<string>粘性</string>
+	<key>Stop</key>
+	<string>停止</string>
+	<key>Stop Current Script</key>
+	<string>現在のスクリプトを停止</string>
+	<key>Stop the running script before migrating directories.</key>
+	<string>ディレクトリを移行する前に、実行中のスクリプトを停止してください。</string>
+	<key>Style</key>
+	<string>スタイル</string>
+	<key>Successfully saved to "%@".</key>
+	<string>"%@" に正常に保存されました。</string>
+	<key>Suggested</key>
+	<string>アドバイス</string>
+	<key>Switching directories failed. The previous directory has been restored.</key>
+	<string>ディレクトリを切り替えられませんでした。以前のディレクトリは復元されました。</string>
+	<key>Symbolic Link</key>
+	<string>シンボルリンク</string>
+	<key>Symbols</key>
+	<string>記号表</string>
+	<key>Sync Failed</key>
+	<string>同期に失敗しました</string>
+	<key>Syntax Definition</key>
+	<string>文法定義</string>
+	<key>Syntax Highlight</key>
+	<string>構文ハイライト</string>
+	<key>Syntax highlighting is disabled for files larger than %luMB.</key>
+	<string>%luMBを超えるファイルでは構文ハイライトが無効になります。</string>
+	<key>System</key>
+	<string>システム</string>
+	<key>System Applications</key>
+	<string>システムアプリケーション</string>
+	<key>TCP ports cannot be duplicated.</key>
+	<string>TCP ポートは重複して指定できません。</string>
+	<key>TXT</key>
+	<string>TXT</string>
+	<key>Tab Key</key>
+	<string>Tabキー</string>
+	<key>Tabs</key>
+	<string>インデントキー</string>
+	<key>Tap "Install" to continue...</key>
+	<string>続行するには「インストール」を軽くタップしてください...</string>
+	<key>Tap "Respring" to continue...</key>
+	<string>続行するには「ログアウト」を軽くタップしてください...</string>
+	<key>Tap here to add a directory.</key>
+	<string>ディレクトリを追加するには軽くタップ</string>
+	<key>Tap here to add a file.</key>
+	<string>軽く押してファイルを追加</string>
+	<key>Tap here to setup configuration file in Safari.</key>
+	<string>Safariで説明ファイルをインストールするには、ここを軽くタップしてください。</string>
+	<key>Tap to load more...</key>
+	<string>もっと表示するには軽くタップしてください...</string>
+	<key>Target Path</key>
+	<string>目標パス</string>
+	<key>Target Path has been copied to the pasteboard.</key>
+	<string>目標パスがクリップボードにコピーされました。</string>
+	<key>Temporarily XPP Bundle cleaned: "%@".</key>
+	<string>一時的なXPPスクリプトパッケージ「%@」が削除されました。</string>
+	<key>Temporarily directory "%@" already exists.</key>
+	<string>一時ディレクトリ "%@" は既に存在しています。</string>
+	<key>Temporarily file "%@" already exists.</key>
+	<string>一時ファイル "%@" が既に存在します。</string>
+	<key>Terms Of Service (XXTouch)</key>
+	<string>XXTouchサービス契約</string>
+	<key>Test</key>
+	<string>テスト</string>
+	<key>Text</key>
+	<string>テキスト</string>
+	<key>Text Content</key>
+	<string>テキスト内容</string>
+	<key>Text Editor</key>
+	<string>テキストエディター</string>
+	<key>Text Viewer</key>
+	<string>テキストビューアー</string>
+	<key>The alias "%@" can't be opened because the original item can't be found.</key>
+	<string>代替物 "%@" は、元のファイルが見つからないため開くことができません。</string>
+	<key>The content of log file "%@" is empty.</key>
+	<string>ログファイル "%@"の内容は空です。</string>
+	<key>The content of text file "%@" is empty.</key>
+	<string>テキストファイル "%@"の内容は空です。</string>
+	<key>The current file could not be saved. Migration was not started.</key>
+	<string>現在のファイルを保存できませんでした。移行は開始されていません。</string>
+	<key>The daemon has been restarted.</key>
+	<string>デーモンプロセスの再起動が完了しました。</string>
+	<key>The directory change failed.</key>
+	<string>ディレクトリを変更できませんでした。</string>
+	<key>The directory operation has finished. Close and reopen the app to continue.</key>
+	<string>ディレクトリの操作が完了しました。アプリを閉じて開き直してください。</string>
+	<key>The information below is provided by the third party script author.</key>
+	<string>以下の情報はサードパーティのスクリプト作成者から提供されています。</string>
+	<key>The information on this page is provided by RuanMao Cloud.</key>
+	<string>このページの情報はRuanMao Cloudが提供しています。</string>
+	<key>The language preference was saved. Close XXTouch and open it again to apply the change.</key>
+	<string>言語設定が保存されました。変更を適用するには、XXTouchを閉じて再び開いてください。</string>
+	<key>The member type of "%@" should be "%@".</key>
+	<string>「%@」のメンバータイプは「%@」である必要があります。</string>
+	<key>The new ports are active.</key>
+	<string>新しいポートが有効になりました。</string>
+	<key>The previous change needs recovery before the runtime service can start.</key>
+	<string>ランタイムサービスを開始する前に、前回の変更を復旧する必要があります。</string>
+	<key>The previous directory change must be recovered before settings can be changed.</key>
+	<string>設定を変更する前に、前回のディレクトリ変更を復旧する必要があります。</string>
+	<key>The runtime service did not respond in time.</key>
+	<string>ランタイムサービスの応答がタイムアウトしました。しばらくしてから再試行してください。</string>
+	<key>The runtime service does not support this operation yet.</key>
+	<string>ランタイムサービスは、この操作にまだ対応していません。</string>
+	<key>The server "%@" is using a self-signed or untrusted certificate.
+
+This connection may not be secure. Are you sure you want to continue?</key>
+	<string>サーバー "%@" は自己署名または信頼できない証明書を使用しています。
+
+この接続は安全でない可能性があります。続行しますか？</string>
+	<key>The service port must be between 10000 and 65535. Discovery, file transfer and log ports also accept 0 to disable the service.</key>
+	<string>サービスポートは 10000～65535 の範囲で指定してください。検出、ファイル転送、ログの各ポートは 0 を指定して無効にすることもできます。</string>
+	<key>The size of "%@" and "%@" does not match.</key>
+	<string>「%@」と「%@」のサイズが一致しません。</string>
+	<key>Theme</key>
+	<string>テーマ</string>
+	<key>This XPP Bundle does not support the resolution of this device.
+You can find the supported resolutions in extended item properties.</key>
+	<string>このスクリプトパッケージは、現在のデバイスの解像度をサポートしていません。
+プロジェクトの拡張プロパティでサポートされている解像度を確認できます。</string>
+	<key>This feature is not supported.</key>
+	<string>この機能は現在のシステムではサポートされていません。</string>
+	<key>This feature requires iOS 8.0 or later.</key>
+	<string>この機能にはiOS 8.0以上が必要です。</string>
+	<key>This feature requires iOS 9.0 or later.</key>
+	<string>この機能にはiOS 9.0以上が必要です。</string>
+	<key>This operation will kill SpringBoard and all user applications.</key>
+	<string>この操作によりデバイスはログアウトされ、すべてのアプリケーションが強制的に終了します。</string>
+	<key>This operation will kill all applications and reset icon caches, which may cause icons to disappear.</key>
+	<string>この操作により、すべてのアプリケーションが強制的に閉じられ、アイコンキャッシュがリセットされます。その結果、アイコンが失われる可能性があります。</string>
+	<key>This operation will kill all user applications, and remove all the documents and caches of them.
+Please enter "CLEAR" to continue.</key>
+	<string>この操作により、すべてのアプリケーションが強制的に閉じられ、これらのアプリケーションにあるすべての文書やデータが削除されます。
+クリアを続行するには「CLEAR」と入力してください。</string>
+	<key>This operation will reset system location caches.</key>
+	<string>この操作により、システムの地理的位置キャッシュがリセットされます。</string>
+	<key>This operation will restart daemon, and wait until it launched.</key>
+	<string>この操作によりデーモンプロセスが再起動され、操作が完了するまで待機します。</string>
+	<key>This operation will shut down the device and launch it again.</key>
+	<string>この操作によりデバイスはシャットダウンされ、再起動されます。</string>
+	<key>This page is provided by the script producer.</key>
+	<string>このページに表示されている内容は、スクリプト開発者によって提供されています。</string>
+	<key>Thread terminated.</key>
+	<string>スレッド終了</string>
+	<key>Title</key>
+	<string>タイトル</string>
+	<key>Torch is not available.</key>
+	<string>フラッシュライトは利用できません。</string>
+	<key>Trash</key>
+	<string>削除</string>
+	<key>Troubleshooting</key>
+	<string>よくある質問</string>
+	<key>Try Again</key>
+	<string>再試行</string>
+	<key>Try it!</key>
+	<string>試してみる</string>
+	<key>Turn on the switch: 
+- Access the Web/WebDAV Server. 
+- Upload file(s) to device via Wi-Fi.</key>
+	<string>リモートアクセスを有効にするには：
+- Web/WebDAVサービスにアクセスします。
+- ワイヤレスLANを介してデバイスにファイルをアップロードする。</string>
+	<key>Turn to "Settings &gt; Privacy &gt; Camera" and enable %@ to use your camera.</key>
+	<string>「設定 &gt; プライバシー &gt; カメラ」に移動し、%@にカメラの使用を許可してください。</string>
+	<key>Type</key>
+	<string>タイプ</string>
+	<key>Unable to Close</key>
+	<string>終了できません</string>
+	<key>Unable to Restart</key>
+	<string>再起動できません</string>
+	<key>Unable to connect to the runtime service.</key>
+	<string>ランタイムサービスに接続できません。</string>
+	<key>Unable to find available ports.</key>
+	<string>利用可能なポートが見つかりません。</string>
+	<key>Unable to save settings.</key>
+	<string>設定を保存できません。</string>
+	<key>Unarchive</key>
+	<string>アーカイブ解凍</string>
+	<key>Unarchive "%@" to current directory?</key>
+	<string>"%@" を現在のディレクトリに解凍しますか？</string>
+	<key>Unarchive Confirm</key>
+	<string>アーカイブ解除の確認</string>
+	<key>Unarchiver</key>
+	<string>解凍ソフト</string>
+	<key>Unarchiving "%@" to "%@"</key>
+	<string>"%@" を "%@" に解凍</string>
+	<key>Unarchiving process terminated: User interrupt occurred.</key>
+	<string>アーカイブ解除処理が終了しました：ユーザーによる操作終了。</string>
+	<key>Undefined</key>
+	<string>定義されていない</string>
+	<key>Unicode (UTF-8)</key>
+	<string>Unicode (UTF-8)</string>
+	<key>Unique ID</key>
+	<string>ユニーク識別子 (UDID)</string>
+	<key>Unix (LF)</key>
+	<string>Unix (LF)</string>
+	<key>Unknown</key>
+	<string>不明</string>
+	<key>Unknown server response (%@).</key>
+	<string>未知のサーバー応答 (%@)。</string>
+	<key>Unknown server response type (%@).</key>
+	<string>未知のサーバー応答タイプ (%@)。</string>
+	<key>Unlimited</key>
+	<string>制限なし</string>
+	<key>Unselected Applications (%lu)</key>
+	<string>選択されていないアプリケーション (%lu)</string>
+	<key>Unsupported Pasteboard URL: "%@".</key>
+	<string>サポートされていないクリップボードリンク： "%@"。</string>
+	<key>Unsupported package format.
+Supported formats are: deb, ipa.</key>
+	<string>サポートされていないインストールパッケージ形式。
+サポートされている形式は: deb, ipa.</string>
+	<key>Untitled</key>
+	<string>名前なし</string>
+	<key>Untrusted Certificate</key>
+	<string>信頼できない証明書</string>
+	<key>Use Device-specific Directory</key>
+	<string>デバイス専用ディレクトリを使用</string>
+	<key>Use this viewer to open all documents like this one.</key>
+	<string>この種類のすべての文書を表示するには、このビューアを使用してください。</string>
+	<key>User Applications</key>
+	<string>ユーザーアプリケーション</string>
+	<key>User Defaults</key>
+	<string>ユーザーの設定 preference</string>
+	<key>Value</key>
+	<string>値</string>
+	<key>Version</key>
+	<string>バージョン</string>
+	<key>View History</key>
+	<string>履歴記録</string>
+	<key>Volume +</key>
+	<string>音量 +</string>
+	<key>Volume -</key>
+	<string>音量 -</string>
+	<key>Warning</key>
+	<string>警告</string>
+	<key>Warning: Bootscript could leave system at a unpredictable state. You can hold "Volume +" before booting to stop vulnerable script from being launched.</key>
+	<string>警告: 起動時のスタートアップアイテムによりシステムが予測不能な状態になる可能性があります。有害なスクリプトの読み込みを防ぐために、起動前に「音量 +」キーを押し続けてください。</string>
+	<key>Web Browser</key>
+	<string>ワェブブラウザ</string>
+	<key>Where</key>
+	<string>位置</string>
+	<key>Width</key>
+	<string>幅</string>
+	<key>Will open url: 
+"%@", continue?</key>
+	<string>URLを開きます：
+"%@", 続けますか？</string>
+	<key>Windows (CRLF)</key>
+	<string>Windows (CRLF)</string>
+	<key>Word Column</key>
+	<string>行幅</string>
+	<key>Word Count</key>
+	<string>単語数</string>
+	<key>Word Wrap</key>
+	<string>行折り返し</string>
+	<key>Workspace</key>
+	<string>ワークスペース</string>
+	<key>Write</key>
+	<string>書き込み</string>
+	<key>XUI Error</key>
+	<string>XUIエラー</string>
+	<key>XXTouch could not restart automatically. Please open it manually.</key>
+	<string>XXTouchは自動的に再起動できないため、手動で起動してください。</string>
+	<key>Yes</key>
+	<string>はい</string>
+	<key>You cannot share directory.</key>
+	<string>ディレクトリの共有は許可されていません。</string>
+	<key>You have unsaved changes.</key>
+	<string>保存されていない変更があります。</string>
+	<key>You should respring your device to continue using this application.</key>
+	<string>このアプリケーションを引き続き使用するには、このデバイスをログアウトしてください。</string>
+	<key>You will be redirected to "Safari" and "Preferences".
+Follow the instruction to finish configuration.</key>
+	<string>「Safari」と「設定」アプリに移動します。
+これらが設定を完了させるための手引きとなります。</string>
+	<key>You will be redirected to the ordering page.
+Follow that page to finish your order.</key>
+	<string>外部決済ページに移動します。
+このページでは、購入手順を案内します。</string>
+	<key>You will be redirected to the page hosted by RuanMao Cloud.
+Follow that page to finish your order.</key>
+	<string>RuanMao Cloudが提供するページに移動します。
+このページでは、購入の手順を案内します。</string>
+	<key>Your version v%@ is up-to-date with remote.</key>
+	<string>このアプリケーションのバージョン v%@が最新です。</string>
+	<key>[%@]
+Path "%@" (treated as "NSArray") is empty.</key>
+	<string>[%@]
+パス "%@" (「NSArray」として) は空です。</string>
+	<key>[%@]
+Path "%@" is missing.</key>
+	<string>[%@]
+パス「%@」がありません。</string>
+	<key>[%@]
+Path "%@" should be "%@".</key>
+	<string>[%@]
+パス "%@" は "%@" でなければなりません。</string>
+	<key>[%@]
+Path "items[%lu]", %@</key>
+	<string>[%@]
+パス "items[%lu]", %@</string>
+	<key>[%@]
+The key of path "%@" is undefined.</key>
+	<string>[%@]
+パスのキー "%@" は定義されていません。</string>
+	<key>[%@]
+The selector "%@" is unknown.</key>
+	<string>[%@]
+セレクタ "%@" は無効です。</string>
+	<key>[%@]
+The value of path "%@" ("%@") is invalid.</key>
+	<string>[%@]
+パスの値 "%@" ("%@") は無効です。</string>
+	<key>[ERROR] %@</key>
+	<string>[エラー] %@</string>
+	<key>[FAILED] %@</key>
+	<string>[失敗] %@</string>
+	<key>iOS Version</key>
+	<string>iOSバージョン</string>
+	<key>key "%@" ("%@") is invalid.</key>
+	<string>キー "%@" の値 ("%@") は無効です。</string>
+	<key>key "%@", should be "%@".</key>
+	<string>キー "%@"は "%@"であるべきです。</string>
+	<key>local play_speed = %@  -- Speed</key>
+	<string>local play_speed = %@  -- 速度 (Speed)</string>
+	<key>local play_times = %@  -- Repeat Times</key>
+	<string>local play_times = %@  -- ループ回数 (Repeat Times)</string>
+	<key>of</key>
+	<string>/</string>
+	<key>photo</key>
+	<string>枚</string>
+	<key>photos</key>
+	<string>枚</string>
+	<key>pt</key>
+	<string>pt</string>
+	<key>the value "%@" of key "%@" is invalid.</key>
+	<string>値「%@」とキー「%@」は無効です。</string>
+	<key>v1.0</key>
+	<string>v1.0</string>
+</dict>
+</plist>

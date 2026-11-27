@@ -1,21 +1,20 @@
 import SwiftUI
+import UIKit
 
 /// 脚本列表。
 ///
 /// 原版把 Lua 脚本放在 `/var/mobile/Media/1ferver/`（`XXTEAppDefines.plist`
-/// 的 MAIN_PATH，运行时由 `XXTEnv.lua` 计算）。这里从同一批目录里找 .lua。
+/// 的 MAIN_PATH，运行时由 `XXTEnv.lua` 计算）。
 ///
-/// iOS 15：用 `NavigationView`；空状态自己画，不用 iOS 17 的 `ContentUnavailableView`。
+/// 执行走 `ScriptRunner`：优先发给本地 daemon（`launch_script_file`），
+/// daemon 跑不了才退回内置 Lua 5.3 运行时。
 struct ScriptsView: View {
+    @StateObject private var runner = ScriptRunner()
     @State private var scripts: [URL] = []
     @State private var running: URL?
-
-    /// 原版的脚本目录（观察到的 1ferver 布局）。
-    static let searchRoots = [
-        "/var/mobile/Media/1ferver",
-        "/var/mobile/Media/1ferver/scripts",
-        NSHomeDirectory() + "/Documents",
-    ]
+    @State private var output: [String] = []
+    @State private var errorMessage: String?
+    @State private var showOutput = false
 
     var body: some View {
         NavigationView {
@@ -23,26 +22,65 @@ struct ScriptsView: View {
                 if scripts.isEmpty {
                     emptyState
                 } else {
-                    ForEach(scripts, id: \.self) { url in
-                        HStack {
-                            Image(systemName: "curlybraces")
-                            Text(url.lastPathComponent)
-                            Spacer()
-                            if running == url {
-                                ProgressView()
+                    Section {
+                        ForEach(scripts, id: \.self) { url in
+                            HStack {
+                                Image(systemName: "curlybraces")
+                                Text(url.lastPathComponent)
+                                Spacer()
+                                if running == url {
+                                    ProgressView()
+                                }
+                            }
+                            .contentShape(Rectangle())
+                            .onTapGesture { run(url) }
+                            .swipeActions(edge: .trailing) {
+                                Button {
+                                    run(url)
+                                } label: { Label(L("Run"), systemImage: "play.fill") }
+                                .tint(.green)
+                                Button {
+                                    UIPasteboard.general.url = url
+                                } label: { Label(L("Copy Path"), systemImage: "doc.on.doc") }
+                                .tint(.gray)
                             }
                         }
-                        .swipeActions(edge: .trailing) {
-                            Button {
-                                run(url)
-                            } label: { Label("Run", systemImage: "play.fill") }
-                            .tint(.green)
+                    }
+                }
+
+                if !output.isEmpty || errorMessage != nil {
+                    Section(header: Text(L("Output"))) {
+                        if let err = errorMessage {
+                            Text(err)
+                                .font(.caption)
+                                .foregroundColor(.red)
+                        }
+                        ForEach(Array(output.enumerated()), id: \.offset) { _, line in
+                            Text(line).font(Font(UIFont.monospacedSystemFont(ofSize: 11, weight: .regular)))
                         }
                     }
                 }
             }
-            .navigationTitle("Scripts")
+            .navigationTitle(L("Scripts"))
             .onAppear(perform: reload)
+            .toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    if runner.daemonAvailable {
+                        Label(L("Daemon"), systemImage: "bolt.fill")
+                            .font(.caption)
+                            .foregroundColor(.green)
+                    } else {
+                        Label(L("Builtin Lua"), systemImage: "cube")
+                            .font(.caption)
+                            .foregroundColor(.orange)
+                    }
+                }
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    Button {
+                        reload()
+                    } label: { Image(systemName: "arrow.clockwise") }
+                }
+            }
         }
         .navigationViewStyle(.stack)
     }
@@ -52,9 +90,9 @@ struct ScriptsView: View {
             Image(systemName: "doc.text.magnifyingglass")
                 .font(.system(size: 40))
                 .foregroundColor(.secondary)
-            Text("No Scripts")
+            Text(L("No Scripts"))
                 .font(.headline)
-            Text("Lua scripts under /var/mobile/Media/1ferver will appear here.")
+            Text(L("Lua scripts under /var/mobile/Media/1ferver will appear here."))
                 .font(.caption)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)
@@ -63,32 +101,26 @@ struct ScriptsView: View {
         .padding(.vertical, 40)
     }
 
-    /// 扫目录放到后台队列，主线程只回填结果。
     private func reload() {
         DispatchQueue.global(qos: .userInitiated).async {
-            var found: [URL] = []
-            for root in Self.searchRoots {
-                guard let e = FileManager.default.enumerator(atPath: root) else { continue }
-                for case let path as String in e where path.hasSuffix(".lua") {
-                    found.append(URL(fileURLWithPath: root).appendingPathComponent(path))
-                    if found.count > 500 { break }
-                }
-                if !found.isEmpty { break }
-            }
-            let sorted = found.sorted { $0.lastPathComponent < $1.lastPathComponent }
+            let found = runner.listScripts()
             DispatchQueue.main.async {
-                scripts = sorted
+                scripts = found
             }
         }
     }
 
-    /// 真正执行要靠原版的 daemon（`/usr/local/xxtouch` 下的 1ferver 二进制）。
-    /// 复刻版没有 daemon，这里只是把命令拼出来；装了 daemon 的机器上可以改走
-    /// `http://127.0.0.1:46952/`（`XXTEAppDefines.plist` 的 LOCAL_API）。
     private func run(_ url: URL) {
         running = url
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
-            running = nil
+        output = []
+        errorMessage = nil
+        DispatchQueue.global(qos: .userInitiated).async {
+            let result = runner.run(scriptAt: url)
+            DispatchQueue.main.async {
+                running = nil
+                output = result.output
+                errorMessage = result.error
+            }
         }
     }
 }
