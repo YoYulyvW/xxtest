@@ -1,0 +1,72 @@
+import SwiftUI
+
+/// 设置页。
+///
+/// 原版的设置页由 `Settings.Pro.bundle/Root.plist` 的 PreferenceSpecifiers
+/// 驱动（PSGroupSpecifier / PSChildPaneSpecifier），子页在
+/// About.plist / Documents.plist / TermsOfService.plist。这里改成按
+/// `XXTEBuiltInDefaults.plist` 的 SECTION_META 分组，更贴近原版实际显示的
+/// "Global Config / Explorer Config / Daemon Config" 三个组。
+struct SettingsView: View {
+    @EnvironmentObject private var settings: SettingsModel
+
+    var body: some View {
+        NavigationStack {
+            List {
+                ForEach(settings.sections) { section in
+                    Section(section.title) {
+                        ForEach(section.rows) { row in
+                            rowView(row)
+                        }
+                    }
+                }
+                Section {
+                    Text("XXTouch 1.3.8 — 文件浏览器 / 脚本运行器复刻版")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            .navigationTitle("Settings")
+        }
+    }
+
+    @ViewBuilder
+    private func rowView(_ row: SettingRow) -> some View {
+        switch row.control {
+        case .toggle:
+            Toggle(isOn: Binding(
+                get: { settings.bool(for: row.key) },
+                set: { settings.setBool($0, for: row.key) }
+            )) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(row.title)
+                    if !row.help.isEmpty {
+                        Text(row.help).font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            }
+            .disabled(!row.enabled)
+
+        case .picker(let options):
+            Picker(selection: Binding(
+                get: { settings.pickerIndex(for: row.key) },
+                set: { settings.setPicker($0, for: row.key) }
+            )) {
+                ForEach(Array(options.enumerated()), id: \.offset) { idx, text in
+                    Text(text).tag(idx)
+                }
+            } label: {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(row.title)
+                    if !row.help.isEmpty {
+                        Text(row.help).font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+            }
+            .disabled(!row.enabled)
+
+        case .action:
+            Button(row.title) {}
+        }
+    }
+}

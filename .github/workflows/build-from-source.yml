@@ -1,0 +1,46 @@
+name: Build from source (TrollStore)
+
+# 从上游 MIT 授权的 XXTouchApp 源码编译，再用 ldid 打成 TrollStore 包。
+# 需要 macOS runner（Xcode），但仍然不需要任何 Apple 开发者证书。
+on:
+  workflow_dispatch:
+    inputs:
+      output_name:
+        description: '输出文件名'
+        required: false
+        default: 'XXTExplorer-fromsrc-troll.tipa'
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch upstream source
+        run: |
+          git clone --depth 1 https://github.com/XXTouchNG/XXTouchApp.git src
+          ls src
+          # Pods 已由上游仓库 vendored（11 个），不需要 pod install
+
+      - name: Install ldid
+        run: |
+          mkdir -p "$HOME/tools"
+          curl -fsSL -o "$HOME/tools/ldid" \
+            https://github.com/ProcursusTeam/ldid/releases/download/v2.1.5-procursus8/ldid_macosx_arm64
+          chmod +x "$HOME/tools/ldid"
+          echo "LDID=$HOME/tools/ldid" >> "$GITHUB_ENV"
+
+      - name: Build
+        env:
+          OUTNAME: ${{ inputs.output_name || 'XXTExplorer-fromsrc-troll.tipa' }}
+        run: |
+          chmod +x scripts/build-from-source.sh
+          ./scripts/build-from-source.sh src "out/$OUTNAME"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.output_name || 'XXTExplorer-fromsrc-troll.tipa' }}
+          path: out/*.tipa
+          if-no-files-found: error

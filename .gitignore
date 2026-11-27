@@ -1,0 +1,6 @@
+out/
+dist/
+src/
+work/
+*.tipa
+.DS_Store

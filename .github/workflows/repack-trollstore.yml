@@ -1,0 +1,71 @@
+name: Repack to TrollStore
+
+# 把上游放出的已解密 .tipa 重打成 TrollStore 可装包。
+# 不需要 Apple 证书，不需要 macOS —— ldid 在 Linux 上就能做 ad-hoc 签名。
+on:
+  workflow_dispatch:
+    inputs:
+      source_url:
+        description: '输入 .tipa/.ipa 的下载 URL'
+        required: false
+        default: 'https://xxtouch.app/tipafiles/app.xxtouch.ios_1.3.8-20261118121118.tipa'
+      output_name:
+        description: '输出文件名'
+        required: false
+        default: 'XXTExplorer-troll.tipa'
+  schedule:
+    - cron: '17 4 * * *'
+
+jobs:
+  repack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y zip unzip file
+          mkdir -p "$HOME/tools"
+          curl -fsSL -o "$HOME/tools/ldid" \
+            https://github.com/ProcursusTeam/ldid/releases/download/v2.1.5-procursus8/ldid_linux_x86_64
+          chmod +x "$HOME/tools/ldid"
+          echo "LDID=$HOME/tools/ldid" >> "$GITHUB_ENV"
+
+      - name: Download target
+        env:
+          SRC: ${{ inputs.source_url || 'https://xxtouch.app/tipafiles/app.xxtouch.ios_1.3.8-20261118121118.tipa' }}
+        run: |
+          mkdir -p work
+          curl -fsSL --retry 3 -o work/input.tipa "$SRC"
+          ls -la work/
+          sha256sum work/input.tipa
+
+      - name: Repack
+        env:
+          OUTNAME: ${{ inputs.output_name || 'XXTExplorer-troll.tipa' }}
+        run: |
+          chmod +x scripts/troll-repack.sh
+          ./scripts/troll-repack.sh work/input.tipa "work/$OUTNAME"
+
+      - name: Verify
+        run: |
+          cd work
+          rm -rf verify && mkdir verify && cd verify
+          unzip -q ../XXTExplorer-troll.tipa
+          find Payload -type f | while read -r f; do
+            if file -b "$f" | grep -q Mach-O; then
+              "$LDID" -h "$f" > /tmp/c.txt 2>&1 || true
+              grep -q CodeDirectory /tmp/c.txt || { echo "FAIL $f"; exit 1; }
+            fi
+          done
+          echo "all Mach-O ad-hoc signed"
+          python3 -c "import plistlib;d=plistlib.load(open('Payload/XXTExplorer.app/Info.plist','rb'));print(d['CFBundleIdentifier'],d['CFBundleShortVersionString'])"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.output_name || 'XXTExplorer-troll.tipa' }}
+          path: work/*.tipa
+          if-no-files-found: error
