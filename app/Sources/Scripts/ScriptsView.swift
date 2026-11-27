@@ -3,86 +3,107 @@ import UIKit
 
 /// 脚本列表。
 ///
-/// 原版把 Lua 脚本放在 `/var/mobile/Media/1ferver/`（`XXTEAppDefines.plist`
-/// 的 MAIN_PATH，运行时由 `XXTEnv.lua` 计算）。
+/// 原版把 Lua 脚本放在 /var/mobile/Media/1ferver/（XXTEAppDefines.plist
+/// 的 MAIN_PATH，运行时由 XXTEnv.lua 计算）。
 ///
-/// 执行走 `ScriptRunner`：优先发给本地 daemon（`launch_script_file`），
-/// daemon 跑不了才退回内置 Lua 5.3 运行时。
+/// 执行走 ScriptRunner。默认用**内置 Lua**跑（没有 daemon 的试用时限）；
+/// 需要 touch/screen/proc 这些 XXTouch 专有扩展时，可以打开「用 daemon 跑」开关，
+/// 但那样会受 daemon 侧的授权/试用限制。
 struct ScriptsView: View {
     @StateObject private var runner = ScriptRunner()
     @State private var scripts: [URL] = []
     @State private var running: URL?
     @State private var output: [String] = []
     @State private var errorMessage: String?
-    @State private var showOutput = false
 
     var body: some View {
         NavigationView {
             List {
-                if scripts.isEmpty {
-                    emptyState
-                } else {
-                    Section {
-                        ForEach(scripts, id: \.self) { url in
-                            HStack {
-                                Image(systemName: "curlybraces")
-                                Text(url.lastPathComponent)
-                                Spacer()
-                                if running == url {
-                                    ProgressView()
-                                }
-                            }
-                            .contentShape(Rectangle())
-                            .onTapGesture { run(url) }
-                            .swipeActions(edge: .trailing) {
-                                Button {
-                                    run(url)
-                                } label: { Label(L("Run"), systemImage: "play.fill") }
-                                .tint(.green)
-                                Button {
-                                    UIPasteboard.general.url = url
-                                } label: { Label(L("Copy Path"), systemImage: "doc.on.doc") }
-                                .tint(.gray)
-                            }
-                        }
-                    }
-                }
-
-                if !output.isEmpty || errorMessage != nil {
-                    Section(header: Text(L("Output"))) {
-                        if let err = errorMessage {
-                            Text(err)
-                                .font(.caption)
-                                .foregroundColor(.red)
-                        }
-                        ForEach(Array(output.enumerated()), id: \.offset) { _, line in
-                            Text(line).font(Font(UIFont.monospacedSystemFont(ofSize: 11, weight: .regular)))
-                        }
-                    }
-                }
+                scriptSection
+                outputSection
             }
             .navigationTitle(L("Scripts"))
             .onAppear(perform: reload)
-            .toolbar {
-                ToolbarItem(placement: .navigationBarLeading) {
-                    if runner.daemonAvailable {
-                        Label(L("Daemon"), systemImage: "bolt.fill")
-                            .font(.caption)
-                            .foregroundColor(.green)
-                    } else {
-                        Label(L("Builtin Lua"), systemImage: "cube")
-                            .font(.caption)
-                            .foregroundColor(.orange)
-                    }
-                }
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    Button {
-                        reload()
-                    } label: { Image(systemName: "arrow.clockwise") }
+            .toolbar { toolbarItems }
+        }
+        .navigationViewStyle(.stack)
+    }
+
+    @ViewBuilder
+    private var scriptSection: some View {
+        if scripts.isEmpty {
+            emptyState
+        } else {
+            Section {
+                ForEach(scripts, id: \.self) { url in
+                    scriptRow(url)
                 }
             }
         }
-        .navigationViewStyle(.stack)
+    }
+
+    private func scriptRow(_ url: URL) -> some View {
+        HStack {
+            Image(systemName: "curlybraces")
+            Text(url.lastPathComponent)
+            Spacer()
+            if running == url {
+                ProgressView()
+            }
+        }
+        .contentShape(Rectangle())
+        .onTapGesture { run(url) }
+        .swipeActions(edge: .trailing) {
+            Button {
+                run(url)
+            } label: { Label(L("Run"), systemImage: "play.fill") }
+            .tint(.green)
+            Button {
+                UIPasteboard.general.url = url
+            } label: { Label(L("Copy Path"), systemImage: "doc.on.doc") }
+            .tint(.gray)
+        }
+    }
+
+    @ViewBuilder
+    private var outputSection: some View {
+        if !output.isEmpty || errorMessage != nil {
+            Section(header: Text(L("Output"))) {
+                if let err = errorMessage {
+                    Text(err)
+                        .font(.caption)
+                        .foregroundColor(.red)
+                }
+                ForEach(Array(output.enumerated()), id: \.offset) { _, line in
+                    Text(line).font(Font(UIFont.monospacedSystemFont(ofSize: 11, weight: .regular)))
+                }
+            }
+        }
+    }
+
+    @ToolbarContentBuilder
+    private var toolbarItems: some ToolbarContent {
+        ToolbarItem(placement: .navigationBarLeading) {
+            modeBadge
+        }
+        ToolbarItem(placement: .navigationBarTrailing) {
+            Menu {
+                Toggle(L("Use Daemon"), isOn: $runner.preferDaemon)
+                Button {
+                    reload()
+                } label: { Label(L("Reload"), systemImage: "arrow.clockwise") }
+            } label: {
+                Image(systemName: "ellipsis.circle")
+            }
+        }
+    }
+
+    /// 当前用的是哪条路。
+    private var modeBadge: some View {
+        Label(runner.preferDaemon ? L("Daemon") : L("Builtin Lua"),
+              systemImage: runner.preferDaemon ? "bolt.fill" : "cube")
+            .font(.caption)
+            .foregroundColor(runner.preferDaemon ? .green : .orange)
     }
 
     private var emptyState: some View {

@@ -17,12 +17,32 @@ APP="$ROOT/app"
 SW="${SW:-swiftc}"
 STUBS="$ROOT/.typecheck-stubs"
 
+# Combine stub（Linux 没有，SwiftUI 依赖它但我们要 typecheck 用了 Combine 的模型）
+mkdir -p "$STUBS/combine"
+cat > "$STUBS/combine/Combine.swift" <<'EOF'
+// stub: 最小 Combine 声明，只为本地类型检查
+import Foundation
+open class ObservableObject {
+    public init() {}
+    public func objectWillChange() {}
+}
+@propertyWrapper public struct Published<Value> {
+    public var wrappedValue: Value
+    public var projectedValue: Published<Value> { self }
+    public init(wrappedValue: Value) { self.wrappedValue = wrappedValue }
+    public init(initialValue: Value) { self.wrappedValue = initialValue }
+}
+EOF
+(cd "$STUBS/combine" && "$SW" -emit-module -module-name Combine \
+  -emit-module-path Combine.swiftmodule Combine.swift) >/dev/null 2>&1 \
+  || { echo "Combine stub 编译失败" >&2; exit 1; }
+
 command -v "$SW" >/dev/null 2>&1 || { echo "需要 swiftc" >&2; exit 1; }
 
 EXTRA_ARGS=""
 if [ "$(uname -s)" != "Darwin" ]; then
   echo "==> 准备 CommonCrypto stub（Linux）"
-  rm -rf "$STUBS"
+  rm -rf "$STUBS/CommonCrypto.h" "$STUBS/module.modulemap"
   mkdir -p "$STUBS"
   cat > "$STUBS/CommonCrypto.h" <<'EOF'
 #ifndef STUB_COMMONCRYPTO_H
@@ -54,6 +74,7 @@ echo "==> typecheck（网络层 / Lua 层 / 设置模型 / 文件模型）"
 cd "$APP" || exit 1
 
 "$SW" -typecheck \
+  -I "$STUBS/combine" \
   $EXTRA_ARGS \
   -Xcc -ISources/CLua \
   -Xcc -DLUA_COMPAT_5_2 -Xcc -DLUA_USE_IOS \
@@ -66,6 +87,8 @@ cd "$APP" || exit 1
   Sources/Support/ObservedSettings.swift \
   Sources/Support/FeatureGate.swift \
   Sources/Support/BundleResources.swift \
+  Sources/Scripts/ScriptRunner.swift \
+  Sources/Support/L10n.swift \
   Sources/Explorer/FileEntry.swift
 
 rc=$?

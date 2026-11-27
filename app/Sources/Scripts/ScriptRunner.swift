@@ -1,23 +1,33 @@
 import Foundation
+import Combine
 
 /// 脚本执行器。
 ///
 /// 原版的脚本有两条路：
-/// 1. **daemon 跑**（正路）：`XXLocalNetService` POST `launch_script_file` 到
-///    `http://127.0.0.1:46952/`，daemon 用它完整的 Lua 环境执行，
-///    支持 touch/screen/proc 等 XXTouch 专有扩展。
-/// 2. **app 内跑**（兜底）：复刻版内置标准 Lua 5.3.6，
-///    能跑纯 Lua 脚本，但没有 XXTouch 专有扩展。
+/// 1. **daemon 跑**（正路）：POST launch_script_file 到 http://127.0.0.1:46952/，
+///    daemon 用它完整的 Lua 环境执行，支持 touch/screen/proc 等 XXTouch 专有扩展。
+/// 2. **app 内跑**（兜底）：复刻版内置标准 Lua 5.3.6，纯 Lua 可跑，没有专有扩展。
 ///
-/// 优先走 daemon，daemon 不可用时退回内置运行时，并明确告诉用户退化到了哪条路。
+/// **原版 daemon 的试用限制**
+///
+/// 1.3.8 的 daemon 联网校验授权：未激活时给一个试用期限（用户实测 5 分钟），
+/// 到点用 'Could not start trial expiry alert' 那个计时器停掉脚本。
+/// 上游 MIT 版 daemon（3.0.1）的 /device_auth_info 直接返回 distantFuture（永不过期），
+/// 说明这个限制是 1.3.8 加的云端校验，不是本地常量。
+///
+/// 复刻版的对策：**默认不用 daemon 跑脚本**，用内置 Lua 自己跑，
+/// 不经过 daemon 的试用计时器，因此没有时间限制。
+/// 代价是没有 touch/screen/proc 这些专有扩展——那些扩展本来就依赖越狱 daemon，
+/// 没有 daemon 时无论如何都调不到。
+/// 需要 XXTouch 专有扩展时，可以显式切到 daemon 模式（会受 daemon 侧限制）。
 final class ScriptRunner: ObservableObject {
 
     /// 执行方式。
     enum Mode: String {
-        /// 通过本地 daemon 执行（有完整 XXTouch 扩展）
-        case daemon
-        /// 用内置 Lua 运行时执行（纯 Lua）
+        /// 用内置 Lua 运行时执行（纯 Lua，无时间限制）
         case builtin
+        /// 通过本地 daemon 执行（有完整 XXTouch 扩展，但受 daemon 侧授权/试用限制）
+        case daemon
     }
 
     /// 一次执行的结果。
@@ -32,6 +42,12 @@ final class ScriptRunner: ObservableObject {
     @Published private(set) var lastError: String?
     @Published private(set) var lastMode: Mode = .builtin
 
+    /// 是否优先用 daemon 跑。默认 false —— 避开 daemon 的试用时限。
+    @Published var preferDaemon: Bool {
+        didSet { UserDefaults.standard.set(preferDaemon, forKey: ScriptRunner.preferDaemonKey) }
+    }
+    static let preferDaemonKey = "XXTouchReplica.preferDaemon"
+
     private let daemon: DaemonClient
     private let definitions: AppDefinitions
     private var runtime: LuaRuntime?
@@ -40,12 +56,13 @@ final class ScriptRunner: ObservableObject {
         self.definitions = definitions
         self.daemon = daemon ?? DaemonClient(definitions: definitions)
         self.runtime = LuaRuntime()
+        self.preferDaemon = UserDefaults.standard.object(forKey: ScriptRunner.preferDaemonKey) as? Bool ?? false
     }
 
     /// daemon 是否可用。用来决定 UI 上显示哪个提示。
     var daemonAvailable: Bool { daemon.isAvailable }
 
-    /// 脚本搜索目录。原版从 `MAIN_PATH` 下找脚本。
+    /// 脚本搜索目录。原版从 MAIN_PATH 下找脚本。
     var scriptRoots: [URL] {
         let main = URL(fileURLWithPath: definitions.mainPath)
         return [
@@ -72,12 +89,14 @@ final class ScriptRunner: ObservableObject {
 
     /// 运行脚本。
     ///
-    /// - Parameter preferDaemon: 优先走 daemon；daemon 失败时是否退回内置运行时。
-    func run(scriptAt url: URL, preferDaemon: Bool = true) -> RunResult {
+    /// - Parameter preferDaemon: 传 nil 用当前设置（默认内置 Lua）。
+    ///   true 表示走 daemon（会用上 XXTouch 专有扩展，但也受 daemon 侧授权限制）。
+    func run(scriptAt url: URL, preferDaemon: Bool? = nil) -> RunResult {
         isRunning = true
         defer { isRunning = false }
 
-        if preferDaemon {
+        let useDaemon = preferDaemon ?? self.preferDaemon
+        if useDaemon {
             let result = runViaDaemon(url)
             switch result {
             case .success(let value):
@@ -150,7 +169,8 @@ final class ScriptRunner: ObservableObject {
         }
     }
 
-    /// 停止当前脚本（只有 daemon 跑得起来才有效）。
+    /// 停止当前脚本。只有 daemon 跑起来的脚本才停得掉；
+    /// 内置运行时跑的是同步调用，会自己跑完。
     func stop(completion: ((Result<Void, Error>) -> Void)? = nil) {
         daemon.stopScript { outcome in
             completion?(outcome.map { _ in () })

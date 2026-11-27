@@ -463,7 +463,7 @@ You can find the required iOS version in extended item properties.</key>
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>ガーディアンプロセス</string>
+	<string>daemon</string>
 	<key>Daemon Restarted</key>
 	<string>サーバープロセスが再起動されました</string>
 	<key>Daemon Running</key>
@@ -1054,6 +1054,8 @@ Tap to dismiss this notice.</key>
 	<string>通常のLuaファイル</string>
 	<key>Regular Text File</key>
 	<string>通常のテキストファイル</string>
+	<key>Reload</key>
+	<string>再読み込み</string>
 	<key>Remind me later</key>
 	<string>後で通知して</string>
 	<key>Remind me tomorrow</key>
@@ -1504,6 +1506,8 @@ Supported formats are: deb, ipa.</key>
 	<string>名前なし</string>
 	<key>Untrusted Certificate</key>
 	<string>信頼できない証明書</string>
+	<key>Use Daemon</key>
+	<string>daemon で実行</string>
 	<key>Use Device-specific Directory</key>
 	<string>デバイス専用ディレクトリを使用</string>
 	<key>Use this viewer to open all documents like this one.</key>

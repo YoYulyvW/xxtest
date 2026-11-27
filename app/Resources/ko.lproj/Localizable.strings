@@ -463,7 +463,7 @@ You can find the required iOS version in extended item properties.</key>
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>감시 프로세스</string>
+	<string>daemon</string>
 	<key>Daemon Restarted</key>
 	<string>백그라운드 프로세스가 재시작되었습니다.</string>
 	<key>Daemon Running</key>
@@ -1054,6 +1054,8 @@ Tap to dismiss this notice.</key>
 	<string>일반 Lua 파일</string>
 	<key>Regular Text File</key>
 	<string>일반 텍스트 파일</string>
+	<key>Reload</key>
+	<string>새로 고침</string>
 	<key>Remind me later</key>
 	<string>나중에 알려줘</string>
 	<key>Remind me tomorrow</key>
@@ -1504,6 +1506,8 @@ Supported formats are: deb, ipa.</key>
 	<string>이름 없음</string>
 	<key>Untrusted Certificate</key>
 	<string>신뢰할 수 없는 인증서</string>
+	<key>Use Daemon</key>
+	<string>daemon으로 실행</string>
 	<key>Use Device-specific Directory</key>
 	<string>기기 전용 디렉터리 사용</string>
 	<key>Use this viewer to open all documents like this one.</key>

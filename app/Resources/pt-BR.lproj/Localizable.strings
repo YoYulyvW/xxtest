@@ -463,7 +463,7 @@ You can find the required iOS version in extended item properties.</key>
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>Processo de fundo</string>
+	<string>daemon</string>
 	<key>Daemon Restarted</key>
 	<string>Processo de fundo reiniciado</string>
 	<key>Daemon Running</key>
@@ -1054,6 +1054,8 @@ Toque para ignorar esta mensagem.</string>
 	<string>Arquivo Lua comum</string>
 	<key>Regular Text File</key>
 	<string>Arquivo de texto comum</string>
+	<key>Reload</key>
+	<string>Recarregar</string>
 	<key>Remind me later</key>
 	<string>Lembrar-me mais tarde</string>
 	<key>Remind me tomorrow</key>
@@ -1504,6 +1506,8 @@ Os formatos suportados são: deb, ipa.</string>
 	<string>Sem nome</string>
 	<key>Untrusted Certificate</key>
 	<string>Certificado não confiável</string>
+	<key>Use Daemon</key>
+	<string>Executar com daemon</string>
 	<key>Use Device-specific Directory</key>
 	<string>Usar diretório específico do dispositivo</string>
 	<key>Use this viewer to open all documents like this one.</key>

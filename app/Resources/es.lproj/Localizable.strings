@@ -463,7 +463,7 @@ Puede consultar la versión requerida de iOS en las propiedades de la extensión
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>Proceso guardián</string>
+	<string>daemon</string>
 	<key>Daemon Restarted</key>
 	<string>El proceso guardián se reinició</string>
 	<key>Daemon Running</key>
@@ -1054,6 +1054,8 @@ Toque para ignorar este aviso.</string>
 	<string>Archivo Lua estándar</string>
 	<key>Regular Text File</key>
 	<string>Archivo de texto estándar</string>
+	<key>Reload</key>
+	<string>Recargar</string>
 	<key>Remind me later</key>
 	<string>Recordármelo más tarde</string>
 	<key>Remind me tomorrow</key>
@@ -1504,6 +1506,8 @@ Los formatos compatibles son: deb, ipa.</string>
 	<string>Sin nombre</string>
 	<key>Untrusted Certificate</key>
 	<string>Certificado no confiable</string>
+	<key>Use Daemon</key>
+	<string>Ejecutar con daemon</string>
 	<key>Use Device-specific Directory</key>
 	<string>Usar directorio específico del dispositivo</string>
 	<key>Use this viewer to open all documents like this one.</key>

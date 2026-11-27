@@ -463,7 +463,7 @@ Bạn có thể kiểm tra phiên bản iOS bắt buộc trong thuộc tính m�
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>Quy trình giám sát</string>
+	<string>daemon</string>
 	<key>Daemon Restarted</key>
 	<string>Tiến trình chạy nền đã được khởi động lại</string>
 	<key>Daemon Running</key>
@@ -1054,6 +1054,8 @@ Nhấn nhẹ để bỏ qua thông báo này.</string>
 	<string>Tệp Lua thông thường</string>
 	<key>Regular Text File</key>
 	<string>Tệp văn bản thông thường</string>
+	<key>Reload</key>
+	<string>Tải lại</string>
 	<key>Remind me later</key>
 	<string>Nhắc tôi sau</string>
 	<key>Remind me tomorrow</key>
@@ -1504,6 +1506,8 @@ Các định dạng được hỗ trợ gồm: deb, ipa.</string>
 	<string>Chưa đặt tên</string>
 	<key>Untrusted Certificate</key>
 	<string>Chứng chỉ không đáng tin cậy.</string>
+	<key>Use Daemon</key>
+	<string>Chạy bằng daemon</string>
 	<key>Use Device-specific Directory</key>
 	<string>Sử dụng thư mục riêng cho thiết bị</string>
 	<key>Use this viewer to open all documents like this one.</key>

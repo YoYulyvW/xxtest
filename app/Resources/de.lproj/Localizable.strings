@@ -463,7 +463,7 @@ Die erforderliche iOS-Version finden Sie in den erweiterten Projekteigenschaften
 	<key>DIR</key>
 	<string>DIR</string>
 	<key>Daemon</key>
-	<string>Daemon</string>
+	<string>daemon</string>
 	<key>Daemon Restarted</key>
 	<string>Daemon wurde neu gestartet</string>
 	<key>Daemon Running</key>
@@ -1054,6 +1054,8 @@ Tippen Sie, um diese Meldung zu ignorieren.</string>
 	<string>Standard-Lua-Datei</string>
 	<key>Regular Text File</key>
 	<string>Standard-Textdatei</string>
+	<key>Reload</key>
+	<string>Neu laden</string>
 	<key>Remind me later</key>
 	<string>Mich später erinnern</string>
 	<key>Remind me tomorrow</key>
@@ -1504,6 +1506,8 @@ Unterstützte Formate: deb, ipa.</string>
 	<string>Ungenannt</string>
 	<key>Untrusted Certificate</key>
 	<string>Unzuverlässiges Zertifikat</string>
+	<key>Use Daemon</key>
+	<string>Mit daemon ausführen</string>
 	<key>Use Device-specific Directory</key>
 	<string>Gerätespezifisches Verzeichnis verwenden</string>
 	<key>Use this viewer to open all documents like this one.</key>

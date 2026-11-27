@@ -42,6 +42,8 @@
 	<string>No Scripts</string>
 	<key>Output</key>
 	<string>Output</string>
+	<key>Reload</key>
+	<string>Reload</string>
 	<key>Remote Access</key>
 	<string>Remote Access</string>
 	<key>Root</key>
@@ -64,6 +66,8 @@
 	<string>Style</string>
 	<key>Unlocked</key>
 	<string>Unlocked</string>
+	<key>Use Daemon</key>
+	<string>Use Daemon</string>
 	<key>Version</key>
 	<string>Version</string>
 	<key>iOS Version</key>

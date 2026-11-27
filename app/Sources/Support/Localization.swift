@@ -54,30 +54,15 @@ final class Localization: ObservableObject {
         NotificationCenter.default.post(name: .localizationChanged, object: nil)
     }
 
-    /// 语言包的 key -> 译文。
-    private var table: [String: String] {
-        BundleResources.strings(language: current, name: "Localizable")
-    }
-
     /// 取译文。缺 key 时回退到英文，再回退到 key 本身。
     func string(_ key: String) -> String {
-        if let value = table[key], !value.isEmpty { return value }
-        if current != "en", let value = BundleResources.strings(language: "en", name: "Localizable")[key],
-           !value.isEmpty {
-            return value
-        }
-        return key
+        L10n.string(key, language: current)
     }
 }
 
 extension Notification.Name {
     /// 语言切换通知。
     static let localizationChanged = Notification.Name("XXTouchReplica.localizationChanged")
-}
-
-/// 全局取译文。用法：L("Files")。
-func L(_ key: String) -> String {
-    Localization.shared.string(key)
 }
 
 extension Localization {
