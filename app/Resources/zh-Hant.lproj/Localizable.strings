@@ -1490,6 +1490,8 @@ Please enter "CLEAR" to continue.</key>
 	<string>未知的伺服器回應類型 (%@)。</string>
 	<key>Unlimited</key>
 	<string>無限制</string>
+	<key>Unlocked</key>
+	<string>已解鎖（無授權限制）</string>
 	<key>Unselected Applications (%lu)</key>
 	<string>尚未選擇任何應用程式 (%lu)</string>
 	<key>Unsupported Pasteboard URL: "%@".</key>

@@ -1490,6 +1490,8 @@ Please enter "CLEAR" to continue.</key>
 	<string>Тип неизвестного ответа сервера (%@).</string>
 	<key>Unlimited</key>
 	<string>Без ограничений</string>
+	<key>Unlocked</key>
+	<string>Разблокировано (без лицензии)</string>
 	<key>Unselected Applications (%lu)</key>
 	<string>Не выбрано приложение (%lu)</string>
 	<key>Unsupported Pasteboard URL: "%@".</key>

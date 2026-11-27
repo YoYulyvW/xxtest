@@ -1490,6 +1490,8 @@ Tippen Sie "CLEAR", um mit der Bereinigung fortzufahren.</string>
 	<string>Unbekannter Serverantwortstyp (%@).</string>
 	<key>Unlimited</key>
 	<string>Keine Einschränkungen</string>
+	<key>Unlocked</key>
+	<string>Entsperrt (ohne Lizenzbeschränkung)</string>
 	<key>Unselected Applications (%lu)</key>
 	<string>Keine ausgewählte Anwendung (%lu)</string>
 	<key>Unsupported Pasteboard URL: "%@".</key>

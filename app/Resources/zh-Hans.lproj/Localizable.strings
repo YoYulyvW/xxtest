@@ -1490,6 +1490,8 @@ Please enter "CLEAR" to continue.</key>
 	<string>未知的服务端响应类型 (%@).</string>
 	<key>Unlimited</key>
 	<string>无限制</string>
+	<key>Unlocked</key>
+	<string>已解锁（无授权限制）</string>
 	<key>Unselected Applications (%lu)</key>
 	<string>未选择的应用程序 (%lu)</string>
 	<key>Unsupported Pasteboard URL: "%@".</key>

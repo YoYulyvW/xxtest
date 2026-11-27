@@ -1490,6 +1490,8 @@ Please enter "CLEAR" to continue.</key>
 	<string>未知のサーバー応答タイプ (%@)。</string>
 	<key>Unlimited</key>
 	<string>制限なし</string>
+	<key>Unlocked</key>
+	<string>ロック解除済み（ライセンス制限なし）</string>
 	<key>Unselected Applications (%lu)</key>
 	<string>選択されていないアプリケーション (%lu)</string>
 	<key>Unsupported Pasteboard URL: "%@".</key>

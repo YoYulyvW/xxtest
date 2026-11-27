@@ -1490,6 +1490,8 @@ Entrez "CLEAR" pour continuer le nettoyage.</string>
 	<string>Type de réponse serveur inconnu (%@).</string>
 	<key>Unlimited</key>
 	<string>Aucune limite</string>
+	<key>Unlocked</key>
+	<string>Débloqué (sans licence)</string>
 	<key>Unselected Applications (%lu)</key>
 	<string>Application non sélectionnée (%lu)</string>
 	<key>Unsupported Pasteboard URL: "%@".</key>

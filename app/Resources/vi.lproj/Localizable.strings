@@ -1490,6 +1490,8 @@ Vui lòng nhập "CLEAR" để tiếp tục dọn dẹp.</string>
 	<string>Loại phản hồi từ máy chủ chưa được xác định (%@).</string>
 	<key>Unlimited</key>
 	<string>Không có giới hạn</string>
+	<key>Unlocked</key>
+	<string>Đã mở khóa (không giới hạn giấy phép)</string>
 	<key>Unselected Applications (%lu)</key>
 	<string>Chưa chọn ứng dụng nào (%lu).</string>
 	<key>Unsupported Pasteboard URL: "%@".</key>

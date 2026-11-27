@@ -1490,6 +1490,8 @@ Please enter "CLEAR" to continue.</key>
 	<string>알 수 없는 서버 응답 유형 (%@).</string>
 	<key>Unlimited</key>
 	<string>제한 없음</string>
+	<key>Unlocked</key>
+	<string>잠금 해제됨 (라이선스 제한 없음)</string>
 	<key>Unselected Applications (%lu)</key>
 	<string>선택된 애플리케이션이 없습니다 (%lu)</string>
 	<key>Unsupported Pasteboard URL: "%@".</key>

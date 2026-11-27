@@ -92,7 +92,7 @@ struct ScriptsView: View {
                 .foregroundColor(.secondary)
             Text(L("No Scripts"))
                 .font(.headline)
-            Text(L("Lua scripts under /var/mobile/Media/1ferver will appear here."))
+            Text(L("No script can be found."))
                 .font(.caption)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)

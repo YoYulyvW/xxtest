@@ -62,6 +62,8 @@
 	<string>Sort Order</string>
 	<key>Style</key>
 	<string>Style</string>
+	<key>Unlocked</key>
+	<string>Unlocked</string>
 	<key>Version</key>
 	<string>Version</string>
 	<key>iOS Version</key>

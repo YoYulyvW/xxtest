@@ -4,14 +4,12 @@ import SwiftUI
 struct XXTouchReplicaApp: App {
     @StateObject private var fs = FileSystemModel()
     @StateObject private var settings = SettingsModel()
-    @ObservedObject private var localization = Localization.shared
 
     var body: some Scene {
         WindowGroup {
             RootView()
                 .environmentObject(fs)
                 .environmentObject(settings)
-                .environmentObject(localization)
         }
     }
 }
@@ -20,7 +18,8 @@ struct XXTouchReplicaApp: App {
 /// 原版是 UITabBarController，图标名形如 XXTExplorerViewSectionHomeSeriesRootIcon。
 struct RootView: View {
     @EnvironmentObject private var settings: SettingsModel
-    @EnvironmentObject private var localization: Localization
+    /// 直接观察语言单例：语言变了整棵界面树重建，所有文案重新读表。
+    @ObservedObject private var localization = Localization.shared
 
     var body: some View {
         TabView {
@@ -34,7 +33,6 @@ struct RootView: View {
                 .tabItem { Label(L("Settings"), systemImage: "gearshape") }
         }
         .tint(settings.accentColor)
-        // 语言变了就重建整棵界面树，所有文案重新读表。
         .id(localization.current)
     }
 }
