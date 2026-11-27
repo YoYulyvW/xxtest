@@ -1,1 +1,7 @@
-no compiler log
+Sources/Explorer/ExplorerView.swift:274:39: error: type 'Color?' has no member 'tertiaryLabel'
+272 |                 Text(entry.kind.viewer.displayName)
+273 |                     .font(.caption2)
+274 |                     .foregroundColor(.tertiaryLabel)
+    |                                       `- error: type 'Color?' has no member 'tertiaryLabel'
+275 |             }
+276 |         }
