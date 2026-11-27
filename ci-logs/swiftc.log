@@ -1,1 +1,2 @@
-no compiler log
+error: generate-pch command failed with exit code 1 (use -v to see invocation)
+<unknown>:0: error: error opening input file 'app/Sources/CLua/XXTouchReplica-Bridging-Header.h' (No such file or directory)
