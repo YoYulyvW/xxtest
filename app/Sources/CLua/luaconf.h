@@ -73,6 +73,24 @@
 
 
 /*
+** iOS: POSIX 的 popen / dlopen / readline 都不可用。
+** 上面 LUA_USE_MACOSX 会连带打开 LUA_USE_DLOPEN（dlopen，iOS 上不可用）
+** 和 LUA_USE_READLINE（缺 -lreadline），在 iOS 上直接编译失败。
+** 这里在它们之后显式关掉；LUA_USE_POSIX 保留（mkstemp/fseeko/random 都有）。
+*/
+#if defined(__APPLE__)
+#include <TargetConditionals.h>
+#if TARGET_OS_IPHONE
+#undef LUA_USE_DLOPEN
+#undef LUA_USE_READLINE
+#define LUA_USE_IOS
+/* LUA_USE_POSIX 保留：mkstemp / fseeko / random / _setjmp 在 iOS 上都有。
+   唯一不能用 system() 的地方（loslib.c 的 os_execute）单独处理。 */
+#endif
+#endif
+
+
+/*
 @@ LUA_C89_NUMBERS ensures that Lua uses the largest types available for
 ** C89 ('long' and 'double'); Windows always has '__int64', so it does
 ** not need to use this case.

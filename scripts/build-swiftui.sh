@@ -106,7 +106,7 @@ if [ -d "$CLUA_DIR" ]; then
     esac
     if ! xcrun -sdk iphoneos clang -c "$c" -o "$LUA_BUILD/$base.o" \
       -target "$TARGET" -isysroot "$SDK" -O2 -w \
-      -DLUA_COMPAT_5_2 -DLUA_USE_MACOSX -I"$CLUA_DIR" >> "$BUILD_LOG" 2>&1; then
+      -DLUA_COMPAT_5_2 -DLUA_USE_IOS -I"$CLUA_DIR" >> "$BUILD_LOG" 2>&1; then
       fail "Lua 编译失败: $base.c"
     fi
     LUA_OBJS="$LUA_OBJS $LUA_BUILD/$base.o"

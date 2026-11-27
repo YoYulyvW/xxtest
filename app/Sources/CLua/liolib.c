@@ -54,7 +54,8 @@ static int l_checkmode (const char *mode) {
 
 #if !defined(l_popen)		/* { */
 
-#if defined(LUA_USE_POSIX)	/* { */
+/* iOS 上 popen 标为 unavailable（App 沙盒不能起 shell），走 ISO C 回退分支 */
+#if defined(LUA_USE_POSIX) && !defined(LUA_USE_IOS)	/* { */
 
 #define l_popen(L,c,m)		(fflush(NULL), popen(c,m))
 #define l_pclose(L,file)	(pclose(file))

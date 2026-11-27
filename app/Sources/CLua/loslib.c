@@ -9,6 +9,10 @@
 
 #include "lprefix.h"
 
+#if defined(__APPLE__) && !defined(TARGET_OS_IPHONE)
+#include <TargetConditionals.h>
+#endif
+
 
 #include <errno.h>
 #include <locale.h>
@@ -138,6 +142,22 @@ static time_t l_checktime (lua_State *L, int arg) {
 
 
 
+/*
+** iOS 上没有 system()：App 沙盒里不能起 shell。
+** 保留 os.execute 这个函数名（不让它变 nil），但直接返回"不支持"，
+** 这样 Lua 脚本调用 os.execute() 得到的是清晰的错误而不是 nil 调用崩溃。
+** 复刻版的 shell 能力靠越狱 daemon 提供的 xxtouch 扩展，不靠 Lua 标准库。
+*/
+#if defined(__APPLE__) && TARGET_OS_IPHONE
+static int os_execute (lua_State *L) {
+  const char *cmd = luaL_optstring(L, 1, NULL);
+  if (cmd == NULL) {
+    lua_pushboolean(L, 0);  /* 没有 shell */
+    return 1;
+  }
+  return luaL_error(L, "os.execute is not available on iOS");
+}
+#else
 static int os_execute (lua_State *L) {
   const char *cmd = luaL_optstring(L, 1, NULL);
   int stat = system(cmd);
@@ -148,6 +168,7 @@ static int os_execute (lua_State *L) {
     return 1;
   }
 }
+#endif
 
 
 static int os_remove (lua_State *L) {
