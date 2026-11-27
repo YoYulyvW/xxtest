@@ -11,26 +11,40 @@ import SwiftUI
 /// 授权相关的一组（原版的 License Activation / License & Device /
 /// Buy License / Unbind License / Trial）**已整组去掉**，不做激活、不做绑定、
 /// 不做试用倒计时，功能全开。
+///
+/// iOS 15：用 `NavigationView`，不用 `NavigationStack`；用 `HStack` 拼信息行，
+/// 不用 iOS 16 的 `LabeledContent`。
 struct SettingsView: View {
     @EnvironmentObject private var settings: SettingsModel
 
     var body: some View {
-        NavigationStack {
+        NavigationView {
             List {
                 ForEach(settings.sections) { section in
-                    Section(section.title) {
+                    Section(header: Text(section.title)) {
                         ForEach(section.rows) { row in
                             rowView(row)
                         }
                     }
                 }
-                Section("About") {
-                    LabeledContent("Version", value: "0.1.0 (build 1)")
-                    LabeledContent("Bundle ID", value: FeatureGate.bundleIdentifier)
-                    LabeledContent("License", value: "Unlocked")
+                Section(header: Text("About")) {
+                    infoRow("Version", "0.1.0 (build 1)")
+                    infoRow("Bundle ID", FeatureGate.bundleIdentifier)
+                    infoRow("License", "Unlocked")
                 }
             }
             .navigationTitle("Settings")
+        }
+        .navigationViewStyle(.stack)
+    }
+
+    private func infoRow(_ title: String, _ value: String) -> some View {
+        HStack {
+            Text(title)
+            Spacer()
+            Text(value)
+                .foregroundColor(.secondary)
+                .multilineTextAlignment(.trailing)
         }
     }
 
@@ -45,7 +59,7 @@ struct SettingsView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(row.title)
                     if !row.help.isEmpty {
-                        Text(row.help).font(.caption).foregroundStyle(.secondary)
+                        Text(row.help).font(.caption).foregroundColor(.secondary)
                     }
                 }
             }
@@ -63,7 +77,7 @@ struct SettingsView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(row.title)
                     if !row.help.isEmpty {
-                        Text(row.help).font(.caption).foregroundStyle(.secondary)
+                        Text(row.help).font(.caption).foregroundColor(.secondary)
                     }
                 }
             }

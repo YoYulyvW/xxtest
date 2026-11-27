@@ -80,7 +80,12 @@ CI：`.github/workflows/build-swiftui.yml`（macos-15，push 到 main 且改动 
 - 原版的图标是自带 PNG 图标集（`xxte-white-icons.plist`），复刻版用 SF Symbols 代替。
 - 原版的语法高亮用 Sublime Text 风格的 `.tmLanguage`，复刻版用等宽字体代替。
 - 1.3.8 的 `Settings.Pro.bundle` / `XXTEMoreReferences.bundle` 在上游 MIT 老仓里没有。
-- 目标系统 iOS 17.0+（用了 `.topBarLeading`、`ContentUnavailableView` 等 17+ API）。
+- 目标系统 **iOS 15.0+**。早先版本用了 `NavigationStack` / `.topBarLeading` /
+  `ContentUnavailableView` 这些 iOS 16/17 API，装到 iOS 15 上直接闪退。现在：
+  - 全部换成 iOS 15 原生写法（`NavigationView` + `NavigationLink(destination:)`、
+    `UIFont.monospacedSystemFont`、自绘空状态、`Section(header:)`）
+  - 编译目标锁在 `arm64-apple-ios15.0`，任何 16+ API 编译期就报错
+  - CI 有 `./scripts/check-ios15-apis.sh` 扫一遍，防止 target 被改回去
 - 包名与原版不同：`com.yoyulyvw.xxtouchreplica`，可与原版并存安装。
 
 ## 路线 A：重打包原版 .tipa

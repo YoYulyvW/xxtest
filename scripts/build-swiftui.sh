@@ -31,7 +31,10 @@ esac
 [ -f "$ENTITLEMENTS" ] || { echo "找不到 entitlements: $ENTITLEMENTS" >&2; exit 1; }
 
 SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
-TARGET=arm64-apple-ios17.0
+TARGET=arm64-apple-ios15.0
+# 编译目标锁在 iOS 15：任何 iOS 16+ 的 API 会在编译期直接报错，
+# 不会等到设备上才闪退。这条是之前 iOS 15 闪退的根本防线。
+DEPLOYMENT_TARGET=15.0
 APPNAME=XXTouchReplica
 
 echo "==> SDK: $SDK"

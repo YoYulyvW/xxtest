@@ -1,13 +1,13 @@
 import Foundation
 import Combine
 import SwiftUI
+import UIKit
 
 /// 设置的读写。
 ///
 /// 原版把设置存 UserDefaults，key 和默认值全在
 /// `en.lproj/XXTEBuiltInDefaults.plist` 里。这里照抄那套 key，
 /// 值仍走 UserDefaults，行为一致。
-@MainActor
 final class SettingsModel: ObservableObject {
     @Published private(set) var sections: [SettingSection] = []
     @Published private(set) var values: [String: Any] = [:]

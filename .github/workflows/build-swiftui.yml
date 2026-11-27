@@ -13,7 +13,7 @@ on:
     branches: [main]
     paths:
       - 'app/**'
-      - 'scripts/build-swiftui.sh'
+      - 'scripts/**'
       - 'entitlements/**'
       - '.github/workflows/build-swiftui.yml'
 
@@ -40,6 +40,10 @@ jobs:
           xcode-select -p
           xcodebuild -version
           xcrun --sdk iphoneos --show-sdk-path
+
+      - name: Guard against iOS 16+ APIs
+        run: |
+          ./scripts/check-ios15-apis.sh app
 
       - name: Build .tipa
         id: build
@@ -90,6 +94,7 @@ jobs:
             echo '- 提交: '"$GITHUB_SHA"
             echo '- 工具链: '"$(xcodebuild -version | head -1)"
             echo '- Bundle ID: com.yoyulyvw.xxtouchreplica'
+            echo '- 最低系统: iOS 15.0'
             echo '- 产物:'
             ls -la dist/ 2>/dev/null || true
           } > dist/BUILD.md

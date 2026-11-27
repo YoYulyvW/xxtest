@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "XXTouchReplica",
-    platforms: [.iOS(.v17)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(name: "XXTouchReplicaCore", targets: ["XXTouchReplicaCore"])
     ],
