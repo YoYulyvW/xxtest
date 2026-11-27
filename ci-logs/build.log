@@ -1,7 +1,7 @@
 ==> SDK: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk
 ==> 目标: arm64-apple-ios15.0
 ==> 收集 Swift 源文件
-    源文件: 19
+    源文件: 20
 ==> 编译 Lua 5.3.6 运行时
     Lua 对象:       34 个
 ==> 编译 SwiftUI 源码
@@ -27,9 +27,9 @@ Sources/Network/CloudApiSigner.swift:174:17: warning: 'CC_MD5' was deprecated in
     资源: zh-Hant.lproj
 ==> ldid ad-hoc 重签（保留 entitlement）
 ==> 校验
-Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/xxtswiftui.rWs8rx/XXTouchReplica.app/XXTouchReplica
+Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/xxtswiftui.q4N26s/XXTouchReplica.app/XXTouchReplica
 Identifier=XXTouchReplica
 CodeDirectory v=20400 size=9543 flags=0x0(none) hashes=288+7 location=embedded
 Hash type=sha256 size=32
-CandidateCDHash sha256=1da3ed4bea7119560fa3d4e2d91d6e75dc87e8e3
+CandidateCDHash sha256=c606e7adae0e85a5e223e2137ef4fd69e14569d5
 ==> 打包 /Users/runner/work/xxtest/xxtest/out/XXTouchReplica-troll.tipa
