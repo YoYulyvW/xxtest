@@ -91,6 +91,7 @@ jobs:
           else
             echo 'build produced no .tipa'
           fi
+          rm -f ci-logs/swiftc.log
           if [ -f out/build.log ]; then cp out/build.log ci-logs/build.log; else echo 'no build log' > ci-logs/build.log; fi
           {
             echo '## 最近一次构建'

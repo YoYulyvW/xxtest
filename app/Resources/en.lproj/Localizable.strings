@@ -40,6 +40,8 @@
 	<string>Home</string>
 	<key>No Scripts</key>
 	<string>No Scripts</string>
+	<key>No script can be found.</key>
+	<string>No script can be found.</string>
 	<key>Output</key>
 	<string>Output</string>
 	<key>Reload</key>
@@ -54,6 +56,8 @@
 	<string>Run</string>
 	<key>Scripts</key>
 	<string>Scripts</string>
+	<key>Serial Number</key>
+	<string>Serial Number</string>
 	<key>Settings</key>
 	<string>Settings</string>
 	<key>Sort</key>
